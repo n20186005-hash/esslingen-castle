@@ -20,6 +20,7 @@ type NearbyCopy = {
   extraQuestion?: string[];
   mapPoint?: string;
   photoAlt?: string;
+  faq?: { question: string; answer: string }[];
 };
 
 export type NearbyPlace = Record<TopicLocale, NearbyCopy> & {
@@ -36,6 +37,7 @@ export type NearbyPlace = Record<TopicLocale, NearbyCopy> & {
     mapName?: string;
     routeGuide?: boolean;
     nextStop?: string;
+    visitorSource?: string;
     gallery?: { file: string; source: string; caption: Record<TopicLocale, string> }[];
   };
 
@@ -46,6 +48,7 @@ export const schurwaldRoute = schurwald.find((place) => place.routeGuide)!;
 export const nearbyHighlights = [
   'postmichelbrunnen', 'schwoerhaus', 'schaeferwehr',
   'neckarfreibad', 'hundertwasserhaus-plochingen', 'grabkapelle-wuerttemberg',
+  'bebenhaeuser-pfleghof', 'kielmeyerhaus',
 ].flatMap((slug) => places.filter((place) => place.slug === slug));
 
 export const municipalityOf = (place: NearbyPlace) => place.municipality ?? 'Esslingen am Neckar';

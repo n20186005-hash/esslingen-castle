@@ -2510,70 +2510,135 @@
     "photoSource": "https://commons.wikimedia.org/wiki/File:Bebenh%C3%A4user_Pfleghof_%28Esslingen%29.jpg",
     "photoCredit": "Wikimedia Commons",
     "managementSource": "https://stadtbuecherei.esslingen.de/kontakt",
-    "additionalSource": "https://www.tag-des-offenen-denkmals.de/denkmal/8430ccdf-c696-11ea-ab68-960000611c47/bebenhauser-pfleghof",
+    "additionalSource": "https://www.bauforschung-bw.de/objekt/pdf/291219399204/ehem-bebenhaeuser-pfleghof-steinhaus.pdf#page=5",
     "de": {
       "name": "Bebenhäuser Pfleghof und Stadtbücherei",
       "intro": "Ein mittelalterlicher Klosterhof, in dem heute die Stadtbücherei arbeitet.",
-      "about": "Der Pfleghof war die Esslinger Außenstelle des Zisterzienserklosters Bebenhausen. Heute unterhält die Stadt hier ihre Bibliothek.",
+      "about": "Der Pfleghof war die Esslinger Außenstelle des Zisterzienserklosters Bebenhausen. Heute unterhält die Stadt hier ihre Bibliothek. Der mittelalterliche Wirtschaftshof bündelte die Esslinger Geschäfte des Klosters. Die heutige Bibliotheksnutzung entstand beim Umbau der Anlage in den 1980er-Jahren.",
       "tip": "Von der Heugasse zunächst den Baukörper ansehen. Für den Besuch der Bibliothek den ausgeschilderten Eingang nutzen.",
-      "highlights": "Die unterschiedlichen Partien aus Sandstein zeigen, wie der Hof über mehrere Bauphasen gewachsen ist. Im Inneren prägt die Büchereinutzung den heutigen Besuch.",
+      "highlights": "An der Heugasse steht das dreigeschossige Steinhaus mit Walmdach. Auf der Seite zur Webergasse gehörte der ehemalige Fruchtkasten zur Klosterwirtschaft. Der Wechsel von Steinbau, Fachwerk und Verbindungsbauten erklärt, warum der Hof von beiden Gassen aus unterschiedlich wirkt.",
       "route": [
         "Geh vom Hafenmarkt in die Heugasse zur Nummer 9.",
         "Betrachte die Sandsteinfront vom öffentlichen Straßenraum und geh während der Öffnungszeiten hinein.",
+        "Vom Hauptbau auf öffentlichen Straßen zur Webergasse 4–6 gehen und den Hof von der Rückseite einordnen.",
         "Kehre durch die Heugasse zum Hafenmarkt und zu den Fachwerkhäusern zurück."
       ],
-      "photo": "Aus der Heugasse schräg aufnehmen, damit die Tiefe der Fassade sichtbar bleibt.",
-      "travel": "Vom Bahnhof Esslingen (Neckar) durch die Altstadt zum Hafenmarkt und weiter zur Heugasse 9.",
+      "photo": "Aus der Heugasse schräg aufnehmen, damit die Tiefe der Fassade sichtbar bleibt. Tritt für ein Detail näher an die öffentliche Straßenseite und suche den kleinen steinernen Erker am Giebel.",
+      "travel": "Vom Bahnhof Esslingen (Neckar) durch die Altstadt zum Hafenmarkt und weiter zur Heugasse 9. Für einen stufenlosen Zugang die Gebäuderückseite an der Webergasse 4–6 ansteuern.",
       "hours": "Di–Fr 10–19 Uhr. Samstag im Winter 10–18 Uhr, im Sommer 10–14 Uhr. Feiertagszeiten stehen auf der Bibliotheksseite.",
       "tickets": "Aufenthalt und Lesen vor Ort kostenlos. Für Ausleihe und einzelne Veranstaltungen gelten die Regeln der Stadtbücherei.",
       "operator": "Stadtbücherei Esslingen",
       "extraQuestion": [
         "Ist der Hof auch bei geschlossener Bibliothek einen Halt wert?",
         "Ja. Vom öffentlichen Teil der Heugasse sind die Sandsteinfassaden zu sehen."
+      ],
+      "management": "Die Stadt Esslingen betreibt im historischen Pfleghof ihre öffentliche Bibliothek. Die Heugasse 9 ist die Hauptadresse.",
+      "mapPoint": "Stadtbücherei im Pfleghof, Heugasse 9",
+      "faq": [
+        {
+          "question": "Wo ist der stufenlose Eingang?",
+          "answer": "An der Gebäuderückseite in der Webergasse 4–6."
+        },
+        {
+          "question": "Brauche ich einen Bibliotheksausweis?",
+          "answer": "Zum Aufenthalt und Lesen vor Ort ist keiner nötig. Für die Ausleihe brauchst du einen Ausweis."
+        },
+        {
+          "question": "Wie sehe ich beide Seiten des ehemaligen Hofs?",
+          "answer": "Beginne am Steinhaus in der Heugasse. Geh anschließend auf öffentlichen Straßen um den Block zur Webergasse 6."
+        }
       ]
     },
     "en": {
       "name": "Bebenhausen Monastic Court and City Library",
       "intro": "A medieval monastic court now occupied by the city library.",
-      "about": "The court was the Esslingen branch of the Cistercian monastery of Bebenhausen. The city now runs its library in the complex.",
+      "about": "The court was the Esslingen branch of the Cistercian monastery of Bebenhausen. The city now runs its library in the complex. The medieval court handled the monastery’s business in Esslingen. Conversion work in the 1980s created the library that occupies the complex today.",
       "tip": "Look at the building from Heugasse first, then use the signed library entrance during opening hours.",
-      "highlights": "Different areas of sandstone show how the complex grew in stages. The working library gives the old court its present-day use.",
+      "highlights": "The three-storey stone house on Heugasse has a hipped roof. On the Webergasse side, the former granary served the monastery’s estate. Stone walls, timber framing and connecting buildings give the court a different profile from each lane.",
       "route": [
         "Walk from Hafenmarkt to number 9 on Heugasse.",
         "Study the sandstone frontage from the public street, then go into the library during opening hours.",
+        "Walk around the main building on public streets to Webergasse 4–6 for the rear view.",
         "Return along Heugasse to Hafenmarkt and its timber-framed houses."
       ],
-      "photo": "Photograph the facade from an angle on Heugasse to show its depth.",
-      "travel": "Walk from Esslingen (Neckar) station through the old town to Hafenmarkt and on to Heugasse 9.",
+      "photo": "Photograph the facade from an angle on Heugasse to show its depth. For a detail, look for the small projecting stone bay on the gable from the public street.",
+      "travel": "Walk from Esslingen (Neckar) station through the old town to Hafenmarkt and on to Heugasse 9. For step-free entry, use the rear entrance at Webergasse 4–6.",
       "hours": "Tue–Fri 10 am–7 pm. Saturday 10 am–6 pm in winter and 10 am–2 pm in summer. See the library website for holiday hours.",
       "tickets": "Reading and spending time in the library are free. Library rules apply to borrowing and individual events.",
       "operator": "Esslingen City Library",
       "extraQuestion": [
         "Is the building worth seeing when the library is closed?",
         "Yes. The sandstone facades are visible from the public part of Heugasse."
+      ],
+      "management": "The City of Esslingen runs its public library in the historic court. Heugasse 9 is the main address.",
+      "mapPoint": "City Library in the Monastic Court, Heugasse 9",
+      "faq": [
+        {
+          "question": "Where is the step-free entrance?",
+          "answer": "At the rear of the complex, on Webergasse 4–6."
+        },
+        {
+          "question": "Do I need a library card?",
+          "answer": "You can come in and read without a card. You need one to borrow items."
+        },
+        {
+          "question": "How do I see both sides of the old court?",
+          "answer": "Start at the stone house on Heugasse, then use public streets around the block to reach Webergasse 6."
+        }
       ]
     },
     "zh": {
       "name": "贝本豪森修道院旧院与市立图书馆",
       "intro": "一座中世纪修道院旧院，如今是埃斯林根市立图书馆。",
-      "about": "这里原是贝本豪森熙笃会修道院在埃斯林根的分院，现由市政府用于运营图书馆。",
+      "about": "这里原是贝本豪森熙笃会修道院在埃斯林根的分院，现由市政府用于运营图书馆。 中世纪时，这座经济院落负责修道院在埃斯林根的事务。20 世纪 80 年代改造后，旧院成为今天的市立图书馆。",
       "tip": "先从 Heugasse 看建筑整体。想入内参观，在开放时段走有标识的图书馆入口。",
-      "highlights": "不同位置的砂岩墙体呈现旧院逐步扩展的过程。现在室内仍按图书馆使用，参观时可以看到老建筑如何容纳日常阅读。",
+      "highlights": "Heugasse 一侧是三层石屋，屋顶四面向下倾斜。转到 Webergasse 一侧，可以辨认修道院经济院落的旧谷仓。由石屋、木筋墙到连接楼，两条巷子看到的是同一院落的不同侧面。",
       "route": [
         "从港口市集广场转入 Heugasse，走到 9 号。",
         "在公共街面看砂岩立面，开放时可走入图书馆。",
+        "从主楼沿公共街道绕至 Webergasse 4–6 号，看看旧院的另一侧。",
         "经 Heugasse 返回港口市集广场，顺路看木筋房屋。"
       ],
-      "photo": "在 Heugasse 从斜面取景，把砂岩立面和巷道的纵深一起拍进去。",
-      "travel": "从 Esslingen (Neckar) 站穿过老城至港口市集广场，再步行到 Heugasse 9 号。",
+      "photo": "在 Heugasse 斜拍，让石墙和巷道的纵深同时入镜。想拍细节，可从公共街面找山墙上凸出的小石窗。",
+      "travel": "从 Esslingen (Neckar) 站穿老城到港口市集广场，再走到 Heugasse 9 号。需要无台阶入口时，绕到后侧 Webergasse 4–6 号。",
       "hours": "周二至周五 10:00–19:00。周六冬季 10:00–18:00，夏季 10:00–14:00。节假日时段见馆方公告。",
       "tickets": "入内阅读免费，借阅和个别活动按市立图书馆规定。",
       "operator": "埃斯林根市立图书馆",
       "extraQuestion": [
         "图书馆闭馆时还值得顺路过去吗？",
         "值得。Heugasse 的公共街面可以看砂岩立面。"
+      ],
+      "management": "埃斯林根市在贝本豪森修道院旧院内运营公共图书馆，主入口地址为 Heugasse 9 号。",
+      "mapPoint": "Heugasse 9 号市立图书馆入口",
+      "faq": [
+        {
+          "question": "无台阶入口在哪儿？",
+          "answer": "在建筑后侧的 Webergasse 4–6 号。"
+        },
+        {
+          "question": "入内需要借书证吗？",
+          "answer": "进馆停留和阅读无需借书证。办理借阅需要借书证。"
+        },
+        {
+          "question": "怎么把旧院两侧都看到？",
+          "answer": "先在 Heugasse 看石屋，再沿公共街道绕到 Webergasse 6 号，从另一侧看旧院。"
+        }
       ]
-    }
+    },
+    "mapName": "Bebenhäuser Pfleghof Stadtbücherei Esslingen",
+    "visitorSource": "https://stadtbuecherei.esslingen.de/barrierefreiheit/barrierefreiheit%2Bvor%2Bort",
+    "nextStop": "hafenmarkt-fachwerk",
+    "gallery": [
+      {
+        "file": "bebenhaeuser-pfleghof-stone-bay.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Aborterker_an_der_Heugasse_9_%28Esslingen%29.jpg",
+        "caption": {
+          "de": "Steinerner Erker am Bebenhäuser Pfleghof",
+          "en": "Projecting stone bay at Bebenhausen Monastic Court",
+          "zh": "贝本豪森旧院山墙上的石质凸窗"
+        }
+      }
+    ]
   },
   {
     "slug": "kielmeyerhaus",
@@ -2589,16 +2654,17 @@
     "de": {
       "name": "Kielmeyerhaus",
       "intro": "Ein Renaissance-Fachwerkgiebel über der früheren Spitalkelter.",
-      "about": "Das Gebäude entstand 1582 als Kelter und Lager des Katharinenspitals. Seit dem 18. Jahrhundert wird das Haus in Familienbesitz als Wohn- und Geschäftshaus genutzt.",
+      "about": "Das Gebäude entstand 1582 als Kelter und Lager des Katharinenspitals. Seit dem 18. Jahrhundert wird das Haus in Familienbesitz als Wohn- und Geschäftshaus genutzt. 1582 besaß die Kelterhalle nach Angaben der Eigentümer acht Weinpressen. Als die übrigen Bauten des Katharinenspitals 1811 abgetragen wurden, blieb die frühere Spitalkelter am Platz erhalten.",
       "tip": "Beginne auf dem Marktplatz mit Abstand zum Giebel. Geh danach näher heran, um die alte Firmenschrift zu lesen.",
-      "highlights": "Über dem Steinportal sitzen mehrere Fachwerkgeschosse. Vergleiche den massiven Unterbau der einstigen Kelterhalle mit den gebogenen Streben weiter oben.",
+      "highlights": "Schau zuerst auf den hohen Renaissancegiebel mit seinen gebogenen Streben. Das breite steinerne Portal führte einst in die Kelterhalle. Die gemalte Schrift über dem Erdgeschoss gehört zur späteren Nutzung als Seifenfabrikation und Kolonialwarenhandlung.",
       "route": [
         "Suche am Marktplatz das Fachwerkhaus mit der Hausnummer 2.",
         "Geh vom Überblick am Platz zur Firmenschrift und zum Steinportal.",
+        "Die Dachlinie, das Steinportal und die gemalte Firmenschrift nacheinander betrachten.",
         "Folge danach dem öffentlichen Platzrand in Richtung Münster St. Paul."
       ],
-      "photo": "Den hohen Giebel vom gegenüberliegenden Platzrand mit möglichst gerader Kamera aufnehmen.",
-      "travel": "Vom Esslinger Bahnhof über Bahnhofstraße und Agnesbrücke in die Altstadt. Auf dem Marktplatz die Nummer 2 ansteuern.",
+      "photo": "Für die ganze Fassade an den gegenüberliegenden Platzrand gehen und die Kamera möglichst waagerecht halten. Anschließend seitlich an die Front herantreten: Der Steinbogen und die Schrift sind dort als getrennte Motive gut lesbar.",
+      "travel": "Vom Bahnhof über Bahnhofstraße und Agnesbrücke zur Altstadt. Auf dem Marktplatz die Nummer 2 ansteuern und den Hof der Stadtkirche als weiteren Orientierungspunkt nutzen.",
       "hours": "Die Außenfassade ist vom öffentlichen Platz aus bei Tageslicht zu sehen.",
       "tickets": "Die Außenansicht vom Marktplatz ist kostenlos.",
       "operator": "",
@@ -2606,21 +2672,37 @@
         "Welche Spuren der früheren Nutzung sind von außen erkennbar?",
         "Das große Steinportal markiert den einstigen Zugang zur Kelterhalle. Die jüngere Firmenschrift gehört zur späteren gewerblichen Nutzung."
       ],
-      "management": "Das Kielmeyerhaus ist ein privat genutztes Wohn- und Geschäftshaus. Der öffentliche Marktplatz bietet den Blick auf den Giebel."
+      "management": "Das Kielmeyerhaus befindet sich in Familienbesitz und wird als Wohn- und Geschäftshaus genutzt. Die Fassade lässt sich vom öffentlichen Marktplatz aus besichtigen.",
+      "mapPoint": "Kielmeyerhaus, Marktplatz 2",
+      "faq": [
+        {
+          "question": "Kann ich die historische Kelterhalle besichtigen?",
+          "answer": "Plane den Besuch als Außenstopp am Marktplatz ein. Für den Zugang zu einzelnen Geschäftsräumen gelten deren eigene Öffnungszeiten."
+        },
+        {
+          "question": "Wo sehe ich Giebel und Steinportal gleichzeitig?",
+          "answer": "Tritt auf dem öffentlichen Marktplatz bis zum gegenüberliegenden Rand zurück. So passt die gesamte Fassade ins Blickfeld."
+        },
+        {
+          "question": "Welches Ziel bietet sich anschließend an?",
+          "answer": "Geh am Platzrand weiter zum Münster St. Paul. Dort lässt sich Fachwerk mit der frühgotischen Steinarchitektur vergleichen."
+        }
+      ]
     },
     "en": {
       "name": "Kielmeyer House",
       "intro": "A Renaissance timber-framed gable above a former hospital wine press.",
-      "about": "Built in 1582, the building served as the wine press and storehouse of St Catherine’s Hospital. In family ownership since the eighteenth century, it has served as a home and business premises.",
+      "about": "Built in 1582, the building served as the wine press and storehouse of St Catherine’s Hospital. In family ownership since the eighteenth century, it has served as a home and business premises. According to the owners’ history, the 1582 hall had eight wine presses. When the other St Catherine’s Hospital buildings were demolished in 1811, the former press house remained on the square.",
       "tip": "Start far enough back on Marktplatz to see the gable, then walk closer to read the old business lettering.",
-      "highlights": "Several timber-framed storeys rise above the stone portal. Compare the solid base of the former press hall with the curved timber braces higher on the gable.",
+      "highlights": "Start with the high Renaissance gable and its curved braces. The wide stone portal once led to the press hall. Painted lettering above the ground floor recalls its later soap-making and imported-goods business.",
       "route": [
         "Find the timber-framed building at number 2 on Marktplatz.",
         "Move from the wide view on the square towards the lettering and stone portal.",
+        "Look at the roofline, stone portal and painted lettering in turn.",
         "Continue along the public edge of the square towards St Paul’s Minster."
       ],
-      "photo": "Use the opposite edge of the square to frame the tall gable with the camera as level as possible.",
-      "travel": "From Esslingen station follow Bahnhofstraße and Agnesbrücke into the old town, then head to number 2 on Marktplatz.",
+      "photo": "For the entire frontage, use the opposite edge of the square and hold the camera level. Then move to a slight angle near the facade for separate details of the stone arch and lettering.",
+      "travel": "From the station, walk via Bahnhofstraße and Agnesbrücke into the old town. Look for Marktplatz 2 and use the nearby town church as another landmark.",
       "hours": "View the exterior from the public square in daylight.",
       "tickets": "The exterior is free to see from Marktplatz.",
       "operator": "",
@@ -2628,21 +2710,37 @@
         "What traces of its earlier use can I see from outside?",
         "The large stone portal marks the old entrance to the wine press hall. The later business lettering belongs to a subsequent commercial use."
       ],
-      "management": "The Kielmeyer House is a privately used home and commercial building. The public square gives you a clear view of the gable."
+      "management": "The Kielmeyer House is in family ownership and serves residential and commercial uses. The facade is visible from the public market square.",
+      "mapPoint": "Kielmeyer House, Marktplatz 2",
+      "faq": [
+        {
+          "question": "Can I visit the old press hall?",
+          "answer": "Plan this as an exterior stop on Marktplatz. Individual businesses keep their own hours."
+        },
+        {
+          "question": "Where can I see the gable and stone portal together?",
+          "answer": "Step back across the public square to its opposite edge to fit the full facade in view."
+        },
+        {
+          "question": "What should I visit next?",
+          "answer": "Continue along the square to St Paul’s Minster to compare the timber framing with an early Gothic stone building."
+        }
+      ]
     },
     "zh": {
       "name": "基尔迈尔木筋屋",
       "intro": "旧医院榨酒房上方的文艺复兴木筋山墙。",
-      "about": "建筑于 1582 年为圣卡塔琳娜医院建造，用作榨酒房及仓库。18 世纪起由家族持有，后来改作住宅和商业用房。",
+      "about": "建筑于 1582 年为圣卡塔琳娜医院建造，用作榨酒房及仓库。18 世纪起由家族持有，后来改作住宅和商业用房。 据业主记录，1582 年建成的大厅曾放置八台榨酒机。1811 年圣卡塔琳娜医院的其他建筑被拆除后，原榨酒房留在了广场边。",
       "tip": "先在市集广场找有距离的站位看山墙，再走近辨认旧商号字样。",
-      "highlights": "石门上方叠着多层木筋结构。可以对照原榨酒大厅厚重的底层与山墙上部弯曲的木撑。",
+      "highlights": "先看高山墙上弯曲的文艺复兴式木撑，再向下找原本通往榨酒大厅的宽大石门。底层上方的彩绘旧字号则保留了后来制造肥皂、销售进口商品的商业痕迹。",
       "route": [
         "在市集广场找到门牌 2 号的木筋建筑。",
         "由广场远景走近，依次看商号字样和大型石门。",
+        "换到斜侧位置，依次辨认屋顶线、石门和底层上方的彩绘旧字号。",
         "再沿公共广场边步行至圣保罗大教堂方向。"
       ],
-      "photo": "从广场对侧拍高山墙，尽量保持相机水平以减少变形。",
-      "travel": "从埃斯林根站沿 Bahnhofstraße、Agnesbrücke 到老城，再走到市集广场 2 号。",
+      "photo": "拍全貌时站到广场对面，尽量保持相机水平。拍细节时走到立面斜侧，将石门拱顶与彩绘旧字号分别取景。",
+      "travel": "从火车站经 Bahnhofstraße 和 Agnesbrücke 进入老城，找市集广场 2 号，附近的城市教堂也可作为步行地标。",
       "hours": "白天可从公共广场参观外立面。",
       "tickets": "从市集广场看外观免费。",
       "operator": "",
@@ -2650,7 +2748,35 @@
         "从外观能看出原先用途吗？",
         "大型石门曾通向榨酒大厅，立面上的商号字样则属于后来的商业用途。"
       ],
-      "management": "基尔迈尔木筋屋为家族持有的住宅及商业建筑。游客可从公共市集广场看山墙和石门。"
-    }
+      "management": "基尔迈尔木筋屋由家族持有，现作住宅和商业用房。游客可站在公共市集广场看外立面。",
+      "mapPoint": "市集广场 2 号基尔迈尔木筋屋",
+      "faq": [
+        {
+          "question": "可以进入原榨酒大厅参观吗？",
+          "answer": "可把这里安排成市集广场的外观停留点。个别商业空间依各自开放时间进入。"
+        },
+        {
+          "question": "在哪里能把山墙和大石门一起看到？",
+          "answer": "走到公共广场对面，退到足以看清整面立面的位置。"
+        },
+        {
+          "question": "看完适合顺路去哪里？",
+          "answer": "沿广场边走到圣保罗大教堂，比较木筋建筑与早期哥特式石造教堂。"
+        }
+      ]
+    },
+    "mapName": "Kielmeyerhaus",
+    "nextStop": "muenster-st-paul",
+    "gallery": [
+      {
+        "file": "kielmeyerhaus-marktplatz-front.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Marktplatz_2_Esslingen_am_Neckar_20220702_0407_1.jpg",
+        "caption": {
+          "de": "Fachwerkfassade des Kielmeyerhauses am Marktplatz",
+          "en": "Kielmeyer House frontage on Marktplatz",
+          "zh": "市集广场上的基尔迈尔木筋屋立面"
+        }
+      }
+    ]
   }
 ]

@@ -114,6 +114,7 @@ export default async function NearbyDetail({ params }: Props) {
           <p>{travel}</p>
           <a className="block underline" href={map}>{t.mapAction} · {mapPoint}</a>
           <a className="underline" href="https://www.vvs.de/fahrplanauskunft">{t.planner}</a>
+          {place.visitorSource && <a className="block underline" href={place.visitorSource}>{t.furtherSource}</a>}
         </Section>
         <Section title={t.route}>
           <ol className="list-decimal pl-6 space-y-2">
@@ -143,6 +144,9 @@ export default async function NearbyDetail({ params }: Props) {
               {p.route.length > 2 && <details><summary className="font-semibold cursor-pointer">{t.nextQuestion}</summary><p className="mt-2">{p.route[p.route.length - 1]}</p></details>}
             </>
           )}
+          {p.faq?.map(({ question, answer }) => (
+            <details key={question}><summary className="font-semibold cursor-pointer">{question}</summary><p className="mt-2">{answer}</p></details>
+          ))}
           {pairedStop && !place.routeGuide && (
             <details><summary className="font-semibold cursor-pointer">{t.pairQuestion}</summary>
               <p className="mt-2"><a className="underline" href={nearbyPath(locale, pairedStop.slug)}>{pairedStop[locale].name}</a> · {pairedStop[locale].intro}</p>
