@@ -308,7 +308,7 @@
   {
     "slug": "stadtkirche-st-dionys",
     "group": 0,
-    "address": "Marktplatz",
+    "address": "Marktplatz 18",
     "indoor": true,
     "source": "https://www.esslingen-info.com/attraktion/stadtkirche-st.-dionys-93f1c40e56",
     "photoSource": "https://www.esslingen-info.com/attraktion/stadtkirche-st.-dionys-93f1c40e56",
@@ -324,7 +324,7 @@
         "Vom nördlichen Platzrand beide Türme samt Verbindungssteg aufnehmen."
       ],
       "operator": "Evangelische Gesamtkirchengemeinde Esslingen",
-      "hours": "",
+      "hours": "Täglich 9–18 Uhr laut ADAC Maps.",
       "tickets": ""
     },
     "en": {
@@ -338,7 +338,7 @@
         "From the north edge of the square, frame both towers and their linking walkway."
       ],
       "operator": "Protestant parish of Esslingen",
-      "hours": "",
+      "hours": "Daily 9 am–6 pm, as listed by ADAC Maps.",
       "tickets": ""
     },
     "zh": {
@@ -352,7 +352,7 @@
         "从广场北侧取景，让两座塔与连桥同时入镜。"
       ],
       "operator": "埃斯林根新教教区",
-      "hours": "",
+      "hours": "ADAC Maps 所列时段为每日 9:00–18:00。",
       "tickets": ""
     }
   },
@@ -410,7 +410,7 @@
   {
     "slug": "muenster-st-paul",
     "group": 0,
-    "address": "Marktplatz",
+    "address": "Marktplatz 8",
     "indoor": true,
     "source": "https://www.esslingen-info.com/attraktion/muenster-st.-paul-8e01658efd",
     "photoSource": "https://www.esslingen-info.com/attraktion/muenster-st.-paul-8e01658efd",
@@ -426,7 +426,7 @@
         "Vom Platzrand die lange Dachlinie und die Abfolge der Strebepfeiler fotografieren."
       ],
       "operator": "Katholische Kirchengemeinde St. Paul",
-      "hours": "",
+      "hours": "Täglich 8–20 Uhr laut Kirchengemeinde.",
       "tickets": ""
     },
     "en": {
@@ -440,7 +440,7 @@
         "Use the edge of the square to frame the long roofline and sequence of buttresses."
       ],
       "operator": "Catholic parish of St Paul",
-      "hours": "",
+      "hours": "Daily 8 am–8 pm according to the parish.",
       "tickets": ""
     },
     "zh": {
@@ -454,7 +454,7 @@
         "在广场边缘沿着长屋顶与扶壁的排列取景。"
       ],
       "operator": "圣保罗天主教堂区",
-      "hours": "",
+      "hours": "堂区公布的开放时间为每日 8:00–20:00。",
       "tickets": ""
     }
   },
@@ -1600,7 +1600,8 @@
       ],
       "operator": "Grünflächenamt der Stadt Esslingen",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) in der VVS-Auskunft den Arboretumsweg in Serach als Ziel wählen. Der letzte Abschnitt führt zu Fuß zum Eingang."
     },
     "en": {
       "name": "Serach Arboretum",
@@ -1614,7 +1615,8 @@
       ],
       "operator": "City of Esslingen Parks Department",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, enter Arboretumsweg in Serach in the VVS planner and walk the final stretch to the entrance."
     },
     "zh": {
       "name": "塞拉赫树木园",
@@ -1628,7 +1630,8 @@
       ],
       "operator": "埃斯林根市绿地管理局",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，在 VVS 输入 Serach 的 Arboretumsweg，再步行走完到入口的最后一段。"
     }
   },
   {
@@ -1651,7 +1654,8 @@
       ],
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "Okt.–März Di–So 10–17 Uhr, montags geschlossen. Apr.–Sept. werktags 10–18 Uhr, Sa/So sowie in Schulferien und an Feiertagen 9–18 Uhr.",
-      "tickets": "Erwachsene 4–5 €, 7–17 Jahre 2–2,50 €, bis 6 Jahre frei."
+      "tickets": "Erwachsene 4–5 €, 7–17 Jahre 2–2,50 €, bis 6 Jahre frei.",
+      "travel": "Mit der S1 bis Oberesslingen oder mit dem Bus bis Sirnauer Brücke. Von dort zu Fuß zum Eingang am Nymphaeaweg."
     },
     "en": {
       "name": "Nymphaea Animal Park",
@@ -1665,7 +1669,8 @@
       ],
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "Oct–Mar Tue–Sun 10 am–5 pm, closed Mondays. Apr–Sep weekdays 10 am–6 pm, weekends, public holidays and school holidays 9 am–6 pm.",
-      "tickets": "Adults €4–5, ages 7–17 €2–2.50, ages 0–6 free."
+      "tickets": "Adults €4–5, ages 7–17 €2–2.50, ages 0–6 free.",
+      "travel": "Take the S1 to Oberesslingen or the bus to Sirnauer Brücke, then walk to the entrance on Nymphaeaweg."
     },
     "zh": {
       "name": "宁芙动物园",
@@ -1679,7 +1684,8 @@
       ],
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "10 月至次年 3 月周二至周日 10:00–17:00，周一闭园。4 至 9 月工作日 10:00–18:00，周末、节假日和学校假期 9:00–18:00。",
-      "tickets": "成人 4 至 5 欧元，7 至 17 岁 2 至 2.50 欧元，6 岁及以下免费。"
+      "tickets": "成人 4 至 5 欧元，7 至 17 岁 2 至 2.50 欧元，6 岁及以下免费。",
+      "travel": "搭 S1 到 Oberesslingen，或乘公交到 Sirnauer Brücke，再步行至 Nymphaeaweg 的动物园入口。"
     }
   }
 ]

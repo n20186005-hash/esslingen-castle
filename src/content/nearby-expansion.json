@@ -1,0 +1,1858 @@
+[
+  {
+    "slug": "postmichelbrunnen",
+    "group": 0,
+    "address": "Fischbrunnenstraße",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/stadt-und-politik/stadtportraet/brunnen",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Postmichelbrunnen_Esslingen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Postmichelbrunnen",
+      "intro": "Ein Sagenbrunnen in der Fußgängerzone.",
+      "about": "Die Figuren erzählen die Esslinger Legende vom Postreiter Michel. Geh einmal um das Becken und lies die Szenen der Reihe nach.",
+      "tip": "Komm von der Ritterstraße und halte dann Richtung Innere Brücke.",
+      "photo": "Stell dich seitlich ans Becken, damit Reiter und Relief gleichzeitig ins Bild kommen.",
+      "route": [
+        "Komm von der Ritterstraße und halte dann Richtung Innere Brücke.",
+        "Stell dich seitlich ans Becken, damit Reiter und Relief gleichzeitig ins Bild kommen."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Postmichel Fountain",
+      "intro": "A fountain that tells a local legend in the pedestrian quarter.",
+      "about": "The figures recount the Esslingen legend of Michel, a post rider. Circle the basin and read the scenes in order.",
+      "tip": "Approach from Ritterstraße and continue towards the Inner Bridge.",
+      "photo": "Shoot across one corner of the basin to bring the rider and relief into the same frame.",
+      "route": [
+        "Approach from Ritterstraße and continue towards the Inner Bridge.",
+        "Shoot across one corner of the basin to bring the rider and relief into the same frame."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "邮差米歇尔喷泉",
+      "intro": "步行街上一座讲述地方传说的喷泉。",
+      "about": "喷泉雕刻讲的是邮差米歇尔的传说。绕水池一圈，可以按顺序细看不同场景。",
+      "tip": "从 Ritterstraße 走来，看完往内桥方向去。",
+      "photo": "在池边斜拍，把骑手雕像和池壁浮雕放进同一画面。",
+      "route": [
+        "从 Ritterstraße 走来，看完往内桥方向去。",
+        "在池边斜拍，把骑手雕像和池壁浮雕放进同一画面。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "zwiebelbrunnen",
+    "group": 0,
+    "address": "Im Heppächer / Urbanstraße",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://zwiebel-es.de/warum-die-zwiebel-fuer-esslingen-wichtig-ist/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Zwiebelbrunnen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Zwiebelbrunnen",
+      "intro": "Wolfgang Kleins Zwiebelbrunnen an der Ecke Im Heppächer und Urbanstraße.",
+      "about": "Der Bildhauer Wolfgang Klein setzte der Zwiebel ein Denkmal. Das Gemüse taucht auch in der Esslinger Zwiebelsage auf und gehört als Motiv zum lokalen Stadtbild.",
+      "tip": "Von der Urbanstraße an die Ecke Im Heppächer gehen. Danach über die Altstadtgassen Richtung Hafenmarkt weiterlaufen.",
+      "photo": "Vom Gehweg niedrig über die Beckenkante fotografieren, damit das Zwiebelmotiv deutlich zu sehen ist.",
+      "route": [
+        "Von der Urbanstraße an die Ecke Im Heppächer gehen. Danach über die Altstadtgassen Richtung Hafenmarkt weiterlaufen.",
+        "Vom Gehweg niedrig über die Beckenkante fotografieren, damit das Zwiebelmotiv deutlich zu sehen ist."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Onion Fountain",
+      "intro": "Wolfgang Klein’s onion fountain at the junction of Im Heppächer and Urbanstraße.",
+      "about": "Sculptor Wolfgang Klein made the onion the subject of this fountain. The vegetable also features in a local legend and remains an emblem of Esslingen.",
+      "tip": "Follow Urbanstraße to the corner of Im Heppächer, then continue through the old town lanes towards Hafenmarkt.",
+      "photo": "From the pavement, shoot low across the basin to bring out the onion motif.",
+      "route": [
+        "Follow Urbanstraße to the corner of Im Heppächer, then continue through the old town lanes towards Hafenmarkt.",
+        "From the pavement, shoot low across the basin to bring out the onion motif."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "洋葱喷泉",
+      "intro": "沃尔夫冈·克莱因创作的洋葱喷泉，位于 Im Heppächer 和 Urbanstraße 交会处。",
+      "about": "雕塑家沃尔夫冈·克莱因为洋葱做了这座喷泉。洋葱也出现在埃斯林根的地方传说里，是街区很容易辨认的民俗图案。",
+      "tip": "沿 Urbanstraße 走到 Im Heppächer 路口，再穿老城街巷往港口市集广场走。",
+      "photo": "从人行道低角度越过池沿拍摄，让洋葱造型在画面里清楚可见。",
+      "route": [
+        "沿 Urbanstraße 走到 Im Heppächer 路口，再穿老城街巷往港口市集广场走。",
+        "从人行道低角度越过池沿拍摄，让洋葱造型在画面里清楚可见。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "stadtbrunnen",
+    "group": 0,
+    "address": "Rathausplatz",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Data:Kreisarchiv_Esslingen_Kleindenkmale.tab",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Stadtbrunnen_Esslingen.JPG",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Stadtbrunnen am Rathausplatz",
+      "intro": "Der Adlerbrunnen vor dem Alten Rathaus.",
+      "about": "Über dem achteckigen Becken steht eine Säule aus Muschelkalk mit einem Adler. Die Inschrift erinnert an die Esslinger Opfer des Ersten Weltkriegs.",
+      "tip": "Geh vom Marktplatz zum Rathausplatz. Lies die Inschrift und sieh dir anschließend die Fassade des Alten Rathauses an.",
+      "photo": "Vom Rand des Rathausplatzes das Becken vorn und die rote Rathausfassade dahinter kadrieren.",
+      "route": [
+        "Geh vom Marktplatz zum Rathausplatz. Lies die Inschrift und sieh dir anschließend die Fassade des Alten Rathauses an.",
+        "Vom Rand des Rathausplatzes das Becken vorn und die rote Rathausfassade dahinter kadrieren."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Town Fountain on Rathausplatz",
+      "intro": "The eagle fountain in front of the Old Town Hall.",
+      "about": "A limestone column topped by an eagle rises from the octagonal basin. Its inscription commemorates Esslingen’s First World War dead.",
+      "tip": "Walk from Marktplatz to Rathausplatz. Read the inscription, then look up at the Old Town Hall facade.",
+      "photo": "From the edge of Rathausplatz, frame the basin against the red town hall facade.",
+      "route": [
+        "Walk from Marktplatz to Rathausplatz. Read the inscription, then look up at the Old Town Hall facade.",
+        "From the edge of Rathausplatz, frame the basin against the red town hall facade."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "市政厅广场鹰柱喷泉",
+      "intro": "旧市政厅前一座以鹰饰为标志的喷泉。",
+      "about": "八角形水池中央立有一根贝壳灰岩柱，顶部饰鹰。柱身铭文纪念第一次世界大战中遇难的埃斯林根市民。",
+      "tip": "从市集广场步行至市政厅广场，先看纪念铭文，再抬头看旧市政厅外墙。",
+      "photo": "在市政厅广场边缘取景，把水池和背后的红色市政厅外墙一起拍进去。",
+      "route": [
+        "从市集广场步行至市政厅广场，先看纪念铭文，再抬头看旧市政厅外墙。",
+        "在市政厅广场边缘取景，把水池和背后的红色市政厅外墙一起拍进去。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "franziskanerkirche",
+    "group": 1,
+    "address": "Franziskanergasse 4",
+    "municipality": "Esslingen am Neckar",
+    "indoor": true,
+    "source": "https://katholische-kirche-esslingen.de/spiritualitaet/da-sein/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Franziskanerkirche_Esslingen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Franziskanerkirche",
+      "intro": "Der erhaltene Chor der ehemaligen Franziskanerkirche.",
+      "about": "Die städtische Klostergeschichte ist hier am gotischen Chor ablesbar. Die länglichen Fenster lenken den Blick von der Gasse in die Höhe.",
+      "tip": "Vom Hafenmarkt durch die Franziskanergasse gehen und vor dem Eintritt auf laufende Gottesdienste achten.",
+      "photo": "Aus der Gasse entlang der Chorwand fotografieren, um die Fensterfolge sichtbar zu machen.",
+      "route": [
+        "Vom Hafenmarkt durch die Franziskanergasse gehen und vor dem Eintritt auf laufende Gottesdienste achten.",
+        "Aus der Gasse entlang der Chorwand fotografieren, um die Fensterfolge sichtbar zu machen."
+      ],
+      "operator": "Katholische Kirche Esslingen",
+      "hours": "Täglich 9–18 Uhr laut Kirchengemeinde.",
+      "tickets": "Eintritt zum Gebet und zur individuellen Besichtigung frei.",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Franciscan Church",
+      "intro": "The surviving choir of the former Franciscan church.",
+      "about": "The Gothic choir is a visible reminder of Esslingen’s monastic history. The long windows draw the eye upwards from the narrow lane.",
+      "tip": "Walk from Hafenmarkt along Franziskanergasse and check for services before entering.",
+      "photo": "Shoot along the choir wall from the lane to show the sequence of windows.",
+      "route": [
+        "Walk from Hafenmarkt along Franziskanergasse and check for services before entering.",
+        "Shoot along the choir wall from the lane to show the sequence of windows."
+      ],
+      "operator": "Catholic Church in Esslingen",
+      "hours": "Daily 9 am–6 pm according to the parish.",
+      "tickets": "Free entry for prayer or a quiet individual visit.",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "方济各会教堂",
+      "intro": "旧方济各会教堂保存下来的唱诗席建筑。",
+      "about": "哥特式唱诗席是埃斯林根修道院历史留下的实体遗迹。站在窄巷抬头看，细长的窗把视线往上引。",
+      "tip": "从港口市集广场走进 Franziskanergasse，入内前留意是否正在举行礼拜。",
+      "photo": "沿巷子斜拍唱诗席外墙，取连续排列的高窗。",
+      "route": [
+        "从港口市集广场走进 Franziskanergasse，入内前留意是否正在举行礼拜。",
+        "沿巷子斜拍唱诗席外墙，取连续排列的高窗。"
+      ],
+      "operator": "埃斯林根天主教会",
+      "hours": "堂区公布的开放时间为每日 9:00–18:00。",
+      "tickets": "祈祷或个人安静参观免费。",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "schwoerhaus",
+    "group": 1,
+    "address": "Marktplatz 12",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/museen/freizeit-und-engagement/kultur/museen/museum-im-schwoerhaus",
+    "photoSource": "https://www.esslingen.de/museen/freizeit-und-engagement/kultur/museen/museum-im-schwoerhaus",
+    "photoCredit": "Stadt Esslingen am Neckar",
+    "de": {
+      "name": "Schwörhaus",
+      "intro": "Ein Gebäude der Reichsstadtgeschichte beim Stadtarchiv.",
+      "about": "Das Gebäude am Marktplatz erinnert an den Bürgereid der Reichsstadt. Seine Lage zwischen den ehemaligen kirchlichen und städtischen Bauten macht das Schwörhaus zu einem guten Halt für eine Runde um den Platz.",
+      "tip": "Von St. Dionys am Platzrand zur Hausnummer 12 gehen und die Fassade vom Marktplatz aus ansehen.",
+      "photo": "Vom Marktplatz aus das Gebäude mit dem Burgberg dahinter aufnehmen.",
+      "route": [
+        "Von St. Dionys am Platzrand zur Hausnummer 12 gehen und die Fassade vom Marktplatz aus ansehen.",
+        "Vom Marktplatz aus das Gebäude mit dem Burgberg dahinter aufnehmen."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "Die nächste Mitmachausstellung läuft laut Stadt vom 1. Mai bis Oktober 2027. Die Fassade ist vom Marktplatz aus zu sehen.",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Oath House",
+      "intro": "A reminder of imperial-city government, now used by the city archive.",
+      "about": "The building on Marktplatz recalls the civic oath of the imperial city. Its setting among former religious and civic buildings makes it a good stop on a circuit of the square.",
+      "tip": "Follow the edge of the square from St Dionys to number 12 and view the facade from Marktplatz.",
+      "photo": "From Marktplatz, include the castle hill behind the building.",
+      "route": [
+        "Follow the edge of the square from St Dionys to number 12 and view the facade from Marktplatz.",
+        "From Marktplatz, include the castle hill behind the building."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "The city lists its next hands-on exhibition from 1 May through October 2027. The facade is visible from Marktplatz.",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "宣誓屋",
+      "intro": "市档案馆旁一处见证帝国自由城市制度的建筑。",
+      "about": "市集广场上的宣誓屋见证了帝国自由城市的市民宣誓传统。周围既有教会建筑也有市政遗迹，适合在绕广场一圈时停下来细看。",
+      "tip": "从圣狄奥尼修斯教堂沿广场边走到 12 号，从广场看完整立面。",
+      "photo": "从市集广场取景，把后方的城堡山一同拍进画面。",
+      "route": [
+        "从圣狄奥尼修斯教堂沿广场边走到 12 号，从广场看完整立面。",
+        "从市集广场取景，把后方的城堡山一同拍进画面。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "市政府公布下一期互动展为 2027 年 5 月 1 日至 10 月。在市集广场可看建筑外立面。",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "wasserhaus",
+    "group": 2,
+    "address": "Kanalstraße, Hammerkanal",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.tag-des-offenen-denkmals.de/denkmal/837fae25-c696-11ea-ab68-960000611c47",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ES_Wasserhaus_Ostseite.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Wasserhaus am Hammerkanal",
+      "intro": "Ein historisches Gebäude direkt über dem Kanal.",
+      "about": "Die Lage des Wasserhauses macht sichtbar, wie eng Gebäude und Wassertechnik in der Esslinger Altstadt verzahnt sind. Vom Ufer lässt sich die Konstruktion über dem Wasser erkennen.",
+      "tip": "Am Hammerkanal auf der öffentlichen Seite bleiben und das Gebäude aus zwei Blickwinkeln ansehen.",
+      "photo": "Von der Brückenseite so kadrieren, dass beide Kanalufer den Blick zum Haus führen.",
+      "route": [
+        "Am Hammerkanal auf der öffentlichen Seite bleiben und das Gebäude aus zwei Blickwinkeln ansehen.",
+        "Von der Brückenseite so kadrieren, dass beide Kanalufer den Blick zum Haus führen."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Water House on the Hammer Canal",
+      "intro": "A historic building directly above the canal.",
+      "about": "The Water House shows how closely the old town’s buildings and water infrastructure fit together. From the bank you can see how the structure sits across the water.",
+      "tip": "Stay on the public side of Hammerkanal and look at the building from two angles.",
+      "photo": "Use the view from the bridge side to let both banks lead the eye to the building.",
+      "route": [
+        "Stay on the public side of Hammerkanal and look at the building from two angles.",
+        "Use the view from the bridge side to let both banks lead the eye to the building."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "锤渠水屋",
+      "intro": "横跨运河的一座历史建筑。",
+      "about": "水屋跨在 Hammerkanal 水面上，让人直观看到老城建筑和水利设施如何紧密衔接。站在岸边，可以辨认楼体支立在水道上的方式。",
+      "tip": "沿锤渠一侧的公共路面走，从两个角度观察水屋。",
+      "photo": "从桥的一侧取景，以两岸边线引导视线看向水屋。",
+      "route": [
+        "沿锤渠一侧的公共路面走，从两个角度观察水屋。",
+        "从桥的一侧取景，以两岸边线引导视线看向水屋。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "schaeferwehr",
+    "group": 2,
+    "address": "Kanalstraße, Schäferwehr",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Category:Neckar_in_Esslingen_am_Neckar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ES_Sch%C3%A4ferwehr_von_links.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Schäferwehr",
+      "intro": "Ein Wehr am Abzweig der Esslinger Stadtkanäle.",
+      "about": "Am Wehr verzweigen sich die Wasserläufe von Hammerkanal und Wehrneckar. Das Gefälle erklärt, weshalb diese Stelle für die historische Nutzung der Wasserkraft wichtig war.",
+      "tip": "Bleib am öffentlichen Ufer und folge mit dem Blick erst dem Zulauf, dann den beiden Ästen.",
+      "photo": "Vom Ufer schräg über die Wasserfläche fotografieren, damit die Abzweigung erkennbar bleibt.",
+      "route": [
+        "Bleib am öffentlichen Ufer und folge mit dem Blick erst dem Zulauf, dann den beiden Ästen.",
+        "Vom Ufer schräg über die Wasserfläche fotografieren, damit die Abzweigung erkennbar bleibt."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Schäfer Weir",
+      "intro": "A weir at the fork in Esslingen’s town canals.",
+      "about": "The channels of Hammerkanal and Wehrneckar branch at the weir. The drop in the water level explains the spot’s importance for historical water power.",
+      "tip": "Stay on the public bank and trace the incoming water and the two outgoing branches with your eye.",
+      "photo": "Shoot diagonally across the water so the fork remains visible.",
+      "route": [
+        "Stay on the public bank and trace the incoming water and the two outgoing branches with your eye.",
+        "Shoot diagonally across the water so the fork remains visible."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "舍费尔水堰",
+      "intro": "埃斯林根城区运河分岔处的水堰。",
+      "about": "锤渠与堰内卡渠在水堰附近分流。站在公共岸边容易看出水面落差，也就明白这里过去为什么适合利用水力。",
+      "tip": "沿公共岸边先找来水方向，再顺着视线分别追踪两股水流。",
+      "photo": "从岸上斜拍水面，让分岔留在画面内。",
+      "route": [
+        "沿公共岸边先找来水方向，再顺着视线分别追踪两股水流。",
+        "从岸上斜拍水面，让分岔留在画面内。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "baeckermuehlen-insel",
+    "group": 2,
+    "address": "Bäckermühlen-Areal, Rossneckar",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Category:Neckar_in_Esslingen_am_Neckar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Landzunge_Spielplatz_Sitzplatz_Aufenthaltsplatz_Baeckermuehle_Esslingen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Bäckermühlen-Insel",
+      "intro": "Uferwege an einem ehemaligen Mühlenstandort.",
+      "about": "Am früheren Mühlenareal teilen sich die Wasserläufe rund um eine schmale Landzunge. Neben dem Triebwerkskanal lässt der zweite Arm die alte Funktion des Geländes erkennen.",
+      "tip": "Folge dem öffentlichen Uferweg bis zur Landzunge und kehre auf demselben Weg zur Straße zurück.",
+      "photo": "Vom breiteren Abschnitt der Landzunge die beiden Uferlinien entlang fotografieren.",
+      "route": [
+        "Folge dem öffentlichen Uferweg bis zur Landzunge und kehre auf demselben Weg zur Straße zurück.",
+        "Vom breiteren Abschnitt der Landzunge die beiden Uferlinien entlang fotografieren."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Bäckermühle Island",
+      "intro": "Waterside paths around an old mill site.",
+      "about": "At the former mill site, channels part around a narrow spit of land. The turbine channel and the second arm make the old layout easier to read.",
+      "tip": "Follow the public bank path towards the spit and return to the street the same way.",
+      "photo": "From the wider section of the spit, use both banks to frame the channels.",
+      "route": [
+        "Follow the public bank path towards the spit and return to the street the same way.",
+        "From the wider section of the spit, use both banks to frame the channels."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "贝克磨坊水道岛",
+      "intro": "昔日磨坊场地旁的水岸步道。",
+      "about": "在磨坊旧址，两股水道绕过一条狭长陆地。对照动力水道和旁边的支渠，可以读出旧磨坊对水流的利用方式。",
+      "tip": "沿公共步道走向陆地尖端，再原路回到街上。",
+      "photo": "在陆地较宽的一段拍摄，让两条岸线同时入镜。",
+      "route": [
+        "沿公共步道走向陆地尖端，再原路回到街上。",
+        "在陆地较宽的一段拍摄，让两条岸线同时入镜。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "grosser-faehrmann",
+    "group": 2,
+    "address": "Dieter-Roser-Brücke",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Category:Neckar_in_Esslingen_am_Neckar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Heiliger_Gro%C3%9Fer_F%C3%A4hrmann.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Großer Fährmann",
+      "intro": "Bernhard Heiligers Skulptur auf der Dieter-Roser-Brücke.",
+      "about": "Die abstrakte Figur nimmt das Motiv einer Flussüberfahrt auf. Auf der Brücke lohnt sich der Wechsel der Blickrichtung, weil sich Umriss und Zwischenräume stark verändern.",
+      "tip": "Bleib auf dem Gehweg der Brücke und tritt beim Wechsel der Perspektive nicht auf die Fahrbahn.",
+      "photo": "Stelle dich auf die Fußgängerseite und setze die Figur vor den offenen Flussraum.",
+      "route": [
+        "Bleib auf dem Gehweg der Brücke und tritt beim Wechsel der Perspektive nicht auf die Fahrbahn.",
+        "Stelle dich auf die Fußgängerseite und setze die Figur vor den offenen Flussraum."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Vom Bahnhof Esslingen (Neckar) zu Fuß in die Altstadt gehen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Great Ferryman",
+      "intro": "Bernhard Heiliger’s sculpture on the Dieter-Roser Bridge.",
+      "about": "The abstract figure takes a river crossing as its subject. Its silhouette and gaps change markedly when seen from the other direction on the bridge.",
+      "tip": "Stay on the bridge footway and change your angle without stepping into traffic.",
+      "photo": "Frame the sculpture from the footway with the open river behind it.",
+      "route": [
+        "Stay on the bridge footway and change your angle without stepping into traffic.",
+        "Frame the sculpture from the footway with the open river behind it."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Walk from Esslingen (Neckar) station into the old town.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "大摆渡人雕塑",
+      "intro": "迪特尔·罗泽桥上的伯恩哈德·海利格作品。",
+      "about": "这尊抽象雕塑以渡河为主题。顺桥走几步换个方向，雕塑的外轮廓与中间留空都会明显改变。",
+      "tip": "始终走桥上的人行道，换机位时留意车流。",
+      "photo": "从人行道取景，让开阔的河面衬托雕塑轮廓。",
+      "route": [
+        "始终走桥上的人行道，换机位时留意车流。",
+        "从人行道取景，让开阔的河面衬托雕塑轮廓。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 火车站步行进入老城。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "kraftwerk-oberesslingen",
+    "group": 2,
+    "address": "Neckarufer, Oberesslinger Wehr",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Esslingen_am_Neckar#Neckar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kraftwerk_Oberesslingen_gro%C3%9F.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Neckarkraftwerk Oberesslingen",
+      "intro": "Wasserkraft am Oberesslinger Neckarwehr.",
+      "about": "Das Kraftwerk nutzt den Höhenunterschied am Wehr. Vom öffentlichen Ufer sind das Maschinenhaus und die Unterschiede zwischen Stauwasser und Unterwasser zu erkennen.",
+      "tip": "Beginne am Neckarufer und halte dich an die öffentlichen Wege. Am Kraftwerk ist der Außenblick das Ziel.",
+      "photo": "Fotografiere das Maschinenhaus schräg vom Ufer, um Wasserstand und Bauwerk zusammen zu zeigen.",
+      "route": [
+        "Beginne am Neckarufer und halte dich an die öffentlichen Wege. Am Kraftwerk ist der Außenblick das Ziel.",
+        "Fotografiere das Maschinenhaus schräg vom Ufer, um Wasserstand und Bauwerk zusammen zu zeigen."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Nutze Oberesslingen als Ziel für die Anfahrt und gehe von dort über öffentliche Wege zum Neckarufer.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Oberesslingen Hydroelectric Plant",
+      "intro": "A hydropower site at the Oberesslingen weir.",
+      "about": "The plant uses the change in water level at the weir. From the public bank you can pick out the powerhouse and compare the upstream and downstream water surfaces.",
+      "tip": "Start on the Neckar bank and stick to public paths for views of the plant exterior.",
+      "photo": "Shoot diagonally from the bank to include both the powerhouse and the water.",
+      "route": [
+        "Start on the Neckar bank and stick to public paths for views of the plant exterior.",
+        "Shoot diagonally from the bank to include both the powerhouse and the water."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Use Oberesslingen as the starting point for the last stretch and follow public paths to the Neckar bank.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "上埃斯林根水电站",
+      "intro": "上埃斯林根拦河堰旁的水力设施。",
+      "about": "电站利用拦河堰形成的落差。从公共河岸可以辨认厂房，并比较上下游水面的高低。",
+      "tip": "从内卡河岸出发，沿公共道路找厂房外观和上、下游视角。",
+      "photo": "从岸边斜拍，把厂房和河面放进同一画面。",
+      "route": [
+        "从内卡河岸出发，沿公共道路找厂房外观和上、下游视角。",
+        "从岸边斜拍，把厂房和河面放进同一画面。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "到上埃斯林根后，经公共通道步行至内卡河岸。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "schleuse-oberesslingen",
+    "group": 2,
+    "address": "Neckarufer, Schleuse Oberesslingen",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://commons.wikimedia.org/wiki/Esslingen_am_Neckar#Neckar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Schleuse_Oberesslingen_Oberwasser.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Schleuse Oberesslingen",
+      "intro": "Eine Schiffsschleuse an der Neckarwasserstraße.",
+      "about": "Die Schleusenkammer überwindet für Schiffe den Höhenunterschied am Neckar. Bei einem vorbeifahrenden Schiff lässt sich beobachten, wie Tore und Kammer zusammenarbeiten.",
+      "tip": "Suche den Blick von einem öffentlichen Uferabschnitt. Betriebswege und Schleusentore bleiben dem Personal vorbehalten.",
+      "photo": "Fotografiere längs der Kammer, damit die Richtung der Schifffahrt ins Bild kommt.",
+      "route": [
+        "Suche den Blick von einem öffentlichen Uferabschnitt. Betriebswege und Schleusentore bleiben dem Personal vorbehalten.",
+        "Fotografiere längs der Kammer, damit die Richtung der Schifffahrt ins Bild kommt."
+      ],
+      "operator": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes",
+      "hours": "",
+      "tickets": "",
+      "travel": "Nutze Oberesslingen als Ziel für die Anfahrt und gehe von dort über öffentliche Wege zum Neckarufer.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Oberesslingen Lock",
+      "intro": "A working navigation lock on the Neckar waterway.",
+      "about": "The lock chamber lets ships pass between different water levels. If a boat is passing, watch how the gates and chamber work together.",
+      "tip": "Find a viewpoint on a public stretch of bank. Keep off service paths and away from the lock gates.",
+      "photo": "Shoot along the chamber to show the line ships take through the lock.",
+      "route": [
+        "Find a viewpoint on a public stretch of bank. Keep off service paths and away from the lock gates.",
+        "Shoot along the chamber to show the line ships take through the lock."
+      ],
+      "operator": "German Federal Waterways and Shipping Administration",
+      "hours": "",
+      "tickets": "",
+      "travel": "Use Oberesslingen as the starting point for the last stretch and follow public paths to the Neckar bank.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "上埃斯林根船闸",
+      "intro": "内卡航道上一处仍在使用的船闸。",
+      "about": "闸室帮助船只跨越上下游水位差。遇到过闸船只时，可以观察闸门和闸室如何配合。",
+      "tip": "在公共河岸找观景位置，避开检修通道和闸门区域。",
+      "photo": "沿闸室纵向取景，把船只通过的方向拍出来。",
+      "route": [
+        "在公共河岸找观景位置，避开检修通道和闸门区域。",
+        "沿闸室纵向取景，把船只通过的方向拍出来。"
+      ],
+      "operator": "德国联邦水道和航运管理局",
+      "hours": "",
+      "tickets": "",
+      "travel": "到上埃斯林根后，经公共通道步行至内卡河岸。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "lammgarten",
+    "group": 2,
+    "address": "Lammgarten, Oberesslingen",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/freizeit-und-engagement/naherholung/gruenanlagen-und-parks",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lammgarten_Oberesslingen1.JPG",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Lammgarten",
+      "intro": "Eine grüne Pause im Stadtteil Oberesslingen.",
+      "about": "Die Grünanlage öffnet einen kleinen Freiraum zwischen den Wohnstraßen. Ein Besuch passt zu einem Spaziergang durch Oberesslingen mit seiner Martinskirche.",
+      "tip": "Im Stadtteil den beschilderten öffentlichen Zugang nehmen und auf den Parkwegen bleiben.",
+      "photo": "Vom Parkweg Grünfläche und angrenzenden Straßenrand in einem Bild zeigen.",
+      "route": [
+        "Im Stadtteil den beschilderten öffentlichen Zugang nehmen und auf den Parkwegen bleiben.",
+        "Vom Parkweg Grünfläche und angrenzenden Straßenrand in einem Bild zeigen."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Lammgarten",
+      "intro": "A green break in the Oberesslingen neighbourhood.",
+      "about": "The grounds open up a small green space between residential streets. It fits into a walk through Oberesslingen that also takes in Martinskirche.",
+      "tip": "Use the public neighbourhood entrance and follow the paths through the park.",
+      "photo": "From the path, frame the green space with the adjoining street edge.",
+      "route": [
+        "Use the public neighbourhood entrance and follow the paths through the park.",
+        "From the path, frame the green space with the adjoining street edge."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "兰姆花园",
+      "intro": "上埃斯林根住宅区里一处适合歇脚的绿地。",
+      "about": "花园在住宅街之间留出一片开阔空间。可以把这里和马丁教堂串成一段社区散步路线。",
+      "tip": "从住宅区的公共入口进入，沿园路走一圈。",
+      "photo": "在园路上把近景绿地和远处住宅街边界一起拍入。",
+      "route": [
+        "从住宅区的公共入口进入，沿园路走一圈。",
+        "在园路上把近景绿地和远处住宅街边界一起拍入。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "diakonissengarten",
+    "group": 2,
+    "address": "Diakonissengarten, Oberesslingen",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/freizeit-und-engagement/naherholung/gruenanlagen-und-parks",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Diakonissengarten_Oberesslingen.JPG",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Diakonissengarten",
+      "intro": "Ein Quartierspark mit Spielplatz in Oberesslingen.",
+      "about": "Der Garten verbindet Grünfläche und Spielbereich in einem Wohnviertel. Familien können hier eine Pause einlegen und die Stadtteilrunde danach fortsetzen.",
+      "tip": "Zu Fuß über den öffentlichen Zugang hineingehen und Spielwege für Kinder freihalten.",
+      "photo": "Vom Randweg ins Grün fotografieren und andere Besucher aus dem Bild lassen.",
+      "route": [
+        "Zu Fuß über den öffentlichen Zugang hineingehen und Spielwege für Kinder freihalten.",
+        "Vom Randweg ins Grün fotografieren und andere Besucher aus dem Bild lassen."
+      ],
+      "operator": "Stadt Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Deaconesses’ Garden",
+      "intro": "A neighbourhood garden and playground in Oberesslingen.",
+      "about": "The space brings greenery and a play area together in a residential quarter. It makes an easy family stop on a walk around the neighbourhood.",
+      "tip": "Enter on foot from the public side and leave clear space around the play area.",
+      "photo": "Shoot into the greenery from a perimeter path, keeping visitors out of the shot.",
+      "route": [
+        "Enter on foot from the public side and leave clear space around the play area.",
+        "Shoot into the greenery from a perimeter path, keeping visitors out of the shot."
+      ],
+      "operator": "City of Esslingen am Neckar",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "女执事花园",
+      "intro": "上埃斯林根住宅区的一座社区公园和儿童游乐场。",
+      "about": "花园把绿地和儿童活动区放在同一个街区空间里，适合家庭散步途中停一停。",
+      "tip": "从公共入口步行进入，在游乐区注意留出儿童活动空间。",
+      "photo": "从外围园路往绿地方向拍摄，避开其他游客。",
+      "route": [
+        "从公共入口步行进入，在游乐区注意留出儿童活动空间。",
+        "从外围园路往绿地方向拍摄，避开其他游客。"
+      ],
+      "operator": "内卡河畔埃斯林根市政府",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "martinskirche",
+    "group": 1,
+    "address": "Schorndorfer Straße 42, Oberesslingen",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.kirchbau.de/300_datenblatt.php?id=66",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_a.N._-_Oberesslingen_-_Martinskirche_-_Ansicht_vom_Friedhof_%28quer%29.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Martinskirche Oberesslingen",
+      "intro": "Die historische evangelische Kirche im Ortskern von Oberesslingen.",
+      "about": "Kirchturm und Kirchhof markieren das alte Zentrum des heutigen Stadtteils. Vom Kirchhof aus ist das Verhältnis zwischen dem Turm und dem breiteren Kirchenschiff besonders gut zu sehen.",
+      "tip": "Geh nach dem Blick von der Straße um die Kirche, soweit der Kirchhof zugänglich ist.",
+      "photo": "Turm und Schiff vom Rand des Kirchhofs schräg aufnehmen.",
+      "route": [
+        "Geh nach dem Blick von der Straße um die Kirche, soweit der Kirchhof zugänglich ist.",
+        "Turm und Schiff vom Rand des Kirchhofs schräg aufnehmen."
+      ],
+      "operator": "Evangelische Kirche in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Martin’s Church, Oberesslingen",
+      "intro": "The historic Protestant church at the centre of old Oberesslingen.",
+      "about": "The tower and churchyard mark the old centre of the present-day district. From the churchyard you can compare the tower with the wider nave.",
+      "tip": "Look from the street first, then circle the church where the churchyard is open.",
+      "photo": "Frame tower and nave diagonally from the edge of the churchyard.",
+      "route": [
+        "Look from the street first, then circle the church where the churchyard is open.",
+        "Frame tower and nave diagonally from the edge of the churchyard."
+      ],
+      "operator": "Protestant Church in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "上埃斯林根马丁教堂",
+      "intro": "上埃斯林根旧聚落中心的历史教堂。",
+      "about": "教堂的塔楼和院落保留了原聚落中心的格局。从院边最容易看清高塔与较宽的中殿如何相接。",
+      "tip": "先在街上看整体，再沿开放的院路绕到侧面。",
+      "photo": "从院落边缘斜拍，把塔楼和中殿放在一张照片里。",
+      "route": [
+        "先在街上看整体，再沿开放的院路绕到侧面。",
+        "从院落边缘斜拍，把塔楼和中殿放在一张照片里。"
+      ],
+      "operator": "埃斯林根新教教会",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "albertus-magnus-kirche",
+    "group": 1,
+    "address": "Hasenrainweg 40",
+    "municipality": "Esslingen am Neckar",
+    "indoor": true,
+    "source": "https://katholische-kirche-esslingen.de/spiritualitaet/da-sein/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_a.N._-_Oberesslingen_-_Albertus-Magnus-Kirche_-_Ansicht_von_Osten_mit_Morgenlicht.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "St. Albertus Magnus",
+      "intro": "Eine katholische Kirche am Hasenrainweg in Oberesslingen.",
+      "about": "Der Bau bietet einen anderen Blick auf Esslingens Kirchenarchitektur als die gotischen Bauwerke im Zentrum. Achte auf die großen, klar gegliederten Flächen der Außenansicht.",
+      "tip": "Geh den Hasenrainweg bis zum Eingang. Besichtige den Innenraum in einer ruhigen Phase zwischen Gottesdiensten.",
+      "photo": "Vom öffentlichen Weg an der Ostseite die großen Flächen im Morgenlicht fotografieren.",
+      "route": [
+        "Geh den Hasenrainweg bis zum Eingang. Besichtige den Innenraum in einer ruhigen Phase zwischen Gottesdiensten.",
+        "Vom öffentlichen Weg an der Ostseite die großen Flächen im Morgenlicht fotografieren."
+      ],
+      "operator": "Katholische Kirche Esslingen",
+      "hours": "Ab 8 Uhr, im Winter bis 17 Uhr, im Sommer bis 18 Uhr.",
+      "tickets": "Eintritt zum Gebet und zur individuellen Besichtigung frei.",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Albertus Magnus Church",
+      "intro": "A Catholic church on Hasenrainweg in Oberesslingen.",
+      "about": "The building offers a different view of Esslingen’s church architecture from the Gothic churches downtown. Look for the large, clearly divided surfaces on the outside.",
+      "tip": "Walk up Hasenrainweg to the entrance. Visit the interior in a quiet interval between services.",
+      "photo": "From the public path on the east side, capture the broad surfaces in morning light.",
+      "route": [
+        "Walk up Hasenrainweg to the entrance. Visit the interior in a quiet interval between services.",
+        "From the public path on the east side, capture the broad surfaces in morning light."
+      ],
+      "operator": "Catholic Church in Esslingen",
+      "hours": "Opens at 8 am, closing at 5 pm in winter and 6 pm in summer.",
+      "tickets": "Free entry for prayer or a quiet individual visit.",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "圣阿尔伯特教堂",
+      "intro": "上埃斯林根 Hasenrainweg 路上的天主教堂。",
+      "about": "这座教堂提供了与老城哥特式教堂不同的建筑体验。外观的大片墙面以及分割方式值得从街上细看。",
+      "tip": "沿 Hasenrainweg 走到入口，在两场礼拜之间较安静的时间参观室内。",
+      "photo": "从东侧公共路面取景，晨光下更容易拍出外墙的大块面。",
+      "route": [
+        "沿 Hasenrainweg 走到入口，在两场礼拜之间较安静的时间参观室内。",
+        "从东侧公共路面取景，晨光下更容易拍出外墙的大块面。"
+      ],
+      "operator": "埃斯林根天主教会",
+      "hours": "8:00 开门，冬季 17:00 关闭，夏季 18:00 关闭。",
+      "tickets": "祈祷或个人安静参观免费。",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "st-bernhardt-kirche",
+    "group": 1,
+    "address": "St. Bernhardt, Seracher Straße",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/leben-und-lernen/zuhause-in-esslingen/glaube-und-kirche",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ESStBernhardtKirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "St.-Bernhardt-Kirche",
+      "intro": "Eine Kirche am Hang nördlich der Esslinger Altstadt.",
+      "about": "Die Kirche verankert den alten Ortskern von St. Bernhardt oberhalb der Innenstadt. Ein Wechsel zwischen Hang- und Straßenseite macht die Geländestufe sichtbar.",
+      "tip": "Die Seracher Straße als Ausgangspunkt nehmen und den Hangabschnitt gemütlich angehen.",
+      "photo": "Von der ansteigenden Straßenseite die Kirche leicht schräg aufnehmen.",
+      "route": [
+        "Die Seracher Straße als Ausgangspunkt nehmen und den Hangabschnitt gemütlich angehen.",
+        "Von der ansteigenden Straßenseite die Kirche leicht schräg aufnehmen."
+      ],
+      "operator": "Evangelische Kirche in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Bernhardt Church",
+      "intro": "A neighbourhood church on the slope above the old town.",
+      "about": "The church anchors the old centre of St Bernhardt above downtown Esslingen. Comparing the uphill and street-side views shows how the building fits the slope.",
+      "tip": "Start from Seracher Straße and take the climb at an easy pace.",
+      "photo": "Shoot diagonally from the rising street to show how the church sits on the hill.",
+      "route": [
+        "Start from Seracher Straße and take the climb at an easy pace.",
+        "Shoot diagonally from the rising street to show how the church sits on the hill."
+      ],
+      "operator": "Protestant Church in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "圣伯恩哈特教堂",
+      "intro": "老城以北坡地上的社区教堂。",
+      "about": "教堂坐落在圣伯恩哈特旧聚落的中心，从老城上来可以感到海拔的变化。绕到街面和坡面分别看，建筑与高差的关系更清楚。",
+      "tip": "从 Seracher Straße 出发，给坡路留一点时间。",
+      "photo": "在街面上坡的一侧斜拍，带出教堂脚下的坡地。",
+      "route": [
+        "从 Seracher Straße 出发，给坡路留一点时间。",
+        "在街面上坡的一侧斜拍，带出教堂脚下的坡地。"
+      ],
+      "operator": "埃斯林根新教教会",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "suedkirche",
+    "group": 1,
+    "address": "Spitalsteige 3",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://strasse-der-moderne.de/kirchen/esslingen-suedkirche/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ES_S%C3%BCdkirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Südkirche Pliensauvorstadt",
+      "intro": "Ein evangelischer Kirchenbau im Viertel südlich des Neckars.",
+      "about": "Die Südkirche gehört zum Stadtbild der Pliensauvorstadt. Im Straßenraum fällt zuerst der Turm auf, aus der Nähe lässt sich der Übergang zum Kirchenschiff beobachten.",
+      "tip": "Vom südlichen Neckarufer in die Wohnstraßen des Viertels gehen und den Turm als Orientierung nutzen.",
+      "photo": "Vom gegenüberliegenden Gehweg Turm und Kirchenschiff zusammen fotografieren.",
+      "route": [
+        "Vom südlichen Neckarufer in die Wohnstraßen des Viertels gehen und den Turm als Orientierung nutzen.",
+        "Vom gegenüberliegenden Gehweg Turm und Kirchenschiff zusammen fotografieren."
+      ],
+      "operator": "Evangelische Kirche in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "South Church, Pliensauvorstadt",
+      "intro": "A Protestant church in the district south of the Neckar.",
+      "about": "The church is part of the Pliensauvorstadt skyline. Its tower stands out from the street, while close up you can see where it meets the nave.",
+      "tip": "From the south bank of the Neckar, head into the residential streets and use the tower as a guide.",
+      "photo": "Use the opposite pavement to fit the tower and nave into the same frame.",
+      "route": [
+        "From the south bank of the Neckar, head into the residential streets and use the tower as a guide.",
+        "Use the opposite pavement to fit the tower and nave into the same frame."
+      ],
+      "operator": "Protestant Church in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "普利恩绍前城南教堂",
+      "intro": "内卡河南岸街区中的新教教堂。",
+      "about": "南教堂是这个住宅街区辨识度很高的建筑。远处先见到塔楼，走近后可以看塔楼与中殿的衔接。",
+      "tip": "从内卡河南岸走入住宅街，用塔楼辨认方向。",
+      "photo": "在对面人行道取景，把塔楼和中殿同时拍下。",
+      "route": [
+        "从内卡河南岸走入住宅街，用塔楼辨认方向。",
+        "在对面人行道取景，把塔楼和中殿同时拍下。"
+      ],
+      "operator": "埃斯林根新教教会",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "christuskirche-zollberg",
+    "group": 1,
+    "address": "Zollberg",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/leben-und-lernen/zuhause-in-esslingen/glaube-und-kirche",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_Zollberg_Christuskirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Christuskirche Zollberg",
+      "intro": "Ein moderner Kirchenbau im Wohnviertel auf dem Zollberg.",
+      "about": "Die kantige Silhouette hebt sich von der Bebauung der Nachbarschaft ab. Auf einem kurzen Rundgang lassen sich die Kirche und St. Augustinus als zwei unterschiedliche Ortsmarken vergleichen.",
+      "tip": "Plane die Kirche als Haltepunkt auf einem Gang durch das Wohnviertel ein. Besichtige den Innenraum zu einem Gemeindetermin.",
+      "photo": "Von einem öffentlichen Gehweg mit etwas Abstand die Dachlinie aufnehmen.",
+      "route": [
+        "Plane die Kirche als Haltepunkt auf einem Gang durch das Wohnviertel ein. Besichtige den Innenraum zu einem Gemeindetermin.",
+        "Von einem öffentlichen Gehweg mit etwas Abstand die Dachlinie aufnehmen."
+      ],
+      "operator": "Evangelische Kirche in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Christ Church, Zollberg",
+      "intro": "A modern church in the residential area on Zollberg hill.",
+      "about": "The angular silhouette stands out from the surrounding buildings. A short neighbourhood walk lets you compare it with St Augustine’s as two distinct local landmarks.",
+      "tip": "Treat the church as a stop on a walk through Zollberg. Use a parish event for a visit inside.",
+      "photo": "Step back on a public pavement to capture the roofline.",
+      "route": [
+        "Treat the church as a stop on a walk through Zollberg. Use a parish event for a visit inside.",
+        "Step back on a public pavement to capture the roofline."
+      ],
+      "operator": "Protestant Church in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "措尔贝格基督教堂",
+      "intro": "措尔贝格坡顶住宅区的一座现代教堂。",
+      "about": "教堂棱角鲜明的轮廓在附近住宅中很醒目。散步时可以连看圣奥古斯丁教堂，比较两座社区地标。",
+      "tip": "把这里作为街区散步的一站，进室内可选堂区对外活动时间。",
+      "photo": "在公共人行道上退后几步，给完整屋顶线条留空间。",
+      "route": [
+        "把这里作为街区散步的一站，进室内可选堂区对外活动时间。",
+        "在公共人行道上退后几步，给完整屋顶线条留空间。"
+      ],
+      "operator": "埃斯林根新教教会",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "st-augustinus-zollberg",
+    "group": 1,
+    "address": "Waldheimstraße 10",
+    "municipality": "Esslingen am Neckar",
+    "indoor": true,
+    "source": "https://katholische-kirche-esslingen.de/spiritualitaet/da-sein/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_Zollberg_Augustinuskirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "St. Augustinus Zollberg",
+      "intro": "Eine offene katholische Kirche an der Waldheimstraße.",
+      "about": "Die Pfarrkirche ist ein ruhiger Halt im Wohnviertel. Geh vom Vorplatz zum Eingang und vergleiche die Außenwirkung mit dem konzentrierten Innenraum.",
+      "tip": "Vom Gehweg über den Vorplatz eintreten und bei Gottesdiensten vor der Tür warten.",
+      "photo": "Den Eingangsbereich vom Vorplatz aus leicht seitlich aufnehmen.",
+      "route": [
+        "Vom Gehweg über den Vorplatz eintreten und bei Gottesdiensten vor der Tür warten.",
+        "Den Eingangsbereich vom Vorplatz aus leicht seitlich aufnehmen."
+      ],
+      "operator": "Katholische Kirche Esslingen",
+      "hours": "Ab 9 Uhr, im Winter bis 17 Uhr, im Sommer bis 18 Uhr.",
+      "tickets": "Eintritt zum Gebet und zur individuellen Besichtigung frei.",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Augustine’s Church, Zollberg",
+      "intro": "An open Catholic church on Waldheimstraße.",
+      "about": "The parish church makes a quiet stop in the residential district. From the forecourt to the doorway, compare how the building addresses the street with the quieter space inside.",
+      "tip": "Cross the forecourt from the public pavement and wait outside if a service is in progress.",
+      "photo": "Frame the entrance at a slight angle from the forecourt.",
+      "route": [
+        "Cross the forecourt from the public pavement and wait outside if a service is in progress.",
+        "Frame the entrance at a slight angle from the forecourt."
+      ],
+      "operator": "Catholic Church in Esslingen",
+      "hours": "Opens at 9 am, closing at 5 pm in winter and 6 pm in summer.",
+      "tickets": "Free entry for prayer or a quiet individual visit.",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "措尔贝格圣奥古斯丁教堂",
+      "intro": "Waldheimstraße 路上一座开放参观的天主教教堂。",
+      "about": "这座堂区教堂适合在住宅街散步途中短暂停留。由前院走到门口，可比较教堂朝向街区的外观与安静的内部空间。",
+      "tip": "从人行道经过前院入内，遇到礼拜时先在门外等候。",
+      "photo": "站在前院稍偏侧面的位置拍入口。",
+      "route": [
+        "从人行道经过前院入内，遇到礼拜时先在门外等候。",
+        "站在前院稍偏侧面的位置拍入口。"
+      ],
+      "operator": "埃斯林根天主教会",
+      "hours": "9:00 开门，冬季 17:00 关闭，夏季 18:00 关闭。",
+      "tickets": "祈祷或个人安静参观免费。",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "liebfrauenkirche-mettingen",
+    "group": 1,
+    "address": "Mettingen",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/leben-und-lernen/zuhause-in-esslingen/glaube-und-kirche",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Liebfrauenkirche_Mettingen_Esslingen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Liebfrauenkirche Mettingen",
+      "intro": "Die Dorfkirche des alten Mettinger Ortskerns.",
+      "about": "Der Kirchenbau erinnert an Mettingen als eigenständigen Ort im Neckartal. Die engen Straßen rund um die Kirche zeigen, wie dicht der historische Kern bebaut ist.",
+      "tip": "Vom Bahnhof Mettingen in den alten Ortskern gehen und die Kirche von den öffentlichen Gassen aus ansehen.",
+      "photo": "Aus einer Gasse Turm und benachbarte Häuser gemeinsam ins Bild nehmen.",
+      "route": [
+        "Vom Bahnhof Mettingen in den alten Ortskern gehen und die Kirche von den öffentlichen Gassen aus ansehen.",
+        "Aus einer Gasse Turm und benachbarte Häuser gemeinsam ins Bild nehmen."
+      ],
+      "operator": "Evangelische Kirchengemeinde Mettingen-Brühl-Weil",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Church of Our Lady, Mettingen",
+      "intro": "The village church in Mettingen’s old centre.",
+      "about": "The building recalls Mettingen’s earlier life as a settlement in its own right. The narrow streets around it show how closely packed the historic centre is.",
+      "tip": "Walk from Mettingen station into the old centre and see the church from the public lanes.",
+      "photo": "Frame the tower together with neighbouring houses from one of the lanes.",
+      "route": [
+        "Walk from Mettingen station into the old centre and see the church from the public lanes.",
+        "Frame the tower together with neighbouring houses from one of the lanes."
+      ],
+      "operator": "Protestant parish of Mettingen-Brühl-Weil",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "梅廷根圣母教堂",
+      "intro": "梅廷根旧聚落中心的村镇教堂。",
+      "about": "这座教堂让人想起梅廷根还是内卡河谷独立聚落时的生活。绕教堂看一圈，可以看到旧聚落街巷紧凑的布局。",
+      "tip": "从 Mettingen 站步行进入老街区，沿公共巷道参观教堂外观。",
+      "photo": "从一条较窄的巷道取景，让塔楼和邻屋一起入镜。",
+      "route": [
+        "从 Mettingen 站步行进入老街区，沿公共巷道参观教堂外观。",
+        "从一条较窄的巷道取景，让塔楼和邻屋一起入镜。"
+      ],
+      "operator": "梅廷根—布吕尔—魏尔新教堂区",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "lukaskirche-weil",
+    "group": 1,
+    "address": "Weil",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/leben-und-lernen/zuhause-in-esslingen/glaube-und-kirche",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_Weil_Lukaskirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Lukaskirche Weil",
+      "intro": "Die evangelische Kirche im Esslinger Stadtteil Weil.",
+      "about": "Die Kirche gehört zur jüngeren Schicht der Esslinger Sakralarchitektur. Von den Wohnstraßen aus lässt sich gut sehen, wie sie als Bau für das umliegende Quartier angelegt ist.",
+      "tip": "Mit dem Bus nach Weil fahren und die letzten Meter durch den Stadtteil gehen.",
+      "photo": "Vom öffentlichen Weg den gesamten Baukörper mit etwas Umgebung aufnehmen.",
+      "route": [
+        "Mit dem Bus nach Weil fahren und die letzten Meter durch den Stadtteil gehen.",
+        "Vom öffentlichen Weg den gesamten Baukörper mit etwas Umgebung aufnehmen."
+      ],
+      "operator": "Evangelische Kirchengemeinde Mettingen-Brühl-Weil",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Luke’s Church, Weil",
+      "intro": "The Protestant church of Esslingen’s Weil district.",
+      "about": "The church belongs to a more recent layer of religious architecture in Esslingen. The surrounding streets show how it sits in the neighbourhood it was built to serve.",
+      "tip": "Take the bus to Weil and walk the last stretch through the district.",
+      "photo": "From the public footway, frame the whole building with some of its surroundings.",
+      "route": [
+        "Take the bus to Weil and walk the last stretch through the district.",
+        "From the public footway, frame the whole building with some of its surroundings."
+      ],
+      "operator": "Protestant parish of Mettingen-Brühl-Weil",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "魏尔圣路加教堂",
+      "intro": "埃斯林根魏尔城区的新教教堂。",
+      "about": "与老城中世纪教堂相比，这座教堂属于较晚的本地宗教建筑。站在邻近住宅街，可以观察教堂与社区如何相接。",
+      "tip": "搭公交到 Weil，再穿过街区走完最后一段路。",
+      "photo": "从公共步道取景，把建筑整体和少量街区环境留在画面里。",
+      "route": [
+        "搭公交到 Weil，再穿过街区走完最后一段路。",
+        "从公共步道取景，把建筑整体和少量街区环境留在画面里。"
+      ],
+      "operator": "梅廷根—布吕尔—魏尔新教堂区",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "michaelskirche-berkheim",
+    "group": 1,
+    "address": "Berkheim",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/leben-und-lernen/zuhause-in-esslingen/glaube-und-kirche",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_Berkheim_Michaelskirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Michaelskirche Berkheim",
+      "intro": "Eine historische Kirche im höher gelegenen Berkheimer Ortskern.",
+      "about": "Die evangelische Michaelskirche steht im älteren Siedlungsbereich von Berkheim. Ihre kompakte Silhouette gehört zum Ortsbild und lässt sich gut auf einer kurzen Runde durch den Kern entdecken.",
+      "tip": "Vom Bus in Berkheim in den alten Kern gehen und den Außenbereich bei Tageslicht ansehen.",
+      "photo": "Von einem öffentlichen Weg den Turm zusammen mit dem Anschluss des Kirchenschiffs aufnehmen.",
+      "route": [
+        "Vom Bus in Berkheim in den alten Kern gehen und den Außenbereich bei Tageslicht ansehen.",
+        "Von einem öffentlichen Weg den Turm zusammen mit dem Anschluss des Kirchenschiffs aufnehmen."
+      ],
+      "operator": "Evangelische Kirche in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Michael’s Church, Berkheim",
+      "intro": "A historic church in Berkheim’s hilltop neighbourhood.",
+      "about": "The Protestant church stands in the older part of Berkheim. Its compact outline makes it an easy landmark on a walk through the historic centre.",
+      "tip": "Get off the bus in Berkheim and head into the old centre for daylight views outside.",
+      "photo": "Frame the tower and its join with the nave from a public path.",
+      "route": [
+        "Get off the bus in Berkheim and head into the old centre for daylight views outside.",
+        "Frame the tower and its join with the nave from a public path."
+      ],
+      "operator": "Protestant Church in Esslingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "贝克海姆圣米迦勒教堂",
+      "intro": "贝克海姆高地旧聚落内的历史教堂。",
+      "about": "这座新教教堂位于贝克海姆较老的居住区。短距离走过旧聚落时，紧凑的教堂轮廓很容易辨认。",
+      "tip": "在 Berkheim 下公交，步行至旧聚落中心，白天更适合看外观。",
+      "photo": "从公共通道取景，重点拍塔楼与中殿连接的部分。",
+      "route": [
+        "在 Berkheim 下公交，步行至旧聚落中心，白天更适合看外观。",
+        "从公共通道取景，重点拍塔楼与中殿连接的部分。"
+      ],
+      "operator": "埃斯林根新教教会",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "st-maria-berkheim",
+    "group": 1,
+    "address": "Christian-Knayer-Straße 10",
+    "municipality": "Esslingen am Neckar",
+    "indoor": true,
+    "source": "https://katholische-kirche-esslingen.de/spiritualitaet/da-sein/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_am_Neckar_Berkheim_Mariakirche.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "St. Maria Berkheim",
+      "intro": "Die katholische Pfarrkirche in der Christian-Knayer-Straße.",
+      "about": "Der Bau ergänzt die ältere Michaelskirche um ein anderes Kapitel der Berkheimer Ortsgeschichte. Bei einem kurzen Innenbesuch lässt sich der Blick vom Eingang zum Altar nachvollziehen.",
+      "tip": "Von der Christian-Knayer-Straße zum Eingang gehen und leise bleiben, wenn Besucher beten.",
+      "photo": "Den Eingangsbereich vom Straßenraum aus leicht seitlich fotografieren.",
+      "route": [
+        "Von der Christian-Knayer-Straße zum Eingang gehen und leise bleiben, wenn Besucher beten.",
+        "Den Eingangsbereich vom Straßenraum aus leicht seitlich fotografieren."
+      ],
+      "operator": "Katholische Kirche Esslingen",
+      "hours": "Ab 8:30 Uhr, im Winter bis 17 Uhr, im Sommer bis 18 Uhr.",
+      "tickets": "Eintritt zum Gebet und zur individuellen Besichtigung frei.",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "St Mary’s Church, Berkheim",
+      "intro": "The Catholic parish church on Christian-Knayer-Straße.",
+      "about": "This building adds another chapter to the local history told by the older St Michael’s Church. A short look inside reveals the sightline from the entrance towards the altar.",
+      "tip": "Approach from Christian-Knayer-Straße and keep quiet while people are praying.",
+      "photo": "Photograph the entrance from a slight angle on the street side.",
+      "route": [
+        "Approach from Christian-Knayer-Straße and keep quiet while people are praying.",
+        "Photograph the entrance from a slight angle on the street side."
+      ],
+      "operator": "Catholic Church in Esslingen",
+      "hours": "Opens at 8:30 am, closing at 5 pm in winter and 6 pm in summer.",
+      "tickets": "Free entry for prayer or a quiet individual visit.",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "贝克海姆圣玛利亚教堂",
+      "intro": "Christian-Knayer-Straße 路上的天主教堂区教堂。",
+      "about": "和同一城区的圣米迦勒教堂一起看，可以读出贝克海姆宗教建筑的不同阶段。短暂入内时可观察入口至祭坛的视线。",
+      "tip": "从 Christian-Knayer-Straße 走到正门，有人祈祷时保持安静。",
+      "photo": "从街边略偏侧的位置拍教堂入口。",
+      "route": [
+        "从 Christian-Knayer-Straße 走到正门，有人祈祷时保持安静。",
+        "从街边略偏侧的位置拍教堂入口。"
+      ],
+      "operator": "埃斯林根天主教会",
+      "hours": "8:30 开门，冬季 17:00 关闭，夏季 18:00 关闭。",
+      "tickets": "祈祷或个人安静参观免费。",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "sirnauer-brunnen",
+    "group": 0,
+    "address": "Ortsmitte Sirnau",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://www.esslingen.de/stadt-und-politik/stadtportraet/brunnen",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sirnau_Brunnen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Sirnauer Brunnen",
+      "intro": "Ein kleiner Orientierungspunkt im Ortskern von Sirnau.",
+      "about": "Der Brunnen lenkt den Blick auf den Wohnort Sirnau abseits der großen Straßen im Neckartal. Er eignet sich als kurze Pause auf einem Weg zwischen Ortskern und Neckarufer.",
+      "tip": "Vom Ortskern aus zu Fuß zum Brunnen gehen und danach Richtung Neckar weiterlaufen.",
+      "photo": "Den Brunnen vom öffentlichen Weg mit der umgebenden Bebauung aufnehmen.",
+      "route": [
+        "Vom Ortskern aus zu Fuß zum Brunnen gehen und danach Richtung Neckar weiterlaufen.",
+        "Den Brunnen vom öffentlichen Weg mit der umgebenden Bebauung aufnehmen."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Sirnau Fountain",
+      "intro": "A small landmark in the centre of Sirnau.",
+      "about": "The fountain draws attention to the residential centre of Sirnau, away from the busy roads of the Neckar valley. It makes a short pause between the neighbourhood and the riverbank.",
+      "tip": "Walk to the fountain from the district centre, then continue towards the Neckar.",
+      "photo": "Frame the fountain and its surroundings from the public path.",
+      "route": [
+        "Walk to the fountain from the district centre, then continue towards the Neckar.",
+        "Frame the fountain and its surroundings from the public path."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "西尔瑙喷泉",
+      "intro": "西尔瑙社区中心一处易辨认的小地标。",
+      "about": "喷泉把视线从内卡河谷的主干道引向西尔瑙住宅街。由社区中心走到河岸时，适合在这里停一会儿。",
+      "tip": "从西尔瑙中心走至喷泉，随后往内卡河方向继续散步。",
+      "photo": "从公共路面把喷泉和周围的街区建筑一同拍下。",
+      "route": [
+        "从西尔瑙中心走至喷泉，随后往内卡河方向继续散步。",
+        "从公共路面把喷泉和周围的街区建筑一同拍下。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "katharinenstaffel-brunnen",
+    "group": 0,
+    "address": "Katharinenstaffel",
+    "municipality": "Esslingen am Neckar",
+    "indoor": false,
+    "source": "https://ped-es.de/brennpunkte/katharinenstaffel/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ES_Katharinenstaffel_Brunnen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Brunnen an der Katharinenstaffel",
+      "intro": "Ein Brunnen am städtischen Treppenweg.",
+      "about": "Die Staffel macht den Übergang vom flachen Stadtraum zum Hang sichtbar. Der Brunnen ist ein eigener kurzer Halt und hilft, die Steigung beim Auf- oder Abstieg in Abschnitte zu teilen.",
+      "tip": "Auf den Stufen zur Seite treten, wenn du stehen bleibst. Für einen stufenfreien Besuch den Standort von der Straße aus ansteuern.",
+      "photo": "Am Rand der Staffel Brunnen und ansteigende Stufen gemeinsam ins Bild nehmen.",
+      "route": [
+        "Auf den Stufen zur Seite treten, wenn du stehen bleibst. Für einen stufenfreien Besuch den Standort von der Straße aus ansteuern.",
+        "Am Rand der Staffel Brunnen und ansteigende Stufen gemeinsam ins Bild nehmen."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "Ab Esslingen (Neckar) die Haltestelle am Ziel in der VVS-Fahrplanauskunft wählen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Katharinenstaffel Fountain",
+      "intro": "A fountain beside a public stairway.",
+      "about": "The stairway shows where the flatter townscape gives way to the hillside. The fountain makes a natural pause on the way up or down.",
+      "tip": "Step aside when you stop on the stairs. For a step-free itinerary, consult the street approach before setting off.",
+      "photo": "From the side of the stairway, frame the fountain with the steps rising behind it.",
+      "route": [
+        "Step aside when you stop on the stairs. For a step-free itinerary, consult the street approach before setting off.",
+        "From the side of the stairway, frame the fountain with the steps rising behind it."
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "From Esslingen (Neckar) station, use the VVS planner to find the bus stop nearest the listed destination.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "卡塔琳娜阶梯喷泉",
+      "intro": "城市公共阶梯旁的一座喷泉。",
+      "about": "这段阶梯清楚地标出城市平地与坡地的交界。喷泉适合作为上坡或下坡途中的短暂停留点。",
+      "tip": "停步时靠阶梯一边站，需要避开台阶时先查街道路面入口。",
+      "photo": "贴阶梯一侧取景，把喷泉和上行的台阶一起拍进照片。",
+      "route": [
+        "停步时靠阶梯一边站，需要避开台阶时先查街道路面入口。",
+        "贴阶梯一侧取景，把喷泉和上行的台阶一起拍进照片。"
+      ],
+      "operator": "",
+      "hours": "",
+      "tickets": "",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 查询离景点最近的公交站。",
+      "stay": ""
+    }
+  },
+  {
+    "slug": "hundertwasserhaus-plochingen",
+    "group": 3,
+    "address": "Untere Marktstraße",
+    "municipality": "Plochingen",
+    "indoor": true,
+    "source": "https://www.plochingen.de/Hundertwasser",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:HundertwasserPlochingen-pjt3.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Hundertwasserhaus Plochingen",
+      "intro": "Farbige Fassaden und ein Turm über einem bewohnten Innenhof.",
+      "about": "Das Ensemble Wohnen unterm Regenturm bringt Hundertwassers Formensprache in ein bewohntes Quartier. Im Straßenraum fallen Farbbänder und unregelmäßige Fenster auf.",
+      "tip": "Vom Bahnhof zur Unteren Marktstraße laufen. Für den Hof eine gebuchte Führung wählen und Wohnbereiche respektieren.",
+      "photo": "Von der öffentlichen Straße den Turm über den niedrigeren Fassaden aufnehmen.",
+      "route": [
+        "Vom Bahnhof zur Unteren Marktstraße laufen. Für den Hof eine gebuchte Führung wählen und Wohnbereiche respektieren.",
+        "Von der öffentlichen Straße den Turm über den niedrigeren Fassaden aufnehmen."
+      ],
+      "operator": "",
+      "hours": "Außenansicht vom öffentlichen Straßenraum, Innenhof im Rahmen einer Führung.",
+      "tickets": "Die Außenansicht ist kostenlos. Führungen werden gesondert gebucht.",
+      "travel": "Nimm ab Esslingen (Neckar) einen Zug Richtung Plochingen und gehe ab dem Bahnhof zu Fuß weiter.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "Hundertwasser House, Plochingen",
+      "intro": "Colourful facades and a tower above a residential courtyard.",
+      "about": "The Living Under the Rain Tower complex brings Hundertwasser’s design to an inhabited quarter. The bands of colour and irregular windows stand out from the public street.",
+      "tip": "Walk from the station to Untere Marktstraße. Book a guided tour for the courtyard and respect residential areas.",
+      "photo": "From the public street, frame the tower rising above the lower facades.",
+      "route": [
+        "Walk from the station to Untere Marktstraße. Book a guided tour for the courtyard and respect residential areas.",
+        "From the public street, frame the tower rising above the lower facades."
+      ],
+      "operator": "",
+      "hours": "See the exterior from the public street. Visit the courtyard on a guided tour.",
+      "tickets": "The street view is free. Guided tours are booked separately.",
+      "travel": "Take a train from Esslingen (Neckar) to Plochingen and continue on foot from the station.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "普洛兴根百水屋",
+      "intro": "色彩鲜明的立面与居民院落上方的雨塔。",
+      "about": "雨塔下的住宅建筑群把百水先生的设计语言带入日常居住空间。站在公共街面可看彩色分带与不规则窗形。",
+      "tip": "从火车站走到 Untere Marktstraße。想看内院可参加预约导览，留意住户空间。",
+      "photo": "从公共街道抬头取景，拍雨塔从低层立面上方升起。",
+      "route": [
+        "从火车站走到 Untere Marktstraße。想看内院可参加预约导览，留意住户空间。",
+        "从公共街道抬头取景，拍雨塔从低层立面上方升起。"
+      ],
+      "operator": "",
+      "hours": "外观可从公共街道参观，内院随导览进入。",
+      "tickets": "街道外观免费，导览须另外预约。",
+      "travel": "由 Esslingen (Neckar) 搭列车至普洛兴根站，再步行前往。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "bruckenwasen",
+    "group": 3,
+    "address": "Im Bruckenwasen",
+    "municipality": "Plochingen",
+    "indoor": false,
+    "source": "https://www.kulturregion-stuttgart.de/plochingen-landschaftspark-bruckenwasen",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plochingen_-_Altstadt_-_Bruckenwasen_-_Ottosteg.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Landschaftspark Bruckenwasen",
+      "intro": "Uferpark an Neckar und Fils, entstanden aus der Landesgartenschau.",
+      "about": "Das Gelände der Gartenschau von 1998 verbindet Plochingens Stadtgebiet mit dem Zusammenfluss von Neckar und Fils. Der Ottosteg ist ein guter Übergang zwischen Stadtweg und Grünraum.",
+      "tip": "Vom Bahnhof zur Altstadt gehen, dann dem Weg zum Ottosteg und zum Ufer folgen.",
+      "photo": "Vom Zugang zum Ottosteg den Steg mit dem begrünten Parkufer fotografieren.",
+      "route": [
+        "Vom Bahnhof zur Altstadt gehen, dann dem Weg zum Ottosteg und zum Ufer folgen.",
+        "Vom Zugang zum Ottosteg den Steg mit dem begrünten Parkufer fotografieren."
+      ],
+      "operator": "Stadt Plochingen",
+      "hours": "Rund um die Uhr zugänglich.",
+      "tickets": "Kostenlos.",
+      "travel": "Nimm ab Esslingen (Neckar) einen Zug Richtung Plochingen und gehe ab dem Bahnhof zu Fuß weiter.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "Bruckenwasen Landscape Park",
+      "intro": "A riverside park created for a state garden show.",
+      "about": "The grounds of the 1998 garden show link Plochingen with the confluence of the Neckar and Fils. Ottosteg provides a good transition from the town walk to the riverside greenery.",
+      "tip": "Walk from the station into town, then follow the route to Ottosteg and the riverbank.",
+      "photo": "From the approach to Ottosteg, frame the bridge with the park’s green bank.",
+      "route": [
+        "Walk from the station into town, then follow the route to Ottosteg and the riverbank.",
+        "From the approach to Ottosteg, frame the bridge with the park’s green bank."
+      ],
+      "operator": "City of Plochingen",
+      "hours": "Open around the clock.",
+      "tickets": "Free.",
+      "travel": "Take a train from Esslingen (Neckar) to Plochingen and continue on foot from the station.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "布鲁肯瓦森河岸公园",
+      "intro": "由州园艺展场地发展而来的河滨公园。",
+      "about": "1998 年园艺展的场地把普洛兴根市区和内卡河、菲尔斯河汇流一带连在一起。奥托步桥是从街巷进入河滨绿地的过渡点。",
+      "tip": "从火车站往旧城，再顺路走向奥托步桥和河岸。",
+      "photo": "从奥托步桥的入口一端取景，让桥身和公园绿岸同框。",
+      "route": [
+        "从火车站往旧城，再顺路走向奥托步桥和河岸。",
+        "从奥托步桥的入口一端取景，让桥身和公园绿岸同框。"
+      ],
+      "operator": "普洛兴根市政府",
+      "hours": "全天开放。",
+      "tickets": "免费。",
+      "travel": "由 Esslingen (Neckar) 搭列车至普洛兴根站，再步行前往。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "stadtkirche-st-blasius-plochingen",
+    "group": 3,
+    "address": "Kirchberg",
+    "municipality": "Plochingen",
+    "indoor": false,
+    "source": "https://de.wikipedia.org/wiki/Plochingen",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plochingen_-_Altstadt_-_Ev._Stadtkirche_-_Ansicht_vom_Bruckenwasen_%281%29.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Stadtkirche St. Blasius",
+      "intro": "Die Stadtkirche über Plochingens Altstadt.",
+      "about": "St. Blasius setzt mit seinem Turm einen weithin sichtbaren Akzent auf dem Kirchberg. Von unten liest man den Höhenunterschied, oben lassen sich Kirchenschiff und Turm aus der Nähe betrachten.",
+      "tip": "Vom Marktplatz bergauf gehen und für den Rückweg den Blick über die Dächer mitnehmen.",
+      "photo": "Vom Bruckenwasen auf den Kirchberg fotografieren, um Turm und Hügellage in einem Bild zu zeigen.",
+      "route": [
+        "Vom Marktplatz bergauf gehen und für den Rückweg den Blick über die Dächer mitnehmen.",
+        "Vom Bruckenwasen auf den Kirchberg fotografieren, um Turm und Hügellage in einem Bild zu zeigen."
+      ],
+      "operator": "Evangelische Kirchengemeinde Plochingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Nimm ab Esslingen (Neckar) einen Zug Richtung Plochingen und gehe ab dem Bahnhof zu Fuß weiter.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "St Blaise’s Town Church, Plochingen",
+      "intro": "The town church above Plochingen’s old centre.",
+      "about": "St Blaise’s tower gives Kirchberg a landmark visible from the valley. From below you can see the change in elevation, and at the top you can inspect the nave and tower up close.",
+      "tip": "Walk uphill from Marktplatz and look back over the roofs on the descent.",
+      "photo": "Shoot towards Kirchberg from Bruckenwasen to show the tower and its hilltop setting.",
+      "route": [
+        "Walk uphill from Marktplatz and look back over the roofs on the descent.",
+        "Shoot towards Kirchberg from Bruckenwasen to show the tower and its hilltop setting."
+      ],
+      "operator": "Protestant parish of Plochingen",
+      "hours": "",
+      "tickets": "",
+      "travel": "Take a train from Esslingen (Neckar) to Plochingen and continue on foot from the station.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "普洛兴根圣布拉修斯城市教堂",
+      "intro": "俯瞰普洛兴根老城的山坡教堂。",
+      "about": "圣布拉修斯教堂的塔楼从河谷就能望见。从下方可以辨认教堂所在的高差，上坡后则能近看中殿和塔楼。",
+      "tip": "从市集广场上坡，下坡时回望老城屋顶。",
+      "photo": "从布鲁肯瓦森河岸公园朝教堂山拍，让塔楼和坡地一同入镜。",
+      "route": [
+        "从市集广场上坡，下坡时回望老城屋顶。",
+        "从布鲁肯瓦森河岸公园朝教堂山拍，让塔楼和坡地一同入镜。"
+      ],
+      "operator": "普洛兴根新教堂区",
+      "hours": "",
+      "tickets": "",
+      "travel": "由 Esslingen (Neckar) 搭列车至普洛兴根站，再步行前往。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "grabkapelle-wuerttemberg",
+    "group": 3,
+    "address": "Württembergstraße 340",
+    "municipality": "Stuttgart",
+    "indoor": true,
+    "source": "https://www.grabkapelle-wuerttemberg.de/en/visitor-information",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Grabkapelle_W%C3%BCrttemberg_Eingang_%282009%29.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Grabkapelle auf dem Württemberg",
+      "intro": "Ein klassizistischer Rundbau über den Weinbergen von Rotenberg.",
+      "about": "König Wilhelm I. ließ die Kapelle für Königin Katharina errichten. Die Säulen und die runde Form lassen sich auf einem Gang um das Bauwerk aus mehreren Richtungen vergleichen.",
+      "tip": "Vom Bus in Rotenberg den letzten Anstieg zu Fuß gehen. Für den Innenraum Öffnungszeiten und letzten Einlass prüfen.",
+      "photo": "Von der Terrasse den Säuleneingang leicht seitlich mit dem Weinbergshang aufnehmen.",
+      "route": [
+        "Vom Bus in Rotenberg den letzten Anstieg zu Fuß gehen. Für den Innenraum Öffnungszeiten und letzten Einlass prüfen.",
+        "Von der Terrasse den Säuleneingang leicht seitlich mit dem Weinbergshang aufnehmen."
+      ],
+      "operator": "Staatliche Schlösser und Gärten Baden-Württemberg",
+      "hours": "Die Besuchszeiten wechseln mit der Saison.",
+      "tickets": "Außenbereich kostenlos, Kapelle 4 € für Erwachsene.",
+      "travel": "Mit der S1 bis Stuttgart-Untertürkheim und mit Bus 61 bis Rotenberg.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "Sepulchral Chapel on Württemberg Hill",
+      "intro": "A Neoclassical rotunda above the Rotenberg vineyards.",
+      "about": "King Wilhelm I commissioned the chapel for Queen Katharina. A circuit around the building gives different views of the columns and the circular plan.",
+      "tip": "From the Rotenberg bus stop, walk up the final slope. Check opening and last entry before planning to go inside.",
+      "photo": "From the terrace, frame the colonnaded entrance at an angle with the vineyard slope.",
+      "route": [
+        "From the Rotenberg bus stop, walk up the final slope. Check opening and last entry before planning to go inside.",
+        "From the terrace, frame the colonnaded entrance at an angle with the vineyard slope."
+      ],
+      "operator": "State Palaces and Gardens of Baden-Württemberg",
+      "hours": "Opening hours change by season.",
+      "tickets": "Grounds free, chapel €4 per adult.",
+      "travel": "Take the S1 to Stuttgart-Untertürkheim, then bus 61 to Rotenberg.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "符腾堡山陵墓礼拜堂",
+      "intro": "矗立在罗滕贝格葡萄园上方的新古典主义圆形建筑。",
+      "about": "威廉一世为王后卡塔琳娜兴建了这座礼拜堂。沿外侧走一圈，可以换角度比较柱列与圆形平面。",
+      "tip": "在 Rotenberg 下公交，步行走完最后一段坡路。入内前查开放时段与最后入场时间。",
+      "photo": "从平台侧拍柱廊入口，让葡萄园坡地出现在画面边缘。",
+      "route": [
+        "在 Rotenberg 下公交，步行走完最后一段坡路。入内前查开放时段与最后入场时间。",
+        "从平台侧拍柱廊入口，让葡萄园坡地出现在画面边缘。"
+      ],
+      "operator": "巴登-符腾堡州宫殿与花园管理机构",
+      "hours": "开放时间随季节而变，出发前可查看当季公告。",
+      "tickets": "户外免费，成人礼拜堂门票 4 欧元。",
+      "travel": "搭乘 S1 到 Stuttgart-Untertürkheim，换乘 61 路至 Rotenberg。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "mercedes-benz-museum",
+    "group": 3,
+    "address": "Mercedesstraße 100",
+    "municipality": "Stuttgart",
+    "indoor": true,
+    "source": "https://www.mercedes-benz.com/en/art-and-culture/museum/visitor-information/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_02_sunset.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Mercedes-Benz Museum",
+      "intro": "Automobilgeschichte in einem Gebäude mit zwei ineinandergreifenden Rundgängen.",
+      "about": "Das Museum verbindet die Entwicklung des Automobils mit Technik- und Zeitgeschichte. Die geschwungenen Rampen machen das Gebäude selbst zu einem Teil des Besuchs.",
+      "tip": "Mit dem Aufzug oben beginnen. Anschließend zwischen der chronologischen Route und den Sammlungsräumen wählen.",
+      "photo": "Vom Vorplatz aus mit Abstand die spiralförmige Fassade und die Eingangsebene zusammen aufnehmen.",
+      "route": [
+        "Mit dem Aufzug oben beginnen. Anschließend zwischen der chronologischen Route und den Sammlungsräumen wählen.",
+        "Vom Vorplatz aus mit Abstand die spiralförmige Fassade und die Eingangsebene zusammen aufnehmen."
+      ],
+      "operator": "Mercedes-Benz Museum",
+      "hours": "Dienstag bis Sonntag, 9–18 Uhr. Letzter Einlass 17:20 Uhr.",
+      "tickets": "",
+      "travel": "Mit der S-Bahn bis Neckarpark (Mercedes-Benz) und weiter zu Fuß zum Museum.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "Mercedes-Benz Museum",
+      "intro": "Motor history inside a building with two interlocking routes.",
+      "about": "The museum places automobile development alongside stories of technology and society. Curving ramps make the building itself part of the visit.",
+      "tip": "Start with the lift to the top. Then choose between the chronological route and the collection displays.",
+      "photo": "Step back on the forecourt to fit the spiral facade and the entrance level into the same frame.",
+      "route": [
+        "Start with the lift to the top. Then choose between the chronological route and the collection displays.",
+        "Step back on the forecourt to fit the spiral facade and the entrance level into the same frame."
+      ],
+      "operator": "Mercedes-Benz Museum",
+      "hours": "Tuesday to Sunday, 9 am–6 pm. Last admission at 5:20 pm.",
+      "tickets": "",
+      "travel": "Take the S-Bahn to Neckarpark (Mercedes-Benz) and follow the footpath to the museum.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "梅赛德斯-奔驰博物馆",
+      "intro": "沿两条相互交织的展线回顾汽车史。",
+      "about": "展览将汽车发展放到技术与社会变迁中来看。弧形坡道贯穿建筑本身，也是参观的重要一环。",
+      "tip": "先乘电梯到顶层，再在顺年代走的展线和按系列组织的展区之间选择。",
+      "photo": "在前广场退后取景，把环绕立面和入口层一同拍出。",
+      "route": [
+        "先乘电梯到顶层，再在顺年代走的展线和按系列组织的展区之间选择。",
+        "在前广场退后取景，把环绕立面和入口层一同拍出。"
+      ],
+      "operator": "梅赛德斯-奔驰博物馆",
+      "hours": "周二至周日 9:00–18:00，最晚 17:20 入场。",
+      "tickets": "",
+      "travel": "搭市郊列车至 Neckarpark (Mercedes-Benz) 站，随后步行到博物馆。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "schloss-hohenheim",
+    "group": 3,
+    "address": "Schloss Hohenheim 1",
+    "municipality": "Stuttgart",
+    "indoor": false,
+    "source": "https://www.uni-hohenheim.de/anfahrt",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:SchlossHohenheim-pjt.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "de": {
+      "name": "Schloss Hohenheim",
+      "intro": "Eine ehemalige herzogliche Residenz auf dem heutigen Universitätscampus.",
+      "about": "Herzog Carl Eugen ließ das Schloss als Residenz errichten. Der Übergang von der symmetrischen Schlossfront zu den Gartenwegen zeigt zwei Seiten des historischen Ensembles.",
+      "tip": "Im Schlosshof mit der Hauptfassade anfangen und danach in Richtung der Gärten weitergehen. Auf dem Campus Lehr- und Arbeitsräume respektieren.",
+      "photo": "Aus der Mitte des öffentlich zugänglichen Hofs die Symmetrie der Schlossfront fotografieren.",
+      "route": [
+        "Im Schlosshof mit der Hauptfassade anfangen und danach in Richtung der Gärten weitergehen. Auf dem Campus Lehr- und Arbeitsräume respektieren.",
+        "Aus der Mitte des öffentlich zugänglichen Hofs die Symmetrie der Schlossfront fotografieren."
+      ],
+      "operator": "Universität Hohenheim",
+      "hours": "",
+      "tickets": "",
+      "travel": "In der VVS-Auskunft als Ziel „Plieningen (Universität Hohenheim)“ wählen. Von dort zum Schloss gehen.",
+      "stay": "Für diese Etappe eignet sich eine Unterkunft nahe der Bahn. Esslingen bleibt ein guter Ausgangspunkt, wenn du die Burg mit dem Ausflug verbindest."
+    },
+    "en": {
+      "name": "Hohenheim Palace",
+      "intro": "A former ducal residence on today’s university campus.",
+      "about": "Duke Carl Eugen commissioned the palace as a residence. Moving from its symmetrical facade to the garden paths reveals two sides of the ensemble.",
+      "tip": "Start at the main facade in the courtyard, then head towards the gardens. Respect university teaching and work spaces on the campus.",
+      "photo": "Use the centre of the accessible courtyard to capture the symmetry of the palace front.",
+      "route": [
+        "Start at the main facade in the courtyard, then head towards the gardens. Respect university teaching and work spaces on the campus.",
+        "Use the centre of the accessible courtyard to capture the symmetry of the palace front."
+      ],
+      "operator": "University of Hohenheim",
+      "hours": "",
+      "tickets": "",
+      "travel": "Use “Plieningen (Universität Hohenheim)” as the destination in the VVS planner, then walk to the palace.",
+      "stay": "Stay near the railway for this leg. Esslingen works as a base if you pair the excursion with the castle."
+    },
+    "zh": {
+      "name": "霍恩海姆宫",
+      "intro": "如今坐落在大学校园中的旧公爵宫邸。",
+      "about": "卡尔·欧根公爵曾将这座宫殿建为居所。由对称的宫殿正面走向花园步道，能看到历史建筑群的两种尺度。",
+      "tip": "先在庭院看主立面，再往花园方向走。校园内教学和办公区域按标识通行。",
+      "photo": "在对公众开放的庭院中间拍正立面，最容易取出对称构图。",
+      "route": [
+        "先在庭院看主立面，再往花园方向走。校园内教学和办公区域按标识通行。",
+        "在对公众开放的庭院中间拍正立面，最容易取出对称构图。"
+      ],
+      "operator": "霍恩海姆大学",
+      "hours": "",
+      "tickets": "",
+      "travel": "在 VVS 行程查询中选 Plieningen (Universität Hohenheim) 为目的地，到站后步行至宫殿。",
+      "stay": "可住火车站附近。若还要游览埃斯林根堡，住在埃斯林根再乘车出游很方便。"
+    }
+  },
+  {
+    "slug": "neckarfreibad",
+    "group": 2,
+    "address": "Kurt-Schumacher-Straße 2–4",
+    "municipality": "Esslingen am Neckar",
+    "indoor": true,
+    "source": "https://www.swe.de/de/baeder/neckarfreibad.php",
+    "photoSource": "https://www.swe.de/de/baeder/neckarfreibad.php",
+    "photoCredit": "Anita Krämer · Stadtwerke Esslingen",
+    "de": {
+      "name": "Neckarfreibad Esslingen",
+      "intro": "Ein Freibad mit 50-Meter-Becken und Familienbereich am Neckarufer.",
+      "about": "Das Sportbecken mit Startblöcken und Sprungtürmen richtet sich an Schwimmer. Planschbecken, Rutsche und Liegewiesen bieten Familien Alternativen zu den Schwimmbahnen.",
+      "tip": "Geh zuerst zur Übersicht am Eingang und vereinbare mit Kindern einen Treffpunkt zwischen Liegewiese und Familienbereich.",
+      "photo": "Für ein Erinnerungsfoto den Weg am Beckenrand als Führungslinie nehmen und andere Badegäste aus dem Bild lassen.",
+      "route": [
+        "Geh zuerst zur Übersicht am Eingang und vereinbare mit Kindern einen Treffpunkt zwischen Liegewiese und Familienbereich.",
+        "Für ein Erinnerungsfoto den Weg am Beckenrand als Führungslinie nehmen und andere Badegäste aus dem Bild lassen."
+      ],
+      "operator": "Stadtwerke Esslingen",
+      "hours": "Winterpause seit 14. September 2026. Saisonstart im Frühjahr 2027 laut Stadtwerken.",
+      "tickets": "Zuletzt veröffentlichter regulärer Eintritt für Erwachsene 5 €.",
+      "travel": "Vom Bahnhof Esslingen (Neckar) die Kurt-Schumacher-Straße als Ziel in der VVS-Auskunft einsetzen.",
+      "stay": ""
+    },
+    "en": {
+      "name": "Esslingen Neckar Outdoor Pool",
+      "intro": "A riverside lido with a 50-metre pool and a family area.",
+      "about": "The sport pool has starting blocks and diving platforms for confident swimmers. A paddling pool, slide and lawns give families options away from the swimming lanes.",
+      "tip": "Start with the entrance map and agree on a meeting point between the lawns and the family area.",
+      "photo": "For a snapshot, use the path beside the pool as a leading line and keep other swimmers out of frame.",
+      "route": [
+        "Start with the entrance map and agree on a meeting point between the lawns and the family area.",
+        "For a snapshot, use the path beside the pool as a leading line and keep other swimmers out of frame."
+      ],
+      "operator": "Esslingen Municipal Utilities",
+      "hours": "Winter break began on 14 September 2026. The operator expects to reopen in spring 2027.",
+      "tickets": "Most recently published standard adult admission €5.",
+      "travel": "From Esslingen (Neckar) station, use Kurt-Schumacher-Straße as the destination in the VVS planner.",
+      "stay": ""
+    },
+    "zh": {
+      "name": "埃斯林根内卡河露天泳池",
+      "intro": "内卡河岸边有 50 米泳道和家庭戏水区。",
+      "about": "运动池设出发台和跳台，适合想游泳或练习的游客。带孩子可选戏水池、滑道和可铺野餐垫的草坪。",
+      "tip": "入场先看示意图，再和孩子约定草坪与家庭区之间的集合点。",
+      "photo": "留影时可用池边步道做引导线，镜头避开其他泳客。",
+      "route": [
+        "入场先看示意图，再和孩子约定草坪与家庭区之间的集合点。",
+        "留影时可用池边步道做引导线，镜头避开其他泳客。"
+      ],
+      "operator": "埃斯林根市政公用事业公司",
+      "hours": "2026 年 9 月 14 日起进入冬歇期，运营方计划于 2027 年春季开季。",
+      "tickets": "上一期公布的成人日间普通票为 5 欧元。",
+      "travel": "从 Esslingen (Neckar) 站出发，可在 VVS 行程查询输入 Kurt-Schumacher-Straße。",
+      "stay": ""
+    }
+  }
+]
