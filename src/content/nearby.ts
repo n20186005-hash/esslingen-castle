@@ -49,6 +49,7 @@ export const nearbyHighlights = [
   'postmichelbrunnen', 'schwoerhaus', 'schaeferwehr',
   'neckarfreibad', 'hundertwasserhaus-plochingen', 'grabkapelle-wuerttemberg',
   'bebenhaeuser-pfleghof', 'kielmeyerhaus',
+  'allerheiligenkapelle-stadtarchiv', 'denkendorfer-pfleghof',
 ].flatMap((slug) => places.filter((place) => place.slug === slug));
 
 export const municipalityOf = (place: NearbyPlace) => place.municipality ?? 'Esslingen am Neckar';
@@ -66,6 +67,7 @@ export const mapLink = (place: NearbyPlace) =>
 
 export const copy = {
   de: {
+    visitMode: "Besuchsform", visitLength: "Empfohlene Zeit vor Ort", sectionLinks: "Schnellzugriff", exteriorMode: "Außenbesichtigung", outdoorMode: "Spaziergang im Freien", interiorMode: "Innenbesuch zu Öffnungszeiten", guidedMode: "Führung nach Termin", hikeMode: "Streckenwanderung", stageLength: "Je nach gewählter Etappe", cellarLength: "Für eine Führung rund 90 Min.", archiveLength: "Außen 10–20 min. Archiv nach Termin",
     features: "Geschichte, Architektur und was sich vor Ort entdecken lässt", visitorNotes: "Hinweise vor dem Besuch", pairQuestion: "Welches Ziel liegt auf derselben Runde?", furtherSource: "Weitere Besuchsinformationen",
     visitNotes: ["Bleib auf dem öffentlichen Gehweg und halte Türen und Einfahrten frei.", "Gehe bei laufendem Gottesdienst leise vor oder warte mit der Besichtigung bis danach.", "Prüfe die Einlasszeit und plane bei Führungen einen kurzen Vorlauf ein.", "Halte dich an die ausgeschilderten Wege. An Ufern und Wehren bleib hinter den Absperrungen.", "Plane die Rückfahrt vor dem Start und halte dich an die Wegmarkierungen."],
     nearbyHeading: 'Ausflugsziele in der Nähe', aboutPlace: (name: string) => `Über ${name}`,
@@ -83,6 +85,7 @@ export const copy = {
     questions: ['Wo liegt das Ziel?', 'Kann ich spontan vorbeikommen?', 'Was kostet der Besuch?', 'Wie komme ich ohne Auto hin?', 'Wo lohnt sich ein Foto?'],
   },
   en: {
+    visitMode: "How to visit", visitLength: "Suggested time on site", sectionLinks: "On this page", exteriorMode: "Exterior from public space", outdoorMode: "Outdoor walk", interiorMode: "Interior visit during opening hours", guidedMode: "Timed guided visit", hikeMode: "Section hike", stageLength: "Depends on the stages you choose", cellarLength: "About 90 min for the tour", archiveLength: "10–20 min outside. Archive use by appointment",
     features: "Highlights and what to look for", visitorNotes: "Before you go", pairQuestion: "What can I pair with this visit?", furtherSource: "More visitor information",
     visitNotes: ["Stay on the public pavement and keep entrances and driveways clear.", "If a service is underway, keep quiet or wait until it finishes to look around.", "Check the admission time and allow a short buffer before a guided visit.", "Use marked public paths and stay behind barriers along banks and weirs.", "Plan the return before setting out and follow the waymarks."],
     nearbyHeading: 'Explore nearby', aboutPlace: (name: string) => `About ${name}`,
@@ -100,6 +103,7 @@ export const copy = {
     questions: ['Where is the sight?', 'Can I visit without planning ahead?', 'How much does it cost?', 'Can I get there without a car?', 'Where should I take a photo?'],
   },
   zh: {
+    visitMode: "参观方式", visitLength: "建议停留", sectionLinks: "本页速查", exteriorMode: "从公共区域参观外观", outdoorMode: "户外步行游览", interiorMode: "开放时段入内参观", guidedMode: "按导览场次入内", hikeMode: "分段徒步", stageLength: "按所选路段安排", cellarLength: "导览约 90 分钟", archiveLength: "外观 10–20 分钟，查档按预约安排",
     features: "发现魅力与现场看点", visitorNotes: "游览须知", pairQuestion: "可以和哪一处景点一起游览？", furtherSource: "更多参观资讯",
     visitNotes: ["沿公共人行道参观，给门口、车道和住户出入口留出空间。", "遇到礼拜时保持安静，可等仪式结束后再进堂参观。", "先查当天入场时段，参加定时导览时提前到集合点。", "沿标示的公共步道走，在河岸和水堰按护栏及现场标识通行。", "出发前查返程，行走时按步道标记和现场公告选择路线。"],
     nearbyHeading: '周边游览', aboutPlace: (name: string) => `关于${name}`,

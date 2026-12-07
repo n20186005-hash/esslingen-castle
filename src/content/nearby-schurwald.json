@@ -337,7 +337,13 @@
       ],
       "management": "Visit Esslingen veröffentlicht den Höhenweg. der Schwäbische Albverein dokumentiert den Schurwald-Abstecher.",
       "mapPoint": "Start an der Esslinger Burg",
-      "photoAlt": "Südostblick vom Katharinenlindenturm über das Neckartal"
+      "photoAlt": "Südostblick vom Katharinenlindenturm über das Neckartal",
+      "faq": [
+        {
+          "question": "Wie kürze ich die Wanderung bei wenig Tageslicht?",
+          "answer": "Beende die Tour am Jägerhaus und nimm dort den Bus zurück. Der Abstecher zur Eisernen Hand und zurück ist eine zusätzliche Waldetappe."
+        }
+      ]
     },
     "en": {
       "name": "Esslingen Castle to the Schurwald",
@@ -361,7 +367,13 @@
       ],
       "management": "Visit Esslingen publishes the Höhenweg route. the Swabian Alb Association documents the Schurwald extension.",
       "mapPoint": "Start at Esslingen Castle",
-      "photoAlt": "Southeast view across the Neckar valley from Katharinenlinde Lookout Tower"
+      "photoAlt": "Southeast view across the Neckar valley from Katharinenlinde Lookout Tower",
+      "faq": [
+        {
+          "question": "How can I shorten the walk when daylight is limited?",
+          "answer": "Finish at Jägerhaus and take the bus back. The walk out to the Iron Hand and back is an extra forest section."
+        }
+      ]
     },
     "zh": {
       "name": "从埃斯林根堡徒步到舒尔瓦尔德",
@@ -385,7 +397,13 @@
       ],
       "management": "埃斯林根市旅游部门发布 Höhenweg 线路，施瓦本山地协会提供舒尔瓦尔德支线资料。",
       "mapPoint": "埃斯林根堡起点",
-      "photoAlt": "从卡塔琳娜菩提树观景塔向东南望内卡河谷"
+      "photoAlt": "从卡塔琳娜菩提树观景塔向东南望内卡河谷",
+      "faq": [
+        {
+          "question": "天黑得早时怎么缩短路线？",
+          "answer": "在猎人屋结束步行并乘公交返回。走到铁手界标再折返，是可以单独加走的一段林道。"
+        }
+      ]
     }
   }
 ]

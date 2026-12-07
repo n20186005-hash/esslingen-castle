@@ -2546,6 +2546,10 @@
         {
           "question": "Wie sehe ich beide Seiten des ehemaligen Hofs?",
           "answer": "Beginne am Steinhaus in der Heugasse. Geh anschließend auf öffentlichen Straßen um den Block zur Webergasse 6."
+        },
+        {
+          "question": "Kann ich das Gelbe Haus direkt anschließen?",
+          "answer": "Ja. Der Hofzugang des Museums in der Heugasse liegt gegenüber der Stadtbücherei. Ausstellungszeiten und Museumseintritt gelten separat."
         }
       ]
     },
@@ -2584,6 +2588,10 @@
         {
           "question": "How do I see both sides of the old court?",
           "answer": "Start at the stone house on Heugasse, then use public streets around the block to reach Webergasse 6."
+        },
+        {
+          "question": "Can I visit the Yellow House straight afterwards?",
+          "answer": "Yes. The museum’s courtyard entrance on Heugasse is opposite the library. Museum hours and admission are separate."
         }
       ]
     },
@@ -2622,6 +2630,10 @@
         {
           "question": "怎么把旧院两侧都看到？",
           "answer": "先在 Heugasse 看石屋，再沿公共街道绕到 Webergasse 6 号，从另一侧看旧院。"
+        },
+        {
+          "question": "看完可以直接去黄屋博物馆吗？",
+          "answer": "可以。黄屋的 Heugasse 庭院入口在图书馆对面，博物馆开放及票价另算。"
         }
       ]
     },
@@ -2775,6 +2787,218 @@
           "de": "Fachwerkfassade des Kielmeyerhauses am Marktplatz",
           "en": "Kielmeyer House frontage on Marktplatz",
           "zh": "市集广场上的基尔迈尔木筋屋立面"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "allerheiligenkapelle-stadtarchiv",
+    "group": 1,
+    "address": "Georg-Christian-von-Kessler-Platz 10",
+    "municipality": "Esslingen am Neckar",
+    "mapName": "Stadtarchiv Esslingen Allerheiligenkapelle",
+    "indoor": false,
+    "source": "https://www.esslingen.de/freizeit-und-engagement/kultur/stadtarchiv/beratung-und-benutzung",
+    "additionalSource": "https://commons.wikimedia.org/wiki/Category:Allerheiligenkapelle_(Esslingen_am_Neckar)",
+    "managementSource": "https://www.esslingen.de/freizeit-und-engagement/kultur/stadtarchiv/beratung-und-benutzung",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Esslingen_aN_archiwum_1.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "nextStop": "speyrer-pfleghof",
+    "de": {
+      "name": "Allerheiligenkapelle und Stadtarchiv",
+      "intro": "Eine ehemalige Kapelle hinter St. Dionys, heute Hauptstelle des Stadtarchivs.",
+      "about": "Die Stadt Esslingen nutzt die ehemalige Allerheiligenkapelle als Hauptstelle ihres Archivs. Hier liegt der Sonderlesesaal für reichsstädtische Bestände. Die allgemeine Archivbenutzung findet im Nachbargebäude an der Nummer 6 statt.",
+      "tip": "Am Platz hinter St. Dionys Abstand zum Altbau halten und erst die Bauform ansehen. Wer Archivalien einsehen möchte, meldet sich vorher beim Stadtarchiv an.",
+      "highlights": "Die Außenansicht des steinernen Kapellenbaus und die heutige Archivnutzung zeigen den Wechsel von einem religiösen Gebäude zu einem Ort der Stadtgeschichte. Der Platz verbindet Kapelle, Stadtkirche und den gegenüberliegenden Speyrer Pfleghof.",
+      "route": [
+        "Von der Marktplatzseite um St. Dionys herum auf den Georg-Christian-von-Kessler-Platz gehen.",
+        "Vor der Nummer 10 anhalten und die Fassade vom Platz aus betrachten.",
+        "Über den öffentlichen Platz zur gegenüberliegenden Seite mit dem Speyrer Pfleghof gehen."
+      ],
+      "photo": "Vom Vorplatz schräg auf das steinerne Gebäude blicken. Die Fassade steht klarer im Bild, wenn du vom Eingang zurücktrittst.",
+      "travel": "Vom Bahnhof über Bahnhofstraße und Agnesbrücke. Die nächste Bushaltestelle ist Marktplatz.",
+      "hours": "Außenansicht bei Tageslicht. Archivmaterialien in den Lesesälen nur nach Voranmeldung.",
+      "tickets": "Außenansicht kostenlos. Für Archivdienstleistungen gelten die Gebührenregeln des Stadtarchivs.",
+      "operator": "Stadtarchiv Esslingen",
+      "extraQuestion": [
+        "Sind die beiden Archivstandorte dasselbe Ziel?",
+        "Nein. Nr. 10 ist die ehemalige Kapelle mit dem Sonderlesesaal. Für die allgemeine Nutzung nennt die Stadt die benachbarte Nr. 6."
+      ],
+      "faq": [
+        {
+          "question": "Kann ich mit Rollstuhl in den Lesesaal?",
+          "answer": "Die Stadt bietet auf Voranmeldung eine Nutzung an einem stufenlos erreichbaren Ort an. Die regulären Lesesäle haben keinen stufenlosen Zugang."
+        }
+      ]
+    },
+    "en": {
+      "name": "All Saints Chapel and City Archives",
+      "intro": "A former chapel behind St Dionys, now the main office of the city archives.",
+      "about": "The City of Esslingen uses the former All Saints Chapel as its archive headquarters. Its special reading room serves the imperial-city collections. General archive access takes place in the neighbouring building at number 6.",
+      "tip": "Step back on the square behind St Dionys to see the outline of the old building. Contact the city archives in advance if you want to consult records.",
+      "highlights": "The stone exterior and the current archival use show the transition from a religious building to a place for city history. The square links the chapel to the town church and the Speyer court opposite.",
+      "route": [
+        "From Marktplatz, go around St Dionys to Georg-Christian-von-Kessler-Platz.",
+        "Stop at number 10 for a view of the facade from the square.",
+        "Cross the public square towards the former Speyer court on the opposite side."
+      ],
+      "photo": "Photograph the stone building at an angle from the square. Step back from the door to frame the facade more clearly.",
+      "travel": "From Esslingen station, walk via Bahnhofstraße and Agnesbrücke. Marktplatz is the nearest bus stop.",
+      "hours": "Exterior views in daylight. Arrange reading-room access in advance.",
+      "tickets": "Free to view from outside. Archive services follow the city archives’ fee rules.",
+      "operator": "Esslingen City Archives",
+      "extraQuestion": [
+        "Are the archive’s two addresses the same entrance?",
+        "Number 10 is the former chapel with the special reading room. The city lists neighbouring number 6 for general archive use."
+      ],
+      "faq": [
+        {
+          "question": "Can I reach the reading room in a wheelchair?",
+          "answer": "The city can arrange use at a step-free location by appointment. The regular reading rooms have steps."
+        }
+      ]
+    },
+    "zh": {
+      "name": "诸圣礼拜堂旧址与埃斯林根市档案馆",
+      "intro": "圣狄奥尼修斯教堂后方的旧礼拜堂，如今是市档案馆主馆。",
+      "about": "埃斯林根市把诸圣礼拜堂旧址用作市档案馆主馆。原帝国自由城市时期馆藏的专门阅览室设在这里，普通档案阅览则安排在邻近的 6 号。",
+      "tip": "到圣狄奥尼修斯教堂后方的广场，退几步先看建筑轮廓。想查阅档案时，应提前联系档案馆预约。",
+      "highlights": "石砌旧礼拜堂和如今的档案馆用途，体现建筑从宗教空间转为城市记忆保存场所的过程。站在广场上，还可看出礼拜堂、城市教堂与对面施派尔旧院的相对位置。",
+      "route": [
+        "从市集广场绕过圣狄奥尼修斯教堂，走到凯斯勒广场。",
+        "在 10 号门前的公共广场停步，观看石砌立面。",
+        "沿广场公共步道到对面的施派尔修道院旧院。"
+      ],
+      "photo": "从前广场用斜角拍石造建筑，离门口稍远时更容易框住立面。",
+      "travel": "从埃斯林根站经 Bahnhofstraße 和 Agnesbrücke 步行至老城。最近的公交站是 Marktplatz。",
+      "hours": "白天可看外观。阅览室查档须提前预约。",
+      "tickets": "外观免费。档案服务按市档案馆规定收费。",
+      "operator": "埃斯林根市档案馆",
+      "extraQuestion": [
+        "两个档案馆地址是同一个入口吗？",
+        "10 号是旧礼拜堂和专门阅览室。市政府指定邻近 6 号供普通档案阅览。"
+      ],
+      "faq": [
+        {
+          "question": "坐轮椅可以进阅览室吗？",
+          "answer": "常规阅览室入口有台阶，市档案馆可按预约安排无台阶场地。"
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "file": "allerheiligenkapelle-stadtarchiv-detail.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:ESStadtarchiv.jpg",
+        "caption": {
+          "de": "Seitlicher Steinbau der ehemaligen Kapelle",
+          "en": "Stone side wall of the former chapel",
+          "zh": "旧礼拜堂侧面的石墙与拱道"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "denkendorfer-pfleghof",
+    "group": 1,
+    "address": "Franziskanergasse 3",
+    "municipality": "Esslingen am Neckar",
+    "mapName": "Denkendorfer Pfleghof Brauhaus Zum Schwanen",
+    "indoor": false,
+    "source": "https://schwanen-es.de/impressum/",
+    "additionalSource": "https://de.wikipedia.org/wiki/Denkendorfer_Pfleghof",
+    "managementSource": "https://schwanen-es.de/impressum/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:DenkendorferPfleghof.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "nextStop": "franziskanerkirche",
+    "de": {
+      "name": "Denkendorfer Pfleghof und Schwanen",
+      "intro": "Ein früherer Klosterwirtschaftshof, heute Brauhaus in der Franziskanergasse.",
+      "about": "Der Pfleghof diente dem Chorherrenstift Denkendorf als Wirtschaftshof. Sein Kern geht auf mittelalterliche Keller und einen Wohnturm zurück. Heute nutzt das Brauhaus Zum Schwanen den Standort als Gaststätte.",
+      "tip": "Beginne im öffentlichen Teil der Franziskanergasse vor Nummer 3. Für eine Einkehr gelten die Zeiten des Brauhauses.",
+      "highlights": "Die älteren Keller und der Wohnturm erzählen von der Zeit des Klosterhofs. Straßenseitig fällt das Wirtshausschild ins Auge, das auf die spätere Gasthausnutzung verweist.",
+      "route": [
+        "Vom Hafenmarkt in die Franziskanergasse gehen.",
+        "Vor Nummer 3 auf die Fassadenflucht und das Schwanenschild achten.",
+        "Weiter zur Franziskanerkirche auf derselben Gasse gehen."
+      ],
+      "photo": "Das Wirtshausschild vom Gehweg schräg aufnehmen und für eine Ansicht des Hauses etwas Abstand gewinnen.",
+      "travel": "Vom Bahnhof zu Fuß durch die Altstadt zum Hafenmarkt und dann zur Franziskanergasse 3.",
+      "hours": "Fassade bei Tageslicht ansehen. Das Brauhaus gibt täglich 17–24 Uhr an, warme Küche bis 21:30 Uhr.",
+      "tickets": "Außenansicht kostenlos. Speisen und Getränke werden im Brauhaus nach Karte berechnet.",
+      "operator": "Brauhaus Zum Schwanen",
+      "extraQuestion": [
+        "Ist der Klosterhof heute ein Museum?",
+        "Das Gebäude wird als Brauhaus genutzt. Den historischen Außenbau kannst du beim Altstadtrundgang von der Gasse aus ansehen."
+      ],
+      "faq": [
+        {
+          "question": "Welcher zweite Halt liegt direkt in der Gasse?",
+          "answer": "Die Franziskanerkirche steht an der Franziskanergasse 4. Plane beide Gebäude als kurzen gemeinsamen Abstecher."
+        }
+      ]
+    },
+    "en": {
+      "name": "Denkendorf Monastic Court and Schwanen Inn",
+      "intro": "A former monastic estate court, now a brewpub on Franziskanergasse.",
+      "about": "The court served the collegiate foundation of Denkendorf. Its medieval core comprised cellars and a residential tower. The site now houses the Zum Schwanen brewpub.",
+      "tip": "Start on the public part of Franziskanergasse at number 3. Use the brewpub’s posted hours if you are stopping for a meal.",
+      "highlights": "The older cellars and residential tower provide the architectural background. On the street, the swan sign reflects the building’s later use as an inn.",
+      "route": [
+        "Walk from Hafenmarkt into Franziskanergasse.",
+        "At number 3, compare the street frontage with the projecting swan sign.",
+        "Continue to the Franciscan Church on the same lane."
+      ],
+      "photo": "Photograph the inn sign at an angle from the pavement, then step back for more of the frontage.",
+      "travel": "From Esslingen station, walk through the old town to Hafenmarkt and on to Franziskanergasse 3.",
+      "hours": "View the exterior in daylight. The brewpub lists daily hours of 5 pm–midnight, with hot food until 9:30 pm.",
+      "tickets": "Free to view from outside. Food and drink are priced on the brewpub menu.",
+      "operator": "Zum Schwanen Brewpub",
+      "extraQuestion": [
+        "Is there a museum inside the former court?",
+        "The building is in use as a brewpub. See the historic exterior from the public lane as part of an old-town walk."
+      ],
+      "faq": [
+        {
+          "question": "What is a second stop on the same lane?",
+          "answer": "The Franciscan Church is at Franziskanergasse 4. Visit both buildings on the same short detour."
+        }
+      ]
+    },
+    "zh": {
+      "name": "登肯多夫修道院旧院与天鹅酒馆",
+      "intro": "老城方济各巷里的修道院经济旧院，如今是天鹅酒馆。",
+      "about": "这里曾是登肯多夫修道机构管理地方事务的院落，核心可追溯到中世纪地窖和居住塔。今天建筑由天鹅酒馆用作餐饮场所。",
+      "tip": "先在 Franziskanergasse 3 号前的公共街面观察，想入内用餐可按酒馆时段安排。",
+      "highlights": "历史地窖和居住塔是理解早期院落布局的线索。沿街最容易辨认的是天鹅招牌，它记录的是建筑后来作为酒馆的一段历史。",
+      "route": [
+        "从港口市集广场转入 Franziskanergasse。",
+        "在 3 号公共街面观察外墙与凸出的天鹅招牌。",
+        "沿同一条巷道继续走到方济各会教堂。"
+      ],
+      "photo": "从人行道斜拍招牌，再退几步把街面外墙也纳入画面。",
+      "travel": "从埃斯林根火车站穿老城到港口市集广场，然后走到 Franziskanergasse 3 号。",
+      "hours": "白天可参观外观。酒馆公布每日 17:00–24:00，热食供应至 21:30。",
+      "tickets": "外观免费，酒馆餐饮按菜单计价。",
+      "operator": "天鹅酒馆",
+      "extraQuestion": [
+        "旧院现在里面是博物馆吗？",
+        "这里目前用作酒馆。只逛老城时，可以从公共巷道观看历史外墙。"
+      ],
+      "faq": [
+        {
+          "question": "同一条巷道还能看什么？",
+          "answer": "方济各会教堂就在 Franziskanergasse 4 号，可与旧院串成一段短步行。"
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "file": "denkendorfer-pfleghof-detail.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:ES_Franziskanergasse_3_Schwanen.jpg",
+        "caption": {
+          "de": "Wirtshausschild Zum Schwanen",
+          "en": "The Zum Schwanen inn sign",
+          "zh": "天鹅酒馆沿街招牌"
         }
       }
     ]

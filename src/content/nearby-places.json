@@ -292,7 +292,13 @@
         "Wo findet der Wochenmarkt während des Umbaus statt?",
         "Die Stadt führt den Wochenmarkt mittwochs und samstags von 7 bis 12:30 Uhr in der Bahnhofstraße. Der Weihnachtsmarkt hat einen separaten Veranstaltungsplan."
       ],
-      "highlights": "St. Dionys, St. Paul und das Kielmeyerhaus bilden unterschiedliche Platzkanten. Von einem offenen Abschnitt aus lassen sich Sakralbau, Fachwerk und die heutige Veranstaltungsfläche zusammen lesen."
+      "highlights": "St. Dionys, St. Paul und das Kielmeyerhaus bilden unterschiedliche Platzkanten. Von einem offenen Abschnitt aus lassen sich Sakralbau, Fachwerk und die heutige Veranstaltungsfläche zusammen lesen.",
+      "faq": [
+        {
+          "question": "Wo starte ich mit der Bahn?",
+          "answer": "Vom Bahnhof führt der Fußweg über die Bahnhofstraße und Agnesbrücke in die Altstadt. Wer mit dem Bus kommt, kann die Haltestelle Marktplatz in der VVS-Auskunft wählen."
+        }
+      ]
     },
     "en": {
       "name": "Market Square",
@@ -311,7 +317,13 @@
         "Where is the weekly market during construction?",
         "The city lists the weekly market on Bahnhofstraße on Wednesdays and Saturdays, 7 am–12:30 pm. The Christmas market follows its own event schedule."
       ],
-      "highlights": "St Dionys, St Paul and Kielmeyer House form different edges of the square. An open vantage point brings church architecture, timber framing and today’s event space into one view."
+      "highlights": "St Dionys, St Paul and Kielmeyer House form different edges of the square. An open vantage point brings church architecture, timber framing and today’s event space into one view.",
+      "faq": [
+        {
+          "question": "Where do I start if I arrive by train?",
+          "answer": "Walk from the station via Bahnhofstraße and Agnesbrücke. If arriving by bus, choose Marktplatz as the stop in the VVS planner."
+        }
+      ]
     },
     "zh": {
       "name": "埃斯林根市集广场",
@@ -330,7 +342,13 @@
         "广场整修期间，周市在哪里举行？",
         "按市政府公告，周市移至 Bahnhofstraße，每周三、周六 7:00–12:30。圣诞市集另有活动安排。"
       ],
-      "highlights": "从广场空旷的一侧看，圣狄奥尼修斯教堂、圣保罗大教堂和基尔迈尔木筋屋围出不同的边界，今天的活动场地位于中间。"
+      "highlights": "从广场空旷的一侧看，圣狄奥尼修斯教堂、圣保罗大教堂和基尔迈尔木筋屋围出不同的边界，今天的活动场地位于中间。",
+      "faq": [
+        {
+          "question": "坐火车来，从哪儿走到广场？",
+          "answer": "从车站经 Bahnhofstraße 和 Agnesbrücke 走进老城。乘公交可在 VVS 选择 Marktplatz 站。"
+        }
+      ]
     },
     "additionalSource": "https://www.esslingen.de/marktplatz",
     "nextStop": "kielmeyerhaus"
@@ -1098,7 +1116,13 @@
         "Wo liegt der stufenlose Zugang zum Hof?",
         "Nutze den Hofzugang in der Heugasse. Der Weg über den Hof und die Wege im Altbau haben unterschiedliche Anforderungen."
       ],
-      "highlights": "Die kräftige Farbe des Hauses macht es am Hafenmarkt leicht erkennbar. Im Museum knüpft die Stadtgeschichte an die Straßen und Plätze an, die du draußen besuchst."
+      "highlights": "Die kräftige Farbe des Hauses macht es am Hafenmarkt leicht erkennbar. Im Museum knüpft die Stadtgeschichte an die Straßen und Plätze an, die du draußen besuchst.",
+      "faq": [
+        {
+          "question": "Welcher Eingang hat keine Stufen?",
+          "answer": "Der Hofeingang an der Heugasse gegenüber der Stadtbücherei ist stufenlos. Der Aufzug erreicht die Hauptausstellungen, einzelne Turmräume haben Stufen."
+        }
+      ]
     },
     "en": {
       "name": "City Museum in the Yellow House",
@@ -1117,7 +1141,13 @@
         "Where is the step-free courtyard approach?",
         "Use the courtyard entrance on Heugasse. The courtyard approach and circulation inside the historic building have different requirements."
       ],
-      "highlights": "The bright exterior makes the museum easy to identify on Hafenmarkt. The city history inside connects with the streets and squares you see outside."
+      "highlights": "The bright exterior makes the museum easy to identify on Hafenmarkt. The city history inside connects with the streets and squares you see outside.",
+      "faq": [
+        {
+          "question": "Which entrance is step-free?",
+          "answer": "Use the courtyard entrance on Heugasse opposite the library. The lift serves the main exhibition levels, while individual tower rooms have steps."
+        }
+      ]
     },
     "zh": {
       "name": "黄屋城市博物馆",
@@ -1136,9 +1166,16 @@
         "不走台阶怎样到庭院？",
         "从 Heugasse 一侧的庭院入口进入。进入庭院与在历史建筑内部通行是两段不同的路线。"
       ],
-      "highlights": "鲜亮外墙让它在港口市集广场容易辨认。室内的城市史展览，可以和馆外刚走过的广场、街巷对照着看。"
+      "highlights": "鲜亮外墙让它在港口市集广场容易辨认。室内的城市史展览，可以和馆外刚走过的广场、街巷对照着看。",
+      "faq": [
+        {
+          "question": "哪个入口没有台阶？",
+          "answer": "走市立图书馆对面的 Heugasse 院门。电梯到主要展层，部分塔楼房间仍需走台阶。"
+        }
+      ]
     },
-    "nextStop": "bebenhaeuser-pfleghof"
+    "nextStop": "bebenhaeuser-pfleghof",
+    "visitorSource": "https://www.esslingen.de/freizeit-und-engagement/kultur/museen/besuch"
   },
   {
     "slug": "schreiber-museum",
@@ -1165,7 +1202,13 @@
         "Was eignet sich besonders mit Kindern?",
         "Plane Zeit für die Papiermodelle und die Wurzelhöhle ein. Die kleinen Details der Modelle lassen sich besser in Ruhe ansehen."
       ],
-      "highlights": "Klappseiten und Papierbögen zeigen, wie gedruckte Bilder in dreidimensionale Spielsachen verwandelt wurden. Suche nach Faltungen und Verbindungsstellen."
+      "highlights": "Klappseiten und Papierbögen zeigen, wie gedruckte Bilder in dreidimensionale Spielsachen verwandelt wurden. Suche nach Faltungen und Verbindungsstellen.",
+      "faq": [
+        {
+          "question": "Erreicht man die Ausstellungen ohne Treppen?",
+          "answer": "Das Museum im Salemer Pfleghof ist laut Stadt nicht stufenlos zugänglich. Für einen stufenlosen Museumsbesuch bietet das Gelbe Haus einen Hofeingang und Aufzug zu den Hauptausstellungen."
+        }
+      ]
     },
     "en": {
       "name": "J. F. Schreiber Museum",
@@ -1184,7 +1227,13 @@
         "What works well with children?",
         "Allow time for the paper models and the root cave. The tiny details are easier to see when you slow down."
       ],
-      "highlights": "Pop-up pages and printed sheets show how flat pictures became three-dimensional toys. Look for the folds and joining points."
+      "highlights": "Pop-up pages and printed sheets show how flat pictures became three-dimensional toys. Look for the folds and joining points.",
+      "faq": [
+        {
+          "question": "Can I reach the displays without steps?",
+          "answer": "The city lists the museum in Salemer Pfleghof as having steps. For step-free museum access, the Yellow House has a courtyard entrance and a lift to the main displays."
+        }
+      ]
     },
     "zh": {
       "name": "J. F. 施赖伯博物馆",
@@ -1203,9 +1252,16 @@
         "带孩子先看什么？",
         "先给纸模型和树根洞留时间。模型上的小细节适合放慢速度观察。"
       ],
-      "highlights": "立体书和纸模型展示平面印刷图案如何变成立体玩具。细看折线和连接位置，比只看成品更有意思。"
+      "highlights": "立体书和纸模型展示平面印刷图案如何变成立体玩具。细看折线和连接位置，比只看成品更有意思。",
+      "faq": [
+        {
+          "question": "能全程避开台阶看展吗？",
+          "answer": "市政府标明萨勒姆旧院内的博物馆有台阶。需要无台阶参观时，可选黄屋博物馆，从庭院入口搭电梯到主要展层。"
+        }
+      ]
     },
-    "nextStop": "beutau"
+    "nextStop": "beutau",
+    "visitorSource": "https://www.esslingen.de/freizeit-und-engagement/kultur/museen/besuch"
   },
   {
     "slug": "ausgrabungsmuseum-st-dionys",
@@ -1232,7 +1288,13 @@
         "Kann ich den Untergrund auf eigene Faust besuchen?",
         "Der Zugang erfolgt mit einer Führung. Der Treffpunkt liegt links vom Hauptportal, der unterirdische Abschnitt führt über Treppen."
       ],
-      "highlights": "Die Führung verbindet sichtbare Fundamentreste mit den verschiedenen Bauphasen über ihnen. Der Wechsel vom Kirchenraum zum Untergrund zeigt, wie dicht diese Schichten übereinanderliegen."
+      "highlights": "Die Führung verbindet sichtbare Fundamentreste mit den verschiedenen Bauphasen über ihnen. Der Wechsel vom Kirchenraum zum Untergrund zeigt, wie dicht diese Schichten übereinanderliegen.",
+      "faq": [
+        {
+          "question": "Gibt es eine stufenlose Alternative in der Altstadt?",
+          "answer": "Die archäologische Führung führt unter die Kirche und hat Treppen. Das Gelbe Haus bietet einen stufenlosen Hofzugang und einen Aufzug zu den Hauptausstellungen."
+        }
+      ]
     },
     "en": {
       "name": "St Dionys Archaeology Museum",
@@ -1251,7 +1313,13 @@
         "Can I explore the excavations independently?",
         "Access is by guided tour. Meet to the left of the main portal and expect stairs in the underground section."
       ],
-      "highlights": "The tour connects visible foundations with the building phases above. Walking from church level underground shows how closely these historic layers are stacked."
+      "highlights": "The tour connects visible foundations with the building phases above. Walking from church level underground shows how closely these historic layers are stacked.",
+      "faq": [
+        {
+          "question": "Is there a step-free alternative in the old town?",
+          "answer": "The archaeological tour goes below the church by stairs. The Yellow House has a step-free courtyard entrance and a lift to the main displays."
+        }
+      ]
     },
     "zh": {
       "name": "圣狄奥尼修斯地下考古博物馆",
@@ -1270,9 +1338,16 @@
         "可以自行进入地下遗址吗？",
         "地下遗址随导览进入。集合点在主门左侧，下到遗址需要走台阶。"
       ],
-      "highlights": "导览把能看到的早期地基与上方历次营建联系起来。由地面下到遗址，能直观看出不同时期的遗存离得多近。"
+      "highlights": "导览把能看到的早期地基与上方历次营建联系起来。由地面下到遗址，能直观看出不同时期的遗存离得多近。",
+      "faq": [
+        {
+          "question": "老城有没有可避开台阶的替代参观地点？",
+          "answer": "考古导览要走台阶下到教堂地底。黄屋博物馆有无台阶庭院入口和前往主要展层的电梯。"
+        }
+      ]
     },
-    "nextStop": "stadtkirche-st-dionys"
+    "nextStop": "stadtkirche-st-dionys",
+    "visitorSource": "https://www.esslingen.de/freizeit-und-engagement/kultur/museen/besuch"
   },
   {
     "slug": "villa-merkel",
@@ -1299,7 +1374,13 @@
         "Was lohnt sich zwischen zwei Ausstellungen?",
         "Der öffentliche Merkelpark bietet den Außenblick auf die Villa. Für die Innenräume plane den Besuch nach dem Ausstellungskalender."
       ],
-      "highlights": "Vom Park aus lässt sich die Symmetrie der Villa gut lesen. Im Inneren lenkt der Lichthof den Blick in die Höhe, während die ehemaligen Wohnräume für Ausstellungen genutzt werden."
+      "highlights": "Vom Park aus lässt sich die Symmetrie der Villa gut lesen. Im Inneren lenkt der Lichthof den Blick in die Höhe, während die ehemaligen Wohnräume für Ausstellungen genutzt werden.",
+      "faq": [
+        {
+          "question": "Erreicht man das Obergeschoss ohne Treppen?",
+          "answer": "Das Obergeschoss der Galerie ist laut Villa Merkel nicht barrierefrei. Für einen Spaziergang ohne Galerieaufstieg kannst du die Villa vom Merkelpark betrachten."
+        }
+      ]
     },
     "en": {
       "name": "Villa Merkel Gallery",
@@ -1318,7 +1399,13 @@
         "What can I visit between exhibitions?",
         "Merkelpark gives you a public view of the villa exterior. Plan the interior around the exhibition calendar."
       ],
-      "highlights": "The park gives a clear view of the villa’s symmetry. Indoors, the covered courtyard draws the eye upwards while the former residential rooms house exhibitions."
+      "highlights": "The park gives a clear view of the villa’s symmetry. Indoors, the covered courtyard draws the eye upwards while the former residential rooms house exhibitions.",
+      "faq": [
+        {
+          "question": "Can I reach the upper floor without stairs?",
+          "answer": "The gallery says the upper floor is not step-free. You can see the exterior from Merkelpark without climbing the gallery stairs."
+        }
+      ]
     },
     "zh": {
       "name": "默克尔别墅艺术馆",
@@ -1337,9 +1424,16 @@
         "两期展览之间可以看什么？",
         "可以从公共的梅克尔公园看别墅外观。想看室内展览，按展期安排到访时间。"
       ],
-      "highlights": "从公园看最容易辨认别墅的对称布局。进馆后中庭把视线往上引，过去的住宅房间则成为展室。"
+      "highlights": "从公园看最容易辨认别墅的对称布局。进馆后中庭把视线往上引，过去的住宅房间则成为展室。",
+      "faq": [
+        {
+          "question": "能不走楼梯到别墅上层吗？",
+          "answer": "馆方说明上层无法无台阶通行。只看建筑外观时，可走梅克尔公园步道。"
+        }
+      ]
     },
-    "nextStop": "merkelpark"
+    "nextStop": "merkelpark",
+    "visitorSource": "https://villa-merkel.de/besucherinformation"
   },
   {
     "slug": "fuerstenfelder-pfleghof",
@@ -1567,7 +1661,13 @@
         "Muss ich den Keller vorher buchen?",
         "Für den Gewölbekeller plane eine Führung über Kessler ein. Die Außenfront am Kessler-Platz kannst du ohne Führungsbuchung ansehen."
       ],
-      "highlights": "Fachwerk und Gewölbekeller stehen hier für zwei Seiten derselben Baugeschichte. Vom Platz lässt sich die Außenfront sehen, die gebuchte Führung bringt den Blick unter das Straßenniveau."
+      "highlights": "Fachwerk und Gewölbekeller stehen hier für zwei Seiten derselben Baugeschichte. Vom Platz lässt sich die Außenfront sehen, die gebuchte Führung bringt den Blick unter das Straßenniveau.",
+      "faq": [
+        {
+          "question": "Wie lange dauert eine offene Kellerführung?",
+          "answer": "Kessler gibt für die offene Tour etwa 90 Minuten inklusive Verkostung an. Buche einen festen Termin und plane den Außenrundgang davor."
+        }
+      ]
     },
     "en": {
       "name": "Speyer Estate and Kessler Cellars",
@@ -1586,7 +1686,13 @@
         "Should I book the cellar ahead?",
         "Book a guided visit with Kessler for the vaulted cellars. You can see the exterior from Kessler-Platz without a tour booking."
       ],
-      "highlights": "Timber framing and vaulted cellars show two sides of the building’s history. The square provides the exterior view, and the booked tour goes below street level."
+      "highlights": "Timber framing and vaulted cellars show two sides of the building’s history. The square provides the exterior view, and the booked tour goes below street level.",
+      "faq": [
+        {
+          "question": "How long is the public cellar tour?",
+          "answer": "Kessler lists about 90 minutes including the tasting. Book a timed tour and leave time for the exterior before it starts."
+        }
+      ]
     },
     "zh": {
       "name": "施派尔旧院与凯斯勒酒窖",
@@ -1605,7 +1711,13 @@
         "酒窖要预约吗？",
         "想进入拱顶地窖，应通过凯斯勒预约导览。凯斯勒广场一侧的外立面可以直接参观。"
       ],
-      "highlights": "木筋立面和拱顶地窖是同一建筑历史的两面。广场上先看外立面，参加预约导览再下到街面以下。"
+      "highlights": "木筋立面和拱顶地窖是同一建筑历史的两面。广场上先看外立面，参加预约导览再下到街面以下。",
+      "faq": [
+        {
+          "question": "散客酒窖导览要留多久？",
+          "answer": "凯斯勒公布导览连同品鉴约 90 分钟。先订场次，再安排外立面参观。"
+        }
+      ]
     },
     "additionalSource": "https://www.kessler.de/de/besuchen/kellerfuehrungen",
     "nextStop": "stadtkirche-st-dionys"
@@ -2175,7 +2287,13 @@
         "Wie komme ich bei vollen Parkplätzen hin?",
         "Nutze die S1 bis Oberesslingen oder den Bus zur Sirnauer Brücke. Von dort führt der Fußweg zum Eingang im Nymphaeaweg."
       ],
-      "highlights": "Der ausgeschilderte Weg erlaubt Zwischenstopps an den Gehegen. Nutze die Beschriftung, um zwischen ganzjährig sichtbaren Tieren und saisonalen Beobachtungen zu unterscheiden."
+      "highlights": "Der ausgeschilderte Weg erlaubt Zwischenstopps an den Gehegen. Nutze die Beschriftung, um zwischen ganzjährig sichtbaren Tieren und saisonalen Beobachtungen zu unterscheiden.",
+      "faq": [
+        {
+          "question": "Ist die Winterrunde kürzer einzuplanen?",
+          "answer": "Plane die Runde nach der früheren Schließzeit. Schau zuerst nach den Tieren, die du besonders sehen möchtest, und nutze den ausgeschilderten Rundweg für die übrigen Gehege."
+        }
+      ]
     },
     "en": {
       "name": "Nymphaea Animal Park",
@@ -2195,7 +2313,13 @@
         "How can I reach the park if parking is full?",
         "Take the S1 to Oberesslingen or a bus to Sirnauer Brücke, then walk to the entrance on Nymphaeaweg."
       ],
-      "highlights": "The signed route gives you space to stop at enclosures. Use the signs to understand which sightings are seasonal."
+      "highlights": "The signed route gives you space to stop at enclosures. Use the signs to understand which sightings are seasonal.",
+      "faq": [
+        {
+          "question": "How should I plan a winter visit?",
+          "answer": "Allow for the earlier closing time. Start with the animals you most want to see, then use the signed route for the remaining enclosures."
+        }
+      ]
     },
     "zh": {
       "name": "宁芙动物园",
@@ -2215,7 +2339,13 @@
         "入口停车满了怎么去动物园？",
         "乘 S1 到 Oberesslingen，或乘公交至 Sirnauer Brücke，再步行到 Nymphaeaweg 的入口。"
       ],
-      "highlights": "沿标示路线可在各个围栏前停留。结合现场介绍牌看动物，分辨哪些动物活动随季节变化。"
+      "highlights": "沿标示路线可在各个围栏前停留。结合现场介绍牌看动物，分辨哪些动物活动随季节变化。",
+      "faq": [
+        {
+          "question": "冬季参观应怎样排顺序？",
+          "answer": "先按较早的闭园时间倒排。优先去看最想看的动物，再按园内标示走其余围栏。"
+        }
+      ]
     },
     "nextStop": "sirnauer-brunnen"
   }
