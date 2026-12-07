@@ -11,7 +11,7 @@
       "name": "Altes Rathaus",
       "intro": "Fachwerkgiebel und astronomische Uhr am Rathausplatz.",
       "about": "Das Gebäude diente ursprünglich als Kauf- und Steuerhaus. Die Renaissancefront und die Fachwerkseite zeigen zwei verschiedene Bauphasen.",
-      "tip": "Vom Marktplatz zum Rathausplatz gehen. Für die Fachwerkseite einmal um das Gebäude herumgehen.",
+      "tip": "Vom Marktplatz zum Rathausplatz gehen. Für die Fachwerkseite einmal um das Gebäude herumgehen. Wenn du das Glockenspiel hören möchtest, plane den Halt vor einem veröffentlichten Spieltermin und nimm dir danach Zeit für die Fachwerkseite.",
       "photo": "Vom Rathausplatz die Uhr und die ganze Renaissancefront zusammen aufnehmen.",
       "route": [
         "Vom Marktplatz zum Rathausplatz gehen. Für die Fachwerkseite einmal um das Gebäude herumgehen.",
@@ -24,13 +24,19 @@
         "Welche Seite zuerst?",
         "Starte bei der Uhr am Rathausplatz. Geh dann um das Haus zur Fachwerkseite, damit du beide Bauphasen aus der Nähe vergleichen kannst."
       ],
-      "highlights": "Beobachte am Rathausplatz die Teilung der Renaissancefront in horizontale Zonen. Hinter dem Haus dominiert dagegen das Raster aus Ständern, Streben und Gefachen."
+      "highlights": "Beobachte am Rathausplatz die Teilung der Renaissancefront in horizontale Zonen. Hinter dem Haus dominiert dagegen das Raster aus Ständern, Streben und Gefachen.",
+      "faq": [
+        {
+          "question": "Wann lohnt sich der Halt für das Glockenspiel?",
+          "answer": "Die Tourist-Information nennt täglich 8:02, 12:03, 15:02, 18:02 und 19:32 Uhr. Stell dich ein paar Minuten vorher am Rathausplatz mit Blick zum Uhrturm auf."
+        }
+      ]
     },
     "en": {
       "name": "Old Town Hall",
       "intro": "A half-timbered gable and an astronomical clock on Rathausplatz.",
       "about": "The building began as a trading and tax house. Its Renaissance front and half-timbered side show two phases of construction.",
-      "tip": "Walk from Marktplatz to Rathausplatz, then circle the building to see the timber framing.",
+      "tip": "Walk from Marktplatz to Rathausplatz, then circle the building to see the timber framing. For the carillon, arrive before a listed performance time and allow a few minutes afterwards for the timber-framed side.",
       "photo": "Frame the clock and Renaissance front together from Rathausplatz.",
       "route": [
         "Walk from Marktplatz to Rathausplatz, then circle the building to see the timber framing.",
@@ -43,13 +49,19 @@
         "Which side should I see first?",
         "Start at the clock on Rathausplatz, then circle the building to compare the two phases of construction up close."
       ],
-      "highlights": "On Rathausplatz, look at how the Renaissance front is divided into horizontal bands. Around the back, the frame is defined by posts, braces and infill panels."
+      "highlights": "On Rathausplatz, look at how the Renaissance front is divided into horizontal bands. Around the back, the frame is defined by posts, braces and infill panels.",
+      "faq": [
+        {
+          "question": "When should I stop for the carillon?",
+          "answer": "The tourist office lists 8:02 am, 12:03 pm, 3:02 pm, 6:02 pm and 7:32 pm daily. Pick a spot facing the clock tower a few minutes beforehand."
+        }
+      ]
     },
     "zh": {
       "name": "旧市政厅",
       "intro": "市政厅广场上的木筋山墙与天文钟。",
       "about": "这座楼最初是贸易和税务用房。文艺复兴式正面与木筋立面分属不同的营建阶段。",
-      "tip": "从市集广场走到市政厅广场，再绕楼一圈看木筋立面。",
+      "tip": "从市集广场走到市政厅广场，再绕楼一圈看木筋立面。 想听钟乐就按公布的鸣奏时间提前到场，听完再留几分钟看另一侧的木筋山墙。",
       "photo": "站在市政厅广场，把钟盘与整面文艺复兴式立面一起入镜。",
       "route": [
         "从市集广场走到市政厅广场，再绕楼一圈看木筋立面。",
@@ -62,9 +74,16 @@
         "先看哪一面更合适？",
         "先在市政厅广场看钟盘，再绕到木筋山墙一侧，近距离比较不同建造阶段。"
       ],
-      "highlights": "在市政厅广场观察文艺复兴正立面的横向分层，绕到另一侧再看立柱、斜撑与填充墙组成的木筋网格。"
+      "highlights": "在市政厅广场观察文艺复兴正立面的横向分层，绕到另一侧再看立柱、斜撑与填充墙组成的木筋网格。",
+      "faq": [
+        {
+          "question": "几点到广场等钟乐比较合适？",
+          "answer": "旅游部门公布每日 8:02、12:03、15:02、18:02 和 19:32 鸣奏。提前几分钟到市政厅广场，选能看到钟塔的位置。"
+        }
+      ]
     },
-    "nextStop": "neues-rathaus"
+    "nextStop": "neues-rathaus",
+    "visitorSource": "https://www.esslingen-info.com/service-info"
   },
   {
     "slug": "hafenmarkt-fachwerk",
@@ -91,7 +110,13 @@
         "Wo lassen sich die Häuser gut unterscheiden?",
         "Beginne auf Höhe der Nr. 4 und gehe bis Nr. 10. Die Balken an den Hausgrenzen helfen beim Lesen der Fassadenfolge."
       ],
-      "highlights": "An der Reihe lässt sich ablesen, wie die Häuser trotz enger Parzellen jeweils einen eigenen Giebel ausbilden. Schau vor allem auf Balkenrichtung und Dachkante."
+      "highlights": "An der Reihe lässt sich ablesen, wie die Häuser trotz enger Parzellen jeweils einen eigenen Giebel ausbilden. Schau vor allem auf Balkenrichtung und Dachkante.",
+      "faq": [
+        {
+          "question": "Womit lässt sich der Hafenmarkt bei Regen verbinden?",
+          "answer": "Die Stadtbücherei im Bebenhäuser Pfleghof liegt in der nahen Heugasse. Geh zuerst durch die Fachwerkzeile und nutze den Bibliotheksbesuch während ihrer Öffnungszeiten."
+        }
+      ]
     },
     "en": {
       "name": "Hafenmarkt Half-Timbered Row",
@@ -110,7 +135,13 @@
         "Where can I distinguish the individual houses?",
         "Start opposite number 4 and walk towards number 10. Look for timber lines where one facade meets the next."
       ],
-      "highlights": "The row shows how adjoining houses on narrow plots each maintain their own gable. Focus on the direction of the beams and the roof edges."
+      "highlights": "The row shows how adjoining houses on narrow plots each maintain their own gable. Focus on the direction of the beams and the roof edges.",
+      "faq": [
+        {
+          "question": "What can I pair with Hafenmarkt in rainy weather?",
+          "answer": "The City Library in Bebenhausen Monastic Court is on nearby Heugasse. See the timber-framed row first, then visit the library during its opening hours."
+        }
+      ]
     },
     "zh": {
       "name": "哈芬市场木筋房屋群",
@@ -129,7 +160,13 @@
         "在哪儿能分清不同的房屋？",
         "从 4 号对面走到 10 号，留意房屋交界处的木梁，把连成一排的立面逐栋辨认。"
       ],
-      "highlights": "这排房屋用地狭窄、彼此紧邻，但各自仍有独立山墙。重点对照木梁走向和屋顶边线。"
+      "highlights": "这排房屋用地狭窄、彼此紧邻，但各自仍有独立山墙。重点对照木梁走向和屋顶边线。",
+      "faq": [
+        {
+          "question": "下雨时怎么走访港口市集广场？",
+          "answer": "先沿广场看木筋房屋，再到附近 Heugasse 的贝本豪森旧院。市立图书馆开放时可入内阅读和歇脚。"
+        }
+      ]
     },
     "nextStop": "bebenhaeuser-pfleghof"
   },
@@ -279,7 +316,7 @@
       "name": "Marktplatz",
       "intro": "Ein weiter Platz zwischen Stadtkirche und Münster.",
       "about": "Das Katharinenspital stand bis 1811 auf dem heutigen Platz. Heute prägen Marktstände und saisonale Feste den Platz, an dem sich die Kirchen der Altstadt gut vergleichen lassen.",
-      "tip": "Von der Abt-Fulrad-Straße über den Platz zum Rathausplatz gehen; bei Marktständen die freien Durchgänge nutzen.",
+      "tip": "Von der Abt-Fulrad-Straße über den Platz zum Rathausplatz gehen; bei Marktständen die freien Durchgänge nutzen. Für die öffentliche Toilette ist der Agneshof eine Station in Platznähe. Von dort lässt sich der Rundgang über den Rathausplatz fortsetzen.",
       "photo": "Vom freien Platzrand die Doppeltürme von St. Dionys über dem Platz aufnehmen.",
       "route": [
         "Von der Abt-Fulrad-Straße über den Platz zum Rathausplatz gehen; bei Marktständen die freien Durchgänge nutzen.",
@@ -297,6 +334,14 @@
         {
           "question": "Wo starte ich mit der Bahn?",
           "answer": "Vom Bahnhof führt der Fußweg über die Bahnhofstraße und Agnesbrücke in die Altstadt. Wer mit dem Bus kommt, kann die Haltestelle Marktplatz in der VVS-Auskunft wählen."
+        },
+        {
+          "question": "Wo gibt es in der Nähe eine öffentliche Toilette?",
+          "answer": "Die Tourist-Information nennt den Agneshof in der Nähe des Platzes und den Bahnhof. An beiden Standorten gibt es auch eine Toilette für alle."
+        },
+        {
+          "question": "Wo unterscheide ich Wochenmarkt und Weihnachtsmarkt?",
+          "answer": "Zur Bauzeit findet der Wochenmarkt nach Angaben der Stadt in der Bahnhofstraße statt. Das Programm für die Adventsmärkte und ihre Zugänge veröffentlicht die Stadt separat."
         }
       ]
     },
@@ -304,7 +349,7 @@
       "name": "Market Square",
       "intro": "An open square between the town church and St Paul’s Minster.",
       "about": "St Catherine’s hospital occupied the site until 1811. Market stalls and seasonal festivals now use the space, with two of the old town’s churches in view.",
-      "tip": "Walk from Abt-Fulrad-Straße across the square to Rathausplatz, using the open aisles on market days.",
+      "tip": "Walk from Abt-Fulrad-Straße across the square to Rathausplatz, using the open aisles on market days. For a public toilet near the square, use Agneshof. Continue through to Rathausplatz afterwards.",
       "photo": "Frame the twin towers of St Dionys from an open edge of the square.",
       "route": [
         "Walk from Abt-Fulrad-Straße across the square to Rathausplatz, using the open aisles on market days.",
@@ -322,6 +367,14 @@
         {
           "question": "Where do I start if I arrive by train?",
           "answer": "Walk from the station via Bahnhofstraße and Agnesbrücke. If arriving by bus, choose Marktplatz as the stop in the VVS planner."
+        },
+        {
+          "question": "Where is a nearby public toilet?",
+          "answer": "The tourist office lists Agneshof near the square and the railway station. Both also have an inclusive Changing Places toilet."
+        },
+        {
+          "question": "How do I distinguish the weekly market from the Christmas market?",
+          "answer": "During construction, the city places the weekly market on Bahnhofstraße. The city publishes separate dates and approaches for the Advent markets."
         }
       ]
     },
@@ -329,7 +382,7 @@
       "name": "埃斯林根市集广场",
       "intro": "市民教堂与圣保罗大教堂之间的开阔广场。",
       "about": "圣凯瑟琳医院曾占据这里，直到 1811 年。如今广场用于市集与节庆，也能在同一处比较两座老城教堂。",
-      "tip": "从 Abt-Fulrad-Straße 穿越广场前往市政厅广场，摆摊时沿留出的通道走。",
+      "tip": "从 Abt-Fulrad-Straße 穿越广场前往市政厅广场，摆摊时沿留出的通道走。 需要公共厕所时，可到广场附近的 Agneshof。随后可接着往市政厅广场走。",
       "photo": "站在广场开阔边缘，将圣狄奥尼修斯教堂双塔放在广场上方取景。",
       "route": [
         "从 Abt-Fulrad-Straße 穿越广场前往市政厅广场，摆摊时沿留出的通道走。",
@@ -347,11 +400,20 @@
         {
           "question": "坐火车来，从哪儿走到广场？",
           "answer": "从车站经 Bahnhofstraße 和 Agnesbrücke 走进老城。乘公交可在 VVS 选择 Marktplatz 站。"
+        },
+        {
+          "question": "哪里有离广场近的公共厕所？",
+          "answer": "旅游部门列出广场附近的 Agneshof 和火车站两处，两地也都有配备额外无障碍设施的公共厕所。"
+        },
+        {
+          "question": "怎么区分周市和圣诞市集的地点？",
+          "answer": "施工期间，市政府把日常周市安排在 Bahnhofstraße。圣诞季市集的日期和出入口由市政府另行发布。"
         }
       ]
     },
     "additionalSource": "https://www.esslingen.de/marktplatz",
-    "nextStop": "kielmeyerhaus"
+    "nextStop": "kielmeyerhaus",
+    "visitorSource": "https://www.esslingen-info.com/service-info/faq-und-netiquette"
   },
   {
     "slug": "neues-rathaus",
@@ -378,7 +440,13 @@
         "Kann ich Alt und Neu auf einem Foto vergleichen?",
         "Nimm vom öffentlichen Platz erst die barocke Fensterachse und dann die andere Platzseite in den Blick. Für beide Häuser lohnt sich ein Standortwechsel."
       ],
-      "highlights": "Die Fensterachsen und der Balkon wirken auf den Platz hin. Die ehemalige Durchfahrt erinnert daran, dass das Gebäude als Palais angelegt wurde."
+      "highlights": "Die Fensterachsen und der Balkon wirken auf den Platz hin. Die ehemalige Durchfahrt erinnert daran, dass das Gebäude als Palais angelegt wurde.",
+      "faq": [
+        {
+          "question": "Wo stehe ich für einen kurzen Architekturvergleich?",
+          "answer": "Nimm einen Platz am Rathausplatz mit Blick auf beide Gebäude. Vergleiche die Fensterachsen des Neuen Rathauses mit der Uhrfront des Alten Rathauses."
+        }
+      ]
     },
     "en": {
       "name": "New Town Hall",
@@ -397,7 +465,13 @@
         "Can I compare old and new in one stop?",
         "From the public square, look along the Baroque window line first, then turn to the opposite side. Change position to frame each building."
       ],
-      "highlights": "The window alignment and balcony face the square. The former carriage passage reflects the building’s original layout as a palace."
+      "highlights": "The window alignment and balcony face the square. The former carriage passage reflects the building’s original layout as a palace.",
+      "faq": [
+        {
+          "question": "Where is a good spot to compare the two buildings?",
+          "answer": "Use a position on Rathausplatz with a view of both buildings. Compare the new hall’s window alignment with the old hall’s clock front."
+        }
+      ]
     },
     "zh": {
       "name": "新市政厅",
@@ -416,7 +490,13 @@
         "如何顺路比较新旧市政厅？",
         "在公共广场先看新市政厅成排的巴洛克式窗户，再转向对面看旧市政厅。换一个站位更容易拍完整外观。"
       ],
-      "highlights": "窗列与阳台正对广场，旧马车通道则保留了建筑最初作为贵族府邸时的布局。"
+      "highlights": "窗列与阳台正对广场，旧马车通道则保留了建筑最初作为贵族府邸时的布局。",
+      "faq": [
+        {
+          "question": "站在哪里可以对照两座市政厅？",
+          "answer": "在市政厅广场选一个能看到两栋楼的位置。先比较新市政厅成排的窗户，再转向旧市政厅的钟塔立面。"
+        }
+      ]
     },
     "nextStop": "altes-rathaus"
   },
@@ -445,7 +525,13 @@
         "Wie unterscheide ich Kirche und Ausgrabungsmuseum?",
         "Die Stadtkirche ist der oberirdische Kirchenbau. Die archäologische Führung beginnt am separaten Zugang links vom Hauptportal."
       ],
-      "highlights": "Der Blick vom Marktplatz zeigt zuerst beide Türme und ihren Steg. Im Chor wechselt der Maßstab zu den Glasfenstern und den Gewölben."
+      "highlights": "Der Blick vom Marktplatz zeigt zuerst beide Türme und ihren Steg. Im Chor wechselt der Maßstab zu den Glasfenstern und den Gewölben.",
+      "faq": [
+        {
+          "question": "Wie plane ich den Besuch während eines Gottesdienstes?",
+          "answer": "Sieh zuerst die Doppeltürme und den Verbindungssteg vom Marktplatz. Besichtige Kirchenraum und Chor nach dem Gottesdienst und nimm für den Untergrund eine eigene Führung."
+        }
+      ]
     },
     "en": {
       "name": "St Dionys Town Church",
@@ -464,7 +550,13 @@
         "How do I distinguish the church from the excavation museum?",
         "The church is above ground. The archaeological tour uses the separate entrance to the left of the main portal."
       ],
-      "highlights": "From Marktplatz, the two towers and connecting bridge dominate. In the choir the focus shifts to the stained glass and vaulting."
+      "highlights": "From Marktplatz, the two towers and connecting bridge dominate. In the choir the focus shifts to the stained glass and vaulting.",
+      "faq": [
+        {
+          "question": "How should I plan around a church service?",
+          "answer": "See the two towers and connecting bridge from Marktplatz first. Visit the church interior and choir after the service, and book a separate tour for the excavations."
+        }
+      ]
     },
     "zh": {
       "name": "圣狄奥尼修斯市民教堂",
@@ -483,7 +575,13 @@
         "城市教堂和出土遗址博物馆怎样区分？",
         "城市教堂是地面建筑。地下考古导览使用主门左侧的独立入口。"
       ],
-      "highlights": "从市集广场首先看到双塔和连接桥，入内到了唱诗席，观察重点转为彩色玻璃和拱顶。"
+      "highlights": "从市集广场首先看到双塔和连接桥，入内到了唱诗席，观察重点转为彩色玻璃和拱顶。",
+      "faq": [
+        {
+          "question": "遇到礼拜时怎样安排参观？",
+          "answer": "先在市集广场看双塔和连接桥。礼拜结束后再看教堂内部与唱诗席，地下遗址另按导览场次进入。"
+        }
+      ]
     },
     "nextStop": "ausgrabungsmuseum-st-dionys"
   },
@@ -512,7 +610,13 @@
         "Was sehe ich bei einem Außenbesuch?",
         "Geh entlang der Unteren Beutau bis zum Chor und betrachte Maßwerk und Strebepfeiler aus dem öffentlichen Raum."
       ],
-      "highlights": "An der Südseite erzählen die beiden Portale vom Marienleben und vom Weltgericht. Innen lohnt der Blick zu den Glasbildern im Chor."
+      "highlights": "An der Südseite erzählen die beiden Portale vom Marienleben und vom Weltgericht. Innen lohnt der Blick zu den Glasbildern im Chor.",
+      "faq": [
+        {
+          "question": "Welche Seite hilft beim Lesen der Portale?",
+          "answer": "Geh auf der Unteren Beutau zur Südseite und suche die beiden gestalteten Portale. Vergleiche dort die Figurenfelder, bevor du den Turm aus größerer Entfernung ansiehst."
+        }
+      ]
     },
     "en": {
       "name": "Church of Our Lady",
@@ -531,7 +635,13 @@
         "What can I see on an exterior visit?",
         "Follow Untere Beutau towards the choir and look at the tracery and buttresses from the public street."
       ],
-      "highlights": "Two south portals depict scenes from the life of Mary and the Last Judgment. Inside, look at the stained glass in the choir."
+      "highlights": "Two south portals depict scenes from the life of Mary and the Last Judgment. Inside, look at the stained glass in the choir.",
+      "faq": [
+        {
+          "question": "Which side is best for looking at the portals?",
+          "answer": "Walk along Untere Beutau to the south side and find the two carved portals. Compare their figure panels before stepping back to see the tower."
+        }
+      ]
     },
     "zh": {
       "name": "圣母教堂",
@@ -550,7 +660,13 @@
         "只看外观时有哪些看点？",
         "沿 Untere Beutau 走到唱诗席一侧，从公共街面观察窗饰和扶壁。"
       ],
-      "highlights": "南侧两座门廊分别呈现圣母生平与最后审判的场景。入内后可看唱诗席的彩色玻璃。"
+      "highlights": "南侧两座门廊分别呈现圣母生平与最后审判的场景。入内后可看唱诗席的彩色玻璃。",
+      "faq": [
+        {
+          "question": "想看门廊雕刻，应该走到哪一面？",
+          "answer": "沿 Untere Beutau 走到南面，找两座雕刻门廊。近看人物浮雕后，再退到有距离的位置看塔楼。"
+        }
+      ]
     },
     "additionalSource": "https://www.erlebnisregion-stuttgart.de/a-ev-frauenkirche-esslingen",
     "nextStop": "muenster-st-paul"
@@ -580,7 +696,13 @@
         "Welche Details sehe ich vom Platz?",
         "Tritt auf dem öffentlichen Platz zurück und folge mit den Augen den Strebepfeilern bis zum Chor. So kommt die Länge des Baus gut zur Geltung."
       ],
-      "highlights": "Die langgestreckte Form und die ruhige Dachlinie lassen den früheren Klosterbau auf dem belebten Platz leicht erkennen."
+      "highlights": "Die langgestreckte Form und die ruhige Dachlinie lassen den früheren Klosterbau auf dem belebten Platz leicht erkennen.",
+      "faq": [
+        {
+          "question": "Welche Reihenfolge passt zu einer kurzen Kirchenrunde?",
+          "answer": "Beginne mit dem Münster St. Paul am Marktplatz. Wechsle dann zu St. Dionys, um die schlichtere Klosterarchitektur mit der Doppelturmfront zu vergleichen."
+        }
+      ]
     },
     "en": {
       "name": "St Paul’s Minster",
@@ -599,7 +721,13 @@
         "What can I see from the square?",
         "Step back on the public square and follow the buttresses towards the choir. The length of the building becomes clearer from there."
       ],
-      "highlights": "The long body and restrained roofline make the former monastic church easy to pick out on the busy square."
+      "highlights": "The long body and restrained roofline make the former monastic church easy to pick out on the busy square.",
+      "faq": [
+        {
+          "question": "What order works for a short church walk?",
+          "answer": "Start at St Paul’s Minster on Marktplatz, then go to St Dionys to compare the restrained monastic architecture with the twin-tower facade."
+        }
+      ]
     },
     "zh": {
       "name": "圣保罗大教堂",
@@ -618,7 +746,13 @@
         "从广场能看清哪些细节？",
         "在公共广场退几步，沿扶壁朝唱诗席方向看，建筑的整体长度和节奏更清楚。"
       ],
-      "highlights": "狭长的建筑体量和克制的屋顶线条，让旧修道院教堂在热闹的广场上辨识度很高。"
+      "highlights": "狭长的建筑体量和克制的屋顶线条，让旧修道院教堂在热闹的广场上辨识度很高。",
+      "faq": [
+        {
+          "question": "两座教堂怎样串成短路线？",
+          "answer": "先看市集广场上的圣保罗大教堂，再走到圣狄奥尼修斯教堂，把较克制的修道院建筑与双塔立面对照。"
+        }
+      ]
     },
     "nextStop": "frauenkirche"
   },
@@ -848,7 +982,13 @@
         "Was ändert sich hinter dem Tor?",
         "Der Weg steigt weiter zum Weinberghang. Für einen kurzen Besuch ist das Tor ein guter Wendepunkt, bevor die Runde steiler wird."
       ],
-      "highlights": "Der Torbogen rahmt beim Abstieg die Stadt, beim Aufstieg dagegen den Rebhügel. Beide Ansichten erklären die Lage zwischen Befestigung und Wirtschaftsland."
+      "highlights": "Der Torbogen rahmt beim Abstieg die Stadt, beim Aufstieg dagegen den Rebhügel. Beide Ansichten erklären die Lage zwischen Befestigung und Wirtschaftsland.",
+      "faq": [
+        {
+          "question": "Wie kombiniere ich das Tor mit Burg und Weinbergen?",
+          "answer": "Nimm das Tor als Aussichtspunkt zwischen Altstadt und Rebhängen. Für die längere Runde folge den örtlichen Wegweisern und behandle den Burganstieg als eigene Etappe."
+        }
+      ]
     },
     "en": {
       "name": "Neckarhalden Gate",
@@ -867,7 +1007,13 @@
         "What changes beyond the gate?",
         "The path continues uphill into the vineyards. For a short outing, turn back at the gate before the steeper stretch."
       ],
-      "highlights": "The arch frames the town downhill and the vineyard slopes uphill. The two views explain its position between defences and cultivated land."
+      "highlights": "The arch frames the town downhill and the vineyard slopes uphill. The two views explain its position between defences and cultivated land.",
+      "faq": [
+        {
+          "question": "How can I pair the gate with the castle and vineyards?",
+          "answer": "Use the gate as a viewpoint between the old town and the vineyards. For a longer walk, follow local waymarks and plan the climb to the castle as a separate leg."
+        }
+      ]
     },
     "zh": {
       "name": "内卡坡城门",
@@ -886,7 +1032,13 @@
         "过城门后路况有什么变化？",
         "路还会继续向葡萄园坡地攀升。想短游可在城门附近折返，省下随后更陡的一段。"
       ],
-      "highlights": "下坡时透过门洞能看见城区，上坡则对着葡萄园。两边视角正好解释城门为何设在防线与农业坡地之间。"
+      "highlights": "下坡时透过门洞能看见城区，上坡则对着葡萄园。两边视角正好解释城门为何设在防线与农业坡地之间。",
+      "faq": [
+        {
+          "question": "如何把城门和城堡、葡萄园串起来？",
+          "answer": "先在城门看老城与葡萄园坡地。继续长线时按现场步道标识走，把登堡单独预留一段上坡时间。"
+        }
+      ]
     },
     "nextStop": "beutau"
   },
@@ -915,7 +1067,13 @@
         "Wo sehe ich die Brückenbögen?",
         "Geh von der Brückenstraße hinunter zur Maille. Vom Park aus erkennst du die Bögen unterhalb der Häuser."
       ],
-      "highlights": "Die Brücke ist auf Straßenniveau kaum als Wasserquerung zu erkennen. Vom Park sieht man, wie Brückenbogen, Kapelle und Häuser zur gleichen Achse gehören."
+      "highlights": "Die Brücke ist auf Straßenniveau kaum als Wasserquerung zu erkennen. Vom Park sieht man, wie Brückenbogen, Kapelle und Häuser zur gleichen Achse gehören.",
+      "faq": [
+        {
+          "question": "Welche Richtung zeigt den Übergang vom Platz zum Wasser?",
+          "answer": "Beginne auf der Brücke an der Nikolauskapelle. Wechsle zum Parkniveau der Maille und blicke von dort auf Brückenbögen und Ufer zurück."
+        }
+      ]
     },
     "en": {
       "name": "Inner Bridge",
@@ -934,7 +1092,13 @@
         "Where can I see the arches?",
         "Go down from the bridge to Maille. The park gives you a view of the arches below the buildings."
       ],
-      "highlights": "At street level, the bridge almost blends into the street. The park view reveals how the arches, chapel and houses share the same axis."
+      "highlights": "At street level, the bridge almost blends into the street. The park view reveals how the arches, chapel and houses share the same axis.",
+      "faq": [
+        {
+          "question": "Which direction shows the change from street to water?",
+          "answer": "Start on the bridge at St Nicholas Chapel. Head down to park level at Maille and look back towards the arches and banks."
+        }
+      ]
     },
     "zh": {
       "name": "老城内桥",
@@ -953,7 +1117,13 @@
         "在哪里能看见桥拱？",
         "由桥面街道下到 Maille 公园，从低处能看见上方建筑下的一排桥拱。"
       ],
-      "highlights": "走在桥面时容易把它当作普通街道。从公园低处回望，才看得清桥拱、礼拜堂和房屋如何共处一条轴线上。"
+      "highlights": "走在桥面时容易把它当作普通街道。从公园低处回望，才看得清桥拱、礼拜堂和房屋如何共处一条轴线上。",
+      "faq": [
+        {
+          "question": "怎样走才能看出街面和水道的高差？",
+          "answer": "先到桥上的圣尼古拉礼拜堂，再走到 Maille 公园的低处，回望桥拱和岸线。"
+        }
+      ]
     },
     "nextStop": "maille"
   },
@@ -982,7 +1152,13 @@
         "Welcher Zugang eignet sich für einen kurzen Fotohalt?",
         "Nimm den Kesselwasen als Ziel und geh nur bis zu einem freien Blick vom öffentlichen Ufer. Private Höfe bleiben Wohnraum."
       ],
-      "highlights": "Vergleiche die Rückseiten der Häuser mit ihren Straßenfronten. Am Kanal sind vor allem Uferkante, Fensterabstände und Spiegelungen interessant."
+      "highlights": "Vergleiche die Rückseiten der Häuser mit ihren Straßenfronten. Am Kanal sind vor allem Uferkante, Fensterabstände und Spiegelungen interessant.",
+      "faq": [
+        {
+          "question": "Wie bekommt man die Fassaden und Spiegelungen ins gleiche Bild?",
+          "answer": "Such vom Kesselwasen einen freien Blick entlang des Kanals. Geh auf dem öffentlichen Uferweg ein Stück weiter, bis die Fensterzeile und ihre Spiegelung zusammen ins Bild passen."
+        }
+      ]
     },
     "en": {
       "name": "Little Venice",
@@ -1001,7 +1177,13 @@
         "Which approach works for a quick photo stop?",
         "Head for Kesselwasen and find a clear view along the public bank. Leave private courtyards clear for residents."
       ],
-      "highlights": "Compare the backs of the houses with their street fronts. Along the canal, focus on the bank edge, window spacing and reflections."
+      "highlights": "Compare the backs of the houses with their street fronts. Along the canal, focus on the bank edge, window spacing and reflections.",
+      "faq": [
+        {
+          "question": "How do I frame the facades and reflections together?",
+          "answer": "From Kesselwasen find a clear view along the canal. Move along the public bank until the windows and their reflections fit in one frame."
+        }
+      ]
     },
     "zh": {
       "name": "小威尼斯运河区",
@@ -1020,7 +1202,13 @@
         "只想短暂停留拍照，从哪条路进？",
         "以 Kesselwasen 为目的地，沿公共岸道找开阔视角，住户院落按现场界线通行。"
       ],
-      "highlights": "把临水后墙和临街立面对照看。河边值得观察的是岸线、窗户间距，以及水面反射出来的层次。"
+      "highlights": "把临水后墙和临街立面对照看。河边值得观察的是岸线、窗户间距，以及水面反射出来的层次。",
+      "faq": [
+        {
+          "question": "怎样让临水立面和倒影同框？",
+          "answer": "从 Kesselwasen 找沿水道的视角，再在公共岸道移动几步，直到整排窗户和倒影能同时入镜。"
+        }
+      ]
     },
     "nextStop": "innere-bruecke"
   },
@@ -1207,6 +1395,10 @@
         {
           "question": "Erreicht man die Ausstellungen ohne Treppen?",
           "answer": "Das Museum im Salemer Pfleghof ist laut Stadt nicht stufenlos zugänglich. Für einen stufenlosen Museumsbesuch bietet das Gelbe Haus einen Hofeingang und Aufzug zu den Hauptausstellungen."
+        },
+        {
+          "question": "Was ist ein guter nächster Halt für Familien?",
+          "answer": "Nach Papiermodellen und Wurzelhöhle kannst du über die Altstadt zur Maille gehen. Dort lässt sich der Museumsbesuch mit einer Pause im Freien verbinden."
         }
       ]
     },
@@ -1232,6 +1424,10 @@
         {
           "question": "Can I reach the displays without steps?",
           "answer": "The city lists the museum in Salemer Pfleghof as having steps. For step-free museum access, the Yellow House has a courtyard entrance and a lift to the main displays."
+        },
+        {
+          "question": "What is a good next stop for families?",
+          "answer": "After the paper models and root cave, walk through the old town to Maille for an outdoor break."
         }
       ]
     },
@@ -1257,6 +1453,10 @@
         {
           "question": "能全程避开台阶看展吗？",
           "answer": "市政府标明萨勒姆旧院内的博物馆有台阶。需要无台阶参观时，可选黄屋博物馆，从庭院入口搭电梯到主要展层。"
+        },
+        {
+          "question": "带孩子看完博物馆后去哪儿歇脚？",
+          "answer": "看完纸模型和树根洞后，可穿过老城去 Maille 公园，换成一段户外散步。"
         }
       ]
     },
@@ -1379,6 +1579,10 @@
         {
           "question": "Erreicht man das Obergeschoss ohne Treppen?",
           "answer": "Das Obergeschoss der Galerie ist laut Villa Merkel nicht barrierefrei. Für einen Spaziergang ohne Galerieaufstieg kannst du die Villa vom Merkelpark betrachten."
+        },
+        {
+          "question": "Wie plane ich Park und Ausstellung an einem Nachmittag?",
+          "answer": "Beginn im Merkelpark bei den Pulverwiesen. Nutz den Park für die Außenansicht der Villa und leg den Galerieeintritt in das veröffentlichte Zeitfenster des Ausstellungstags."
         }
       ]
     },
@@ -1404,6 +1608,10 @@
         {
           "question": "Can I reach the upper floor without stairs?",
           "answer": "The gallery says the upper floor is not step-free. You can see the exterior from Merkelpark without climbing the gallery stairs."
+        },
+        {
+          "question": "How should I plan the park and exhibition in one afternoon?",
+          "answer": "Start in Merkelpark from Pulverwiesen. See the villa exterior from the park, then time the gallery visit for the exhibition day’s published hours."
         }
       ]
     },
@@ -1429,6 +1637,10 @@
         {
           "question": "能不走楼梯到别墅上层吗？",
           "answer": "馆方说明上层无法无台阶通行。只看建筑外观时，可走梅克尔公园步道。"
+        },
+        {
+          "question": "如何在同一下午看公园和展览？",
+          "answer": "从 Pulverwiesen 一侧进入公园，先看别墅外观，再按当天公布的展览时段入馆。"
         }
       ]
     },

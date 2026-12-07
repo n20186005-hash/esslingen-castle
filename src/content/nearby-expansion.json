@@ -28,6 +28,12 @@
       "extraQuestion": [
         "Welches Detail übersieht man im Vorbeigehen?",
         "Die Erzählung steckt in den Reliefs am Becken. Geh langsam um den Brunnen, statt nur die Reiterfigur zu betrachten."
+      ],
+      "faq": [
+        {
+          "question": "Wie verbinde ich den Brunnen mit dem Hafenmarkt?",
+          "answer": "Schau dir die Figur und das Becken von der Fischbrunnenstraße an. Geh anschließend über die Fußgängerzone zum Hafenmarkt und vergleiche die Fachwerkgiebel."
+        }
       ]
     },
     "en": {
@@ -50,6 +56,12 @@
       "extraQuestion": [
         "What detail is easy to miss?",
         "The reliefs around the basin carry the story. Walk around the fountain after looking up at the rider."
+      ],
+      "faq": [
+        {
+          "question": "How do I link the fountain with Hafenmarkt?",
+          "answer": "See the figure and basin from Fischbrunnenstraße, then walk through the pedestrian streets to the timber gables at Hafenmarkt."
+        }
       ]
     },
     "zh": {
@@ -72,6 +84,12 @@
       "extraQuestion": [
         "匆匆经过时最容易漏掉什么？",
         "容易漏看池壁浮雕。看完骑手后绕水池一圈，顺着池壁读故事。"
+      ],
+      "faq": [
+        {
+          "question": "怎样从喷泉顺路去港口市集广场？",
+          "answer": "先在 Fischbrunnenstraße 看雕像和池沿，再穿过步行街到港口市集广场看木筋山墙。"
+        }
       ]
     }
   },
@@ -3002,5 +3020,200 @@
         }
       }
     ]
+  },
+  {
+    "slug": "blaubeurer-pfleghof",
+    "group": 1,
+    "address": "Mittlere Beutau 11",
+    "municipality": "Esslingen am Neckar",
+    "mapName": "Blaubeurer Pfleghof",
+    "indoor": false,
+    "source": "https://www.bauforschung-bw.de/objekt/id/241217369312/weitere-seite/7/blaubeurer-pfleghof-in-73728-esslingen-am-neckar/",
+    "managementSource": "https://www.bauforschung-bw.de/objekt/id/241217369312/weitere-seite/7/blaubeurer-pfleghof-in-73728-esslingen-am-neckar/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Landappbw_656356_1821_Blaubeurer_Pfleghof_Esslingen.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "nextStop": "beutau",
+    "de": {
+      "name": "Blaubeurer Pfleghof",
+      "intro": "Ein ehemaliger Klosterhof in der ansteigenden Mittleren Beutau.",
+      "about": "Der Esslinger Wirtschaftshof des Klosters Blaubeuren ist 1238 erstmals schriftlich erwähnt. Der westliche Gebäudeteil stammt aus dem frühen 14. Jahrhundert, der östliche Teil aus der Bauphase 1574/75.",
+      "tip": "Beginne an der Unteren Beutau und geh das kurze Hangstück zur Mittleren Beutau 11 hinauf. Bleib bei der Außenbesichtigung auf der öffentlichen Straße.",
+      "highlights": "Vergleiche die unterschiedlich ausgebildeten Hausteile und achte auf den Übergang zwischen Fachwerk und Mauerwerk. Die Bauphasen lassen sich aus dem Straßenraum besser als gesamter Baukörper erkennen als direkt vor dem Eingang.",
+      "route": [
+        "Von der Unteren Beutau zur Mittleren Beutau gehen.",
+        "Bei Nummer 11 den Hofbau von der öffentlichen Gasse aus betrachten.",
+        "Auf derselben Gasse absteigen oder den beschilderten Weg in der Beutau fortsetzen."
+      ],
+      "photo": "Aus der Gasse schräg aufnehmen, damit die Tiefe und die verschiedenen Gebäudeteile erkennbar bleiben.",
+      "travel": "Vom Bahnhof Esslingen durch die Altstadt zur Unteren Beutau und dann bergauf zur Mittleren Beutau 11.",
+      "hours": "Außenansicht vom öffentlichen Straßenraum bei Tageslicht.",
+      "tickets": "Kostenlose Außenansicht.",
+      "operator": "",
+      "management": "Das Landesamt für Denkmalpflege dokumentiert den historischen Bau. Als Besuchspunkt dient die öffentliche Gasse an der Mittleren Beutau.",
+      "extraQuestion": [
+        "Welche Gebäudeteile zeigen die Bauphasen?",
+        "Der westliche Teil geht auf das frühe 14. Jahrhundert zurück. Der östliche Teil wurde 1574/75 neu gebaut oder erweitert."
+      ],
+      "faq": [
+        {
+          "question": "Kann ich die Runde ohne den Hang weiter oben machen?",
+          "answer": "Ja. Geh bis Nummer 11 und kehre auf demselben Weg zur Unteren Beutau zurück."
+        }
+      ]
+    },
+    "en": {
+      "name": "Blaubeuren Monastic Court",
+      "intro": "A former monastic estate court on the rising lane of Mittlere Beutau.",
+      "about": "The Esslingen estate of Blaubeuren Abbey is first recorded in 1238. The west part is from the early fourteenth century. The east part dates to the building phase of 1574–75.",
+      "tip": "Start on Untere Beutau and take the short uphill stretch to Mittlere Beutau 11. Stay on the public lane for the exterior visit.",
+      "highlights": "Compare the different sections of the house and look for the transition between timber framing and masonry. From farther back in the lane it is easier to see how the building phases fit together.",
+      "route": [
+        "Walk from Untere Beutau into Mittlere Beutau.",
+        "Stop at number 11 and look at the court from the public lane.",
+        "Descend the same lane or continue along the signed route through Beutau."
+      ],
+      "photo": "Shoot along the lane at an angle to show the depth and different sections of the building.",
+      "travel": "From Esslingen station, walk through the old town to Untere Beutau, then uphill to Mittlere Beutau 11.",
+      "hours": "Exterior views from the public street in daylight.",
+      "tickets": "Free exterior visit.",
+      "operator": "",
+      "management": "Baden-Württemberg’s heritage office documents the historic building. Visitors can view it from the public lane on Mittlere Beutau.",
+      "extraQuestion": [
+        "Which parts show the different building phases?",
+        "The west part dates to the early fourteenth century. The east part was rebuilt or extended in 1574–75."
+      ],
+      "faq": [
+        {
+          "question": "Can I visit without climbing higher up the slope?",
+          "answer": "Yes. Walk as far as number 11 and return the same way to Untere Beutau."
+        }
+      ]
+    },
+    "zh": {
+      "name": "布劳博伊伦修道院旧院",
+      "intro": "一座坐落在 Mittlere Beutau 坡道上的旧修道院经济院落。",
+      "about": "布劳博伊伦修道院在埃斯林根的旧院首次见于 1238 年记载。西段建筑来自 14 世纪初，东段则形成于 1574 至 1575 年这一营建阶段。",
+      "tip": "从 Untere Beutau 出发，上坡一小段走到 Mittlere Beutau 11 号。沿公共街道参观外观。",
+      "highlights": "对照建筑的不同体量，再找木筋构造和石墙衔接的位置。退到巷道斜面看整体，比贴近门口更容易辨清各段如何组合。",
+      "route": [
+        "从 Untere Beutau 转上 Mittlere Beutau。",
+        "在 11 号外的公共巷道看院落建筑。",
+        "由原路下坡，或循标识继续走 Beutau 街区。"
+      ],
+      "photo": "从巷道斜拍，给建筑纵深和各段衔接处留足画面。",
+      "travel": "从埃斯林根火车站穿老城至 Untere Beutau，再步行上坡到 Mittlere Beutau 11 号。",
+      "hours": "白天从公共街面参观外观。",
+      "tickets": "从公共街道看外观免费。",
+      "operator": "",
+      "management": "巴登-符腾堡州文保部门记录了旧院的建筑沿革。游客可在 Mittlere Beutau 公共巷道看外观。",
+      "extraQuestion": [
+        "怎么辨认不同营建阶段？",
+        "西段可追溯到 14 世纪初。东段在 1574 至 1575 年重建或扩建。"
+      ],
+      "faq": [
+        {
+          "question": "可以只走一小段坡路吗？",
+          "answer": "可以。走到 11 号后原路回 Untere Beutau，就不用继续上坡。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ehemalige-synagoge-heppaecher",
+    "group": 1,
+    "address": "Im Heppächer 3",
+    "municipality": "Esslingen am Neckar",
+    "mapName": "Gemeindezentrum Im Heppächer Esslingen",
+    "indoor": false,
+    "source": "https://www.irgw.de/zweigstellen/",
+    "managementSource": "https://www.irgw.de/zweigstellen/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ES_Im_Hepp%25C3%25A4cher_3_Ecksicht.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "nextStop": "zwiebelbrunnen",
+    "additionalSource": "https://www.alemannia-judaica.de/esslingen_synagoge.htm",
+    "de": {
+      "name": "Ehemalige Synagoge im Heppächer",
+      "intro": "Ein historisches Fachwerkhaus mit wechselnder Nutzung und heutigem jüdischem Gemeindezentrum.",
+      "about": "Das Gebäude ist 1463 als Haus der Schneiderzunft bezeugt. Die jüdische Gemeinde erwarb es 1819 und nutzte es bis zum Novemberpogrom von 1938 als Synagoge. Seit 2012 ist es wieder ein jüdisches Gemeindezentrum.",
+      "tip": "Plane einen kurzen, ruhigen Außenhalt ein. Lies die Gedenkhinweise vom öffentlichen Straßenraum und halte den Eingang frei.",
+      "highlights": "Über dem steinernen Sockel sitzen spätmittelalterliche Fachwerkgeschosse. Giebel, vorkragende Stockwerke und der spitzbogige Eingang geben der Außenansicht ihre markante Form.",
+      "route": [
+        "Von der Urbanstraße in die Straße Im Heppächer gehen.",
+        "Bei Nummer 3 die Hinweise zur Gebäudegeschichte vom öffentlichen Gehweg lesen.",
+        "Auf öffentlichen Gassen zum Zwiebelbrunnen oder zum Hafenmarkt weitergehen."
+      ],
+      "photo": "Für eine Aufnahme des Gebäudes den öffentlichen Gassenraum nutzen und Personen am Eingang aus dem Bild lassen.",
+      "travel": "Zu Fuß vom Marktplatz über die Altstadtgassen zum Im Heppächer 3.",
+      "hours": "Außenansicht bei Tageslicht. Das Gebäude dient dem Gemeindeleben, öffentliche Termine stehen im Programm der IRGW.",
+      "tickets": "Die Außenansicht vom öffentlichen Straßenraum ist kostenlos.",
+      "operator": "",
+      "management": "Die Israelitische Religionsgemeinschaft Württembergs (IRGW) betreibt hier ein aktives Gemeindezentrum.",
+      "extraQuestion": [
+        "Ist das Gebäude heute ein Museum?",
+        "Es ist ein jüdisches Gemeindezentrum. Plane die Außenansicht als Teil der Altstadtrunde ein und nutze öffentliche Veranstaltungen nur nach Angaben der IRGW."
+      ],
+      "faq": [
+        {
+          "question": "Wofür stehen die Gedenkhinweise?",
+          "answer": "Sie erinnern an die Geschichte der jüdischen Gemeinde und an die frühere Synagogennutzung."
+        }
+      ]
+    },
+    "en": {
+      "name": "Former Synagogue on Im Heppächer",
+      "intro": "A historic timber-framed building with several past uses and a Jewish community centre today.",
+      "about": "The building is recorded in 1463 as the tailors’ guild house. The Jewish community bought it in 1819 and used it as a synagogue until the November pogrom of 1938. It has been a Jewish community centre again since 2012.",
+      "tip": "Make this a quiet stop from the public street. Read the memorial information and keep the entrance clear.",
+      "highlights": "Late-medieval timbered storeys rise above the stone base. The gable, jettied upper floors and pointed doorway give the exterior its distinctive shape.",
+      "route": [
+        "Turn from Urbanstraße into Im Heppächer.",
+        "At number 3, read the building history from the public pavement.",
+        "Continue along public lanes to the Onion Fountain or Hafenmarkt."
+      ],
+      "photo": "Photograph the building from the public lane and keep people near the entrance out of the frame.",
+      "travel": "Walk from Marktplatz through the old town lanes to Im Heppächer 3.",
+      "hours": "Exterior views in daylight. The building hosts community activity, and the IRGW lists public events in its programme.",
+      "tickets": "Free to view from the public street.",
+      "operator": "",
+      "management": "The Israelite Religious Community of Württemberg (IRGW) runs an active community centre here.",
+      "extraQuestion": [
+        "Is the building now a museum?",
+        "It is a Jewish community centre. Plan an exterior stop on your old-town walk and consult the IRGW for public events."
+      ],
+      "faq": [
+        {
+          "question": "What do the memorial signs explain?",
+          "answer": "They recall the history of the Jewish community and the building’s former use as a synagogue."
+        }
+      ]
+    },
+    "zh": {
+      "name": "赫派歇尔街旧犹太会堂",
+      "intro": "一栋有多段用途历史的木筋建筑，如今是犹太社区中心。",
+      "about": "这里在 1463 年已有作为裁缝行会会所的记载。当地犹太社群于 1819 年购入建筑作为会堂，使用至 1938 年 11 月反犹暴力事件。2012 年起这里重新成为犹太社区中心。",
+      "tip": "安排一次安静的外观停留。从公共街面阅读纪念说明，并给入口留出通行空间。",
+      "highlights": "石质基座上是中世纪晚期木筋楼层。山墙、向街面外挑的上层，以及尖拱门，都是值得从街上观察的细节。",
+      "route": [
+        "从 Urbanstraße 转入 Im Heppächer。",
+        "在 3 号门前公共人行道阅读建筑历史说明。",
+        "沿公共街巷继续走向洋葱喷泉或港口市集广场。"
+      ],
+      "photo": "从公共巷道拍建筑外观，镜头避开入口处人员。",
+      "travel": "从市集广场穿老城巷道步行至 Im Heppächer 3 号。",
+      "hours": "白天可看外观。建筑供社区活动使用，对公众开放的活动按 IRGW 公告安排。",
+      "tickets": "从公共街道看外观免费。",
+      "operator": "",
+      "management": "符腾堡犹太宗教社群（IRGW）在这里运营社区中心。",
+      "extraQuestion": [
+        "现在里面是博物馆吗？",
+        "这里是犹太社区中心。老城步行时可看外观，公开活动按 IRGW 公告参加。"
+      ],
+      "faq": [
+        {
+          "question": "纪念说明讲的是什么？",
+          "answer": "纪念说明记录当地犹太社群的历史，以及这栋建筑曾作会堂的时期。"
+        }
+      ]
+    }
   }
 ]

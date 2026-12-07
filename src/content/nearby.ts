@@ -50,6 +50,7 @@ export const nearbyHighlights = [
   'neckarfreibad', 'hundertwasserhaus-plochingen', 'grabkapelle-wuerttemberg',
   'bebenhaeuser-pfleghof', 'kielmeyerhaus',
   'allerheiligenkapelle-stadtarchiv', 'denkendorfer-pfleghof',
+  'blaubeurer-pfleghof', 'ehemalige-synagoge-heppaecher',
 ].flatMap((slug) => places.filter((place) => place.slug === slug));
 
 export const municipalityOf = (place: NearbyPlace) => place.municipality ?? 'Esslingen am Neckar';
