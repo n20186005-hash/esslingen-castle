@@ -11,6 +11,6 @@
     "binding": "ASSETS"
   },
   "build": {
-    "command": "npx --no-install opennextjs-cloudflare build"
+    "command": "npx --no-install opennextjs-cloudflare build && npx --no-install opennextjs-cloudflare populateCache local"
   }
 }
