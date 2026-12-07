@@ -1,5 +1,6 @@
 import data from './nearby-places.json';
 import expansion from './nearby-expansion.json';
+import schurwald from './nearby-schurwald.json';
 import { topicLocales, type TopicLocale } from '@/lib/topic';
 
 type NearbyCopy = (typeof data)[number]['de'] & {
@@ -8,16 +9,23 @@ type NearbyCopy = (typeof data)[number]['de'] & {
   management?: string;
   highlights?: string;
   extraQuestion?: string[];
+  mapPoint?: string;
+  photoAlt?: string;
 };
 
 export type NearbyPlace = Omit<(typeof data)[number], TopicLocale> &
   Record<TopicLocale, NearbyCopy> & {
     municipality?: string;
     managementSource?: string;
+    additionalSource?: string;
+    mapName?: string;
+    routeGuide?: boolean;
     gallery?: { file: string; source: string; caption: Record<TopicLocale, string> }[];
   };
 
-export const places: NearbyPlace[] = [...data, ...expansion];
+export const places: NearbyPlace[] = [...data, ...expansion, ...schurwald];
+
+export const schurwaldRoute = schurwald.find((place) => place.routeGuide)!;
 
 export const nearbyHighlights = [
   'postmichelbrunnen', 'schwoerhaus', 'schaeferwehr',
@@ -35,7 +43,7 @@ export const nearbyPath = (locale: string, slug?: string) =>
 
 export const mapLink = (place: NearbyPlace) =>
   'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent(`${place.de.name}, ${place.address}, ${municipalityOf(place)}`);
+  encodeURIComponent(`${place.mapName || place.de.name}, ${place.address}, ${municipalityOf(place)}`);
 
 export const copy = {
   de: {
@@ -44,9 +52,9 @@ export const copy = {
     highlights: 'Geschichte, Architektur und Details', mapAction: 'Auf Google Maps öffnen',
     managementInfo: 'Quelle und Ansprechpartner', nextQuestion: 'Wie geht der Spaziergang nach dem Besuch weiter?',
     title: 'Sehenswürdigkeiten rund um die Esslinger Burg', intro: 'Altstadt, Klosterhöfe und Neckar: Wähle ein Ziel für deinen Rundgang durch Esslingen.',
-    groups: ['Altstadt und Stadttore', 'Museen und historische Höfe', 'Parks und Neckar', 'Ausflüge nach Plochingen und Stuttgart'],
+    groups: ['Altstadt und Stadttore', 'Museen und historische Höfe', 'Parks und Neckar', 'Ausflüge nach Plochingen und Stuttgart', 'Esslinger Höhenweg und Schurwald'],
     home: 'Esslinger Burg', back: 'Alle Sehenswürdigkeiten in der Nähe', map: 'Karte öffnen', tips: 'Besuchstipps', about: 'Geschichte und Besonderheiten', info: 'Auf einen Blick', address: 'Adresse', hours: 'Öffnungszeiten', tickets: 'Eintritt', operator: 'Betreiber', directions: 'Anreise', route: 'Rundgang', photo: 'Fotostandpunkt', stay: 'Übernachten', reviews: 'Besucherbewertungen auf Google Maps ansehen', source: 'Informationen zur Sehenswürdigkeit', faq: 'Häufige Fragen', related: 'In der Nähe weitergehen',
-    area: 'Ort', reviewsTitle: 'Besucherbewertungen', mapTitle: 'Adresse und Karte', planner: 'VVS-Fahrplanauskunft',
+    trailSource: 'Wanderweg im Schurwald', area: 'Ort', reviewsTitle: 'Besucherbewertungen', mapTitle: 'Adresse und Karte', planner: 'VVS-Fahrplanauskunft',
     travel: 'Mit der S-Bahn oder Regionalbahn bis Esslingen (Neckar). Vom Bahnhof führt der Fußweg zum angegebenen Ziel. Für Busverbindungen die Zieladresse in der VVS-Fahrplanauskunft eingeben.',
     lodging: 'Eine Unterkunft in der Altstadt eignet sich für einen Rundgang zu Fuß. Rund um den Bahnhof liegen Bahn und Bus für weitere Ausflüge nah.',
     outdoorHours: 'Von öffentlichen Wegen aus bei Tageslicht besichtigen.', outdoorTickets: 'Die Besichtigung vom öffentlichen Weg ist kostenlos.',
@@ -59,9 +67,9 @@ export const copy = {
     highlights: 'History, architecture and details to look for', mapAction: 'Open in Google Maps',
     managementInfo: 'Source and contact information', nextQuestion: 'Where can I continue walking after this stop?',
     title: 'Places to visit near Esslingen Castle', intro: 'Explore Esslingen one stop at a time, from the old town and former monastic estates to the Neckar riverbank.',
-    groups: ['Old town and town gates', 'Museums and historic estates', 'Parks and the Neckar', 'Trips to Plochingen and Stuttgart'],
+    groups: ['Old town and town gates', 'Museums and historic estates', 'Parks and the Neckar', 'Trips to Plochingen and Stuttgart', 'Esslingen Höhenweg and Schurwald'],
     home: 'Esslingen Castle', back: 'All nearby sights', map: 'Open map', tips: 'Visiting tips', about: 'History and highlights', info: 'At a glance', address: 'Address', hours: 'Opening times', tickets: 'Admission', operator: 'Operator', directions: 'Getting there', route: 'Walking route', photo: 'Photo spot', stay: 'Where to stay', reviews: 'Read visitor reviews on Google Maps', source: 'Visitor information for this sight', faq: 'Frequently asked questions', related: 'Continue exploring nearby',
-    area: 'Town or city', reviewsTitle: 'Visitor reviews', mapTitle: 'Address and map', planner: 'VVS journey planner',
+    trailSource: 'Schurwald trail information', area: 'Town or city', reviewsTitle: 'Visitor reviews', mapTitle: 'Address and map', planner: 'VVS journey planner',
     travel: 'Take the S-Bahn or regional train to Esslingen (Neckar), then walk to the listed address. For a bus connection, enter the destination address in the VVS journey planner.',
     lodging: 'Stay in the old town for a walking itinerary. A room near the station puts onward trains and buses within easy reach.',
     outdoorHours: 'View from public paths during daylight.', outdoorTickets: 'Free to see from the public path.',
@@ -74,9 +82,9 @@ export const copy = {
     highlights: '历史、建筑与观察重点', mapAction: '在 Google 地图打开',
     managementInfo: '管理与参观资讯', nextQuestion: '看完后，步行可以怎么接着走？',
     title: '埃斯林根堡周边景点', intro: '从老城街巷、修道院旧院走到内卡河畔，挑选想停留的地点，安排自己的埃斯林根路线。',
-    groups: ['老城与城门', '博物馆与历史院落', '公园与内卡河', '普洛兴根与斯图加特短途游'],
+    groups: ['老城与城门', '博物馆与历史院落', '公园与内卡河', '普洛兴根与斯图加特短途游', '埃斯林根高地步道与舒尔瓦尔德'],
     home: '埃斯林根堡', back: '查看全部周边景点', map: '打开地图', tips: '游览建议', about: '历史与看点', info: '基础信息', address: '地址', hours: '开放时间', tickets: '门票', operator: '管理主体', directions: '交通方式', route: '游览路线', photo: '拍照机位', stay: '住宿建议', reviews: '在 Google 地图查看游客评分和评价', source: '景点参观资讯', faq: '常见问题', related: '继续游览附近景点',
-    area: '所在城市', reviewsTitle: '游客评分与评价', mapTitle: '地址与地图', planner: 'VVS 公共交通查询',
+    trailSource: '舒尔瓦尔德步道资料', area: '所在城市', reviewsTitle: '游客评分与评价', mapTitle: '地址与地图', planner: 'VVS 公共交通查询',
     travel: '搭乘市郊列车或区域列车至 Esslingen (Neckar) 站，再步行前往所列地址。需要换乘巴士时，可在 VVS 行程查询中输入景点地址。',
     lodging: '住在老城，方便步行串联景点。还要搭火车或巴士前往邻近城镇时，火车站一带更方便。',
     outdoorHours: '建议白天从公共通道参观。', outdoorTickets: '从公共通道参观免费。',

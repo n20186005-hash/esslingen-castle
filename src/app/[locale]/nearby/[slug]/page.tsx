@@ -35,6 +35,7 @@ export default async function NearbyDetail({ params }: Props) {
   const p = place[locale];
   const image = `/nearby/${slug}.webp`;
   const map = mapLink(place);
+  const mapPoint = p.mapPoint || p.name;
   const management = p.management || (p.operator ? t.managedBy(p.operator) : undefined);
   const gallery = place.gallery ?? [];
   const rating = ratings[slug];
@@ -47,14 +48,20 @@ export default async function NearbyDetail({ params }: Props) {
   const related = [...places.slice(index + 1), ...places.slice(0, index)]
     .filter((item) => item.group === place.group)
     .sort((a, b) => Number(municipalityOf(b) === municipality) - Number(municipalityOf(a) === municipality))
-    .slice(0, 3);
+    .slice(0, place.group === 4 ? 4 : 3);
   const url = siteFacts.baseUrl + nearbyPath(locale, slug);
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'TouristAttraction', name: p.name, description: p.intro, url,
-        image: [siteFacts.baseUrl + image, ...gallery.map(({ file }) => `${siteFacts.baseUrl}/nearby/${file}`)], hasMap: map,
-        address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: municipality, addressCountry: 'DE' } },
+      { '@type': place.routeGuide ? 'TouristTrip' : 'TouristAttraction', name: p.name, description: p.intro, url,
+        image: [siteFacts.baseUrl + image, ...gallery.map(({ file }) => `${siteFacts.baseUrl}/nearby/${file}`)],
+        ...(place.routeGuide ? {
+          tripOrigin: { '@type': 'Place', name: mapPoint, hasMap: map },
+          itinerary: related.map((stop) => ({ '@type': 'Place', name: stop[locale].name, url: siteFacts.baseUrl + nearbyPath(locale, stop.slug) })),
+        } : {
+          hasMap: map,
+          address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: municipality, addressCountry: 'DE' },
+        }) },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: t.home, item: `${siteFacts.baseUrl}/${locale}` },
         { '@type': 'ListItem', position: 2, name: t.back, item: siteFacts.baseUrl + nearbyPath(locale) },
@@ -66,13 +73,13 @@ export default async function NearbyDetail({ params }: Props) {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
       <section className="relative min-h-[58vh] pt-24 flex items-end pb-16 overflow-hidden">
-        <img src={image} alt={p.name} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={image} alt={p.photoAlt || p.name} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 w-full text-white">
           <a className="underline" href={nearbyPath(locale)}>{t.back}</a>
           <h1 className="font-display text-3xl sm:text-5xl font-bold mt-4 mb-3">{p.name}</h1>
           <p className="text-lg max-w-2xl">{p.intro}</p>
-          <p className="mt-3">{ratingLabel ? <>{ratingLabel} · </> : <><a className="underline" href={map}>{t.reviewsTitle}</a> · </>}{hours} · <a className="underline" href={map}>{t.mapAction} · {p.name}</a></p>
+          <p className="mt-3">{ratingLabel ? <>{ratingLabel} · </> : !place.routeGuide && <><a className="underline" href={map}>{t.reviewsTitle}</a> · </>}{hours} · <a className="underline" href={map}>{t.mapAction} · {mapPoint}</a></p>
         </div>
       </section>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 space-y-9">
@@ -91,6 +98,7 @@ export default async function NearbyDetail({ params }: Props) {
             ))}
           </dl>
           <a className="underline" href={place.source}>{t.source}</a>
+          {place.additionalSource && <a className="block underline" href={place.additionalSource}>{t.trailSource}</a>}
         </Section>
         <Section title={t.directions}>
           <p>{travel}</p>
@@ -120,12 +128,12 @@ export default async function NearbyDetail({ params }: Props) {
             </>
           )}
         </Section>
-        <Section title={t.reviewsTitle}>
+        {!place.routeGuide && <Section title={t.reviewsTitle}>
           {rating && <p>{ratingLabel} · <a className="underline" href={rating.source}>Google Maps via {rating.publisher}</a> · {reviewDate[locale]}</p>}
           <a className="underline" href={map}>{t.reviews}</a>
-        </Section>
+        </Section>}
         <Section title={t.mapTitle}>
-          <a className="underline" href={map}>{address} · {t.mapAction} {p.name}</a>
+          <a className="underline" href={map}>{address} · {t.mapAction} {mapPoint}</a>
         </Section>
         <Section title={t.related}>
           <ul className="space-y-2">{related.map((item) => <li key={item.slug}><a className="underline" href={nearbyPath(locale, item.slug)}>{item[locale].name}</a></li>)}</ul>

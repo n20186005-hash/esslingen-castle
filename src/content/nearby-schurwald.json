@@ -1,0 +1,391 @@
+[
+  {
+    "slug": "katharinenlindenturm",
+    "group": 4,
+    "address": "Katharinenlinde, Rüdern",
+    "municipality": "Esslingen am Neckar",
+    "source": "https://tuerme-wanderheime.albverein.net/aussichtstuerme/katharinenlindenturm-bei-esslingen-kreis-esslingen/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Katharinenlindenturm.jpg",
+    "photoCredit": "Wikimedia Commons",
+    "indoor": true,
+    "managementSource": "https://tuerme-wanderheime.albverein.net/aussichtstuerme/katharinenlindenturm-bei-esslingen-kreis-esslingen/",
+    "de": {
+      "name": "Katharinenlindenturm",
+      "intro": "Der 17 Meter hohe Aussichtsturm über Rüdern und dem Neckartal.",
+      "about": "Der Schwäbische Albverein errichtete den heutigen Stahlbetonturm 1957 neben der Linde. Auf der Anhöhe stand zuvor eine Schutzhütte mit kleinem Holzturm.",
+      "tip": "Bei guter Sicht zuerst die Neckarschleifen im Süden suchen, dann den Blick zum Stuttgarter Fernsehturm und zur Schwäbischen Alb wenden.",
+      "route": [
+        "Vom Parkplatz bei Rüdern dem ausgeschilderten kurzen Weg zur Katharinenlinde folgen.",
+        "Am Turmfuß den Eingang aufsuchen und über die Treppe zur Plattform steigen.",
+        "Auf dem Rückweg an der Wegkreuzung zum Streuobstlehrgarten abbiegen oder zur Anfahrt zurückgehen."
+      ],
+      "photo": "Vom öffentlichen Wiesenweg Turm und Linde gemeinsam aufnehmen. Auf der Plattform bietet sich der Blick nach Südosten an.",
+      "travel": "Vom nächsten Parkplatz bei Esslingen-Rüdern sind es laut Albverein etwa 250 Meter zu Fuß. Für die längere Wanderung über Marktplatz und Neckarhalde dem Höhenweg folgen.",
+      "hours": "Laut Albverein außer an Halloween und Silvester geöffnet.",
+      "tickets": "Aktuellen Turmeintritt auf der Seite des Albvereins prüfen.",
+      "operator": "Schwäbischer Albverein",
+      "highlights": "Der Bau aus Stahlbeton steht auf einer 469 Meter hohen Kuppe. Die Plattform schafft einen Rundblick, den man am Fuß des Turms so nicht hat.",
+      "extraQuestion": [
+        "Gibt es auch ohne Turmaufstieg Aussicht?",
+        "Ja. Schon auf der Anhöhe öffnet sich der Blick über das Neckartal. Die Plattform erreicht man über die Turmtreppe."
+      ]
+    },
+    "en": {
+      "name": "Katharinenlinde Lookout Tower",
+      "intro": "A 17-metre lookout above Rüdern and the Neckar valley.",
+      "about": "The Swabian Alb Association built the present concrete tower in 1957 beside the linden tree. A shelter and small wooden tower previously stood on the hill.",
+      "tip": "On a clear day, look south for the bends in the Neckar, then pick out Stuttgart’s television tower and the Swabian Alb.",
+      "route": [
+        "From the car park near Rüdern, follow the signed short approach to Katharinenlinde.",
+        "Find the entrance at the base and climb the stairs to the platform.",
+        "On the way down, take the junction to the orchard teaching garden or retrace your approach."
+      ],
+      "photo": "Frame the tower and tree together from the public meadow path. The platform gives a view towards the southeast.",
+      "travel": "The association puts the nearest car park near Esslingen-Rüdern roughly 250 metres away on foot. For a longer walk, join the Höhenweg via Marktplatz and Neckarhalde.",
+      "hours": "The association lists the tower as open except on Halloween and New Year’s Eve.",
+      "tickets": "See the association’s website for the current tower admission rates.",
+      "operator": "Swabian Alb Association",
+      "highlights": "The concrete tower stands on a 469-metre hilltop. The platform opens a wider view than you get at the foot of the tower.",
+      "extraQuestion": [
+        "Is there a view without climbing the tower?",
+        "Yes. The hill itself overlooks the Neckar valley. Take the tower stairs for the higher view."
+      ]
+    },
+    "zh": {
+      "name": "卡塔琳娜菩提树观景塔",
+      "intro": "从吕德恩上方俯瞰内卡河谷的 17 米观景塔。",
+      "about": "施瓦本山地协会于 1957 年在菩提树旁建成如今的钢筋混凝土观景塔。早先山上有一座小木塔及避雨棚。",
+      "tip": "晴天先找南面的内卡河弯，再望向斯图加特电视塔和施瓦本山地。",
+      "route": [
+        "从吕德恩附近停车点循标识走短途步道前往山丘。",
+        "到塔脚找入口，沿楼梯登上观景平台。",
+        "下塔后可在岔路转去果园教学区，或循来路返回。"
+      ],
+      "photo": "在公共草地步道取景，把观景塔和菩提树一同拍入。塔顶适合拍东南方向的河谷景观。",
+      "travel": "据山地协会资料，吕德恩最近的停车点距塔约 250 米步行距离。长线可从市集广场经 Neckarhalde 接 Höhenweg。",
+      "hours": "据山地协会公告，万圣节与除夕关闭，其余时间开放。",
+      "tickets": "登塔票价参见山地协会的现行公告。",
+      "operator": "施瓦本山地协会",
+      "highlights": "钢筋混凝土塔位于海拔 469 米的山丘上。山顶平台和塔脚的视角不同，到了塔顶可以更完整地看到周围地形。",
+      "extraQuestion": [
+        "不登塔也可以看风景吗？",
+        "可以。山丘本身就能望见内卡河谷，想看更高的视角再沿楼梯登塔。"
+      ]
+    }
+  },
+  {
+    "slug": "streuobstlehrgarten-katharinenlinde",
+    "group": 4,
+    "address": "Wegkreuzung unterhalb der Katharinenlinde, Rüdern",
+    "municipality": "Esslingen am Neckar",
+    "source": "https://www.esslingen.de/freizeit-und-engagement/naherholung/streuobstwiesen",
+    "photoSource": "https://www.obstundgartenbauverein-rskn.de/app/download/10391768/Handbuch%2BStreuobstwiesen%2B2013.pdf#page=12",
+    "photoCredit": "Handbuch Streuobstwiesen · Obst- und Gartenbauverein RSKN",
+    "indoor": false,
+    "managementSource": "https://www.esslingen.de/freizeit-und-engagement/naherholung/streuobstwiesen",
+    "de": {
+      "name": "Streuobstlehrgarten Katharinenlinde",
+      "intro": "Ein städtischer Obstlehrgarten am Fuß der Aussichtshöhe.",
+      "about": "Das Grünflächenamt legte den Lehrgarten 2001 mit örtlichen Obst- und Gartenbauvereinen an. Der frühere Sandsteinabbau wurde zu einer ungefähr ein Hektar großen Lehrfläche für Hochstammobst und Wildfrüchte.",
+      "tip": "Suche die Erklärtafeln und vergleiche Obstbäume mit den vorgestellten Wildfruchtarten. Die Spielelemente eignen sich für eine kurze Familienpause.",
+      "route": [
+        "Von der Katharinenlinde auf dem öffentlichen Weg zur tiefer liegenden Wegkreuzung gehen.",
+        "Am Eingangsbereich die Streuobsttafel lesen und dem Gartenweg zu den nächsten Stationen folgen.",
+        "Zur Wegkreuzung zurückkehren und dort die Richtung für den Höhenweg oder Rüdern wählen."
+      ],
+      "photo": "Am Rand des Weges die Streuobsttafel mit den locker stehenden Bäumen aufnehmen.",
+      "travel": "Den Lehrgarten vom ausgeschilderten Weg unterhalb der Katharinenlinde ansteuern. Der Parkplatz bei Rüdern ist ein geeigneter Ausgangspunkt für die Kombination mit dem Turm.",
+      "hours": "Besuch bei Tageslicht über die öffentlichen Gartenwege.",
+      "tickets": "Der Besuch des Lehrgartens im Freien ist ohne Eintritt möglich.",
+      "operator": "Grünflächenamt der Stadt Esslingen am Neckar",
+      "highlights": "Die lockeren Abstände der Hochstämme lassen Platz für Wiese. Gerade im Frühjahr lohnt der Vergleich zwischen Blüten, Rinde und Baumform.",
+      "extraQuestion": [
+        "Darf man Obst pflücken?",
+        "Der Garten dient der Anschauung. Beachte die Beschilderung und lass Früchte hängen, sofern das Pflücken vor Ort nicht ausdrücklich freigegeben ist."
+      ]
+    },
+    "en": {
+      "name": "Katharinenlinde Orchard Teaching Garden",
+      "intro": "A municipal orchard garden just below the viewpoint.",
+      "about": "Esslingen’s green spaces department established the garden with local horticultural associations in 2001. The former sandstone quarry became a roughly one-hectare teaching site for traditional fruit trees and wild fruit.",
+      "tip": "Find the information boards and compare orchard trees with the featured wild-fruit species. The interactive signs make a good family stop.",
+      "route": [
+        "From Katharinenlinde, follow the public path downhill to the junction.",
+        "Find the orchard information board at the entrance and follow the garden path to the next stations.",
+        "Return to the junction and choose the signed route for the Höhenweg or Rüdern."
+      ],
+      "photo": "Frame the orchard sign and the widely spaced trees together from the edge of the path.",
+      "travel": "Approach on the signed path below Katharinenlinde. The car park near Rüdern is a useful start if you are combining it with the tower.",
+      "hours": "Visit in daylight on the public garden paths.",
+      "tickets": "There is no admission fee for the outdoor teaching garden.",
+      "operator": "City of Esslingen Green Spaces Department",
+      "highlights": "The tall orchard trees stand far enough apart to leave room for meadow underneath. Spring is a good time to compare blossom, bark and tree shape.",
+      "extraQuestion": [
+        "Can I pick the fruit?",
+        "The orchard is a teaching site. Read the signs and leave fruit on the trees unless picking is expressly permitted there."
+      ]
+    },
+    "zh": {
+      "name": "卡塔琳娜菩提树果园教学区",
+      "intro": "观景山丘下方一座介绍传统果树的市立果园。",
+      "about": "埃斯林根绿地部门于 2001 年与当地园艺协会合作，将旧砂岩采石场改造成约一公顷的教学园地，展示传统高干果树及野生果种。",
+      "tip": "先找解说牌，再对照不同果树的形态。园内互动内容适合带孩子一起看。",
+      "route": [
+        "从观景塔附近沿公共步道下到较低处的岔路。",
+        "在入口找写有 Streuobst 的解说牌，循教学园步道走到下一处解说点。",
+        "回到岔路，按标记选 Höhenweg 或返回吕德恩。"
+      ],
+      "photo": "从步道边把解说牌与疏林式排列的果树放进同一画面。",
+      "travel": "沿塔下方有标识的步道前往果园。自驾串游可从吕德恩附近的停车点出发。",
+      "hours": "白天沿公共教学步道参观。",
+      "tickets": "户外教学园无门票。",
+      "operator": "内卡河畔埃斯林根市绿地部门",
+      "highlights": "高干果树种得较疏，树下保留了大片草地。春天可对照花朵、树皮与树冠形状，观察不同果种的差别。",
+      "extraQuestion": [
+        "可以自己摘果子吗？",
+        "这里是教学果园。按现场标识游览，只有明确开放采摘时才取果。"
+      ]
+    }
+  },
+  {
+    "slug": "jaegerhaus-liebersbronn",
+    "group": 4,
+    "address": "Römerstraße 7, Liebersbronn",
+    "municipality": "Esslingen am Neckar",
+    "source": "https://jaegerhaus-esslingen.de/de/",
+    "photoSource": "https://www.erlebnisregion-stuttgart.de/a-restaurant-jaegerhaus",
+    "photoCredit": "Erlebnisregion Stuttgart · EST",
+    "indoor": true,
+    "managementSource": "https://jaegerhaus-esslingen.de/de/",
+    "de": {
+      "name": "Jägerhaus Liebersbronn",
+      "intro": "Historischer Einkehrpunkt an der Römerstraße und Bushalt am Waldrand.",
+      "about": "Die Geschichte des Jägerhauses geht laut Betreiber auf eine Holzwarthütte von 1729 zurück. An ihrer Stelle steht heute ein Gasthaus mit Hotel und Terrasse am Rand des Schurwalds.",
+      "tip": "Vom Straßenraum zuerst Gebäude und Waldkante zusammen ansehen. Von der Terrasse öffnet sich an klaren Tagen der Blick Richtung Neckartal.",
+      "route": [
+        "Von der Haltestelle Jägerhaus zum Eingang an der Römerstraße 7 gehen.",
+        "Für die Einkehr den Gasthof oder die Terrasse nutzen, für die Wanderung an der Römerstraße bleiben.",
+        "Zur Haltestelle zurückgehen oder auf dem ausgeschilderten Weg Richtung Kaisersträßle und Eiserne Hand weiterwandern."
+      ],
+      "photo": "Den Übergang zwischen Gasthaus, Terrasse und Bäumen aus dem zugänglichen Bereich fotografieren.",
+      "travel": "Bus 108 hält laut Tourismusinformation am Jägerhaus und verbindet den Höhenrand mit Esslingen. Fahrtrichtung und Abfahrt vor der Rückfahrt im VVS prüfen.",
+      "hours": "Restaurant laut Betreiber täglich 11:30–23:00 Uhr, warme Küche bis 21:00 Uhr.",
+      "tickets": "Keine Eintrittskarte für den Halt am öffentlichen Wanderweg. Gastronomie und Hotel rechnen separat ab.",
+      "operator": "Rörich Gastronomie GmbH für Gasthaus und Hotel",
+      "highlights": "Römerstraße, Terrasse und Bushalt liegen nah beieinander. Die Lage macht das Haus zu einem Etappenpunkt zwischen dem offenen Höhenrücken und der Waldstrecke.",
+      "extraQuestion": [
+        "Kann ich hier frühzeitig aus der Wanderung aussteigen?",
+        "Ja. Die Bushaltestelle Jägerhaus liegt gegenüber dem Hotel. Dort kannst du statt der Waldschleife mit dem Bus zurückfahren."
+      ]
+    },
+    "en": {
+      "name": "Jägerhaus in Liebersbronn",
+      "intro": "A historic refreshment stop and bus stop on the forest edge.",
+      "about": "The operator traces Jägerhaus to a forester’s hut dating from 1729. Today an inn with a hotel and terrace sits on the edge of the Schurwald.",
+      "tip": "From the street, look at how the building meets the woodland edge. On a clear day the terrace looks out towards the Neckar valley.",
+      "route": [
+        "From the Jägerhaus bus stop, walk to the entrance at Römerstraße 7.",
+        "Use the inn or terrace for refreshments, or stay on Römerstraße for the onward walk.",
+        "Return to the bus stop or continue on the signed walking route towards Kaisersträßle and the Iron Hand."
+      ],
+      "photo": "From an accessible area, frame the inn, terrace and trees to show how they meet.",
+      "travel": "According to the tourist office, bus 108 stops at Jägerhaus and connects the ridge with Esslingen. Check direction and departures in VVS before returning.",
+      "hours": "The operator lists the restaurant as open daily from 11:30 am to 11 pm, with hot food until 9 pm.",
+      "tickets": "The public walking route has no admission ticket. Restaurant and hotel charges are separate.",
+      "operator": "Rörich Gastronomie GmbH operates the inn and hotel",
+      "highlights": "Römerstraße, the terrace and the bus stop are close together. Their layout makes the inn a practical pause between the exposed ridge and the woodland stretch.",
+      "extraQuestion": [
+        "Can I finish the walk here instead of continuing into the woods?",
+        "Yes. The Jägerhaus bus stop is opposite the hotel. Take a bus back from here if you skip the forest extension."
+      ]
+    },
+    "zh": {
+      "name": "利伯斯布龙猎人屋",
+      "intro": "森林边缘的历史客店，也是徒步返程公交点。",
+      "about": "据客店运营方介绍，这里的历史追溯到 1729 年的一座护林员小屋。如今这里是舒尔瓦尔德森林边缘的客店、旅馆和露台。",
+      "tip": "在街边先看客店与林缘的位置关系。天气清朗时，露台方向可望向内卡河谷。",
+      "route": [
+        "从 Jägerhaus 公交站走到 Römerstraße 7 的客店入口。",
+        "需要歇脚可到客店或露台，继续徒步则回到 Römerstraße。",
+        "可返回公交站，或循步道标记往 Kaisersträßle 和铁手界标走。"
+      ],
+      "photo": "从可进入的区域取景，把客店、露台和相邻树木的过渡关系拍出来。",
+      "travel": "按市旅游部门资料，108 路经停 Jägerhaus，连接森林边缘与埃斯林根城区。返程前在 VVS 核对方向和班次。",
+      "hours": "运营方公告餐厅每日 11:30–23:00，热食供应至 21:00。",
+      "tickets": "公共步道无门票，餐饮和住宿按各自价格计费。",
+      "operator": "Rörich Gastronomie GmbH 运营客店与旅馆",
+      "highlights": "Römerstraße、露台与公交站彼此很近。走完开阔山脊、进入森林之前，这里适合补给、等车或缩短行程。",
+      "extraQuestion": [
+        "可以在这里结束徒步吗？",
+        "可以。Jägerhaus 公交站就在旅馆对面，不继续走林间步道时，可以直接在这里乘公交返回。"
+      ]
+    }
+  },
+  {
+    "slug": "eiserne-hand-schurwald",
+    "group": 4,
+    "address": "Kaisersträßle (Schurwaldhochstraße), östlich vom Jägerhaus",
+    "municipality": "Esslingen am Neckar",
+    "source": "https://www.schwaben-kultur.de/pdfs/2013-04.pdf#page=35",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Landappbw_636066_1824_Eiserne_Hand_Esslingen.jpg",
+    "photoCredit": "LandApp BW · Wikimedia Commons",
+    "indoor": false,
+    "managementSource": "https://www.schwaben-kultur.de/pdfs/2013-04.pdf#page=35",
+    "mapName": "Eiserne Hand Denkmal",
+    "de": {
+      "name": "Kaisersträßle zur Eisernen Hand",
+      "intro": "Ein Waldweg vom Jägerhaus zu einem alten Grenzzeichen im Schurwald.",
+      "about": "An der Schurwaldhochstraße erinnert die Eiserne Hand an die Esslinger Gerichtshoheit. Das Zeichen ist 1651 schriftlich belegt; die heutige Fassung wurde 2011 am historischen Standort wieder aufgestellt.",
+      "tip": "Die aufrechte Hand ist aus Bronze. Lies am Sockel und an der Tafel nach, weshalb das Zeichen an einer alten Grenze steht.",
+      "route": [
+        "Am Jägerhaus an der Römerstraße starten und Richtung Osten in den Schurwald gehen.",
+        "Dem Kaisersträßle beziehungsweise der örtlichen Markierung des HW3 bis zur Infotafel und zur Eisernen Hand folgen.",
+        "Nach dem Halt über denselben Waldweg zum Jägerhaus und zum Bus zurückgehen."
+      ],
+      "photo": "Vom Rand des Waldwegs Hand und Sandsteinsockel im Hochformat aufnehmen und Platz für Durchgehende lassen.",
+      "travel": "Mit Bus 108 bis Jägerhaus, dann zu Fuß weiter. Suche im Gelände nach dem Denkmal an der Schurwaldhochstraße, nicht nach einer Ortsadresse.",
+      "hours": "Waldweg und Denkmal bei Tageslicht besuchen, örtliche Wegsperrungen beachten.",
+      "tickets": "Der öffentliche Waldweg und der Blick auf das Denkmal sind kostenlos.",
+      "operator": "",
+      "highlights": "Auf dem Waldstück wechselst du von der offenen Römerstraße zum schattigen Höhenweg. Die Hand am Sandsteinsockel ist ein klarer Wendepunkt für den Rückweg.",
+      "extraQuestion": [
+        "Wo beginnt die kurze Waldwanderung?",
+        "An der Bushaltestelle Jägerhaus. Richte dich an der Römerstraße ostwärts aus und folge dem Kaisersträßle bis zum Denkmal."
+      ],
+      "management": "Stadt Esslingen und Schwäbischer Albverein dokumentieren das Grenzzeichen.",
+      "mapPoint": "Eiserne Hand"
+    },
+    "en": {
+      "name": "Kaisersträssle to the Iron Hand",
+      "intro": "A woodland walk from Jägerhaus to a historic boundary marker in the Schurwald.",
+      "about": "The Iron Hand stands on the Schurwald ridge road as a reminder of Esslingen’s historical jurisdiction. The marker is documented in 1651, and the present version was put back at the historic site in 2011.",
+      "tip": "The upright hand is cast in bronze. Stop at the base and information panel to learn what the old boundary marked.",
+      "route": [
+        "Start at Jägerhaus on Römerstraße and head east into the Schurwald.",
+        "Follow Kaisersträssle or the local HW3 waymarks to the information panel and Iron Hand.",
+        "After the stop, return along the same forest road to Jägerhaus and the bus."
+      ],
+      "photo": "Take a vertical frame from the edge of the path with the hand and sandstone base together, leaving room for people to pass.",
+      "travel": "Take bus 108 to Jägerhaus and continue on foot. Look for the monument on Schurwaldhochstraße rather than a street number.",
+      "hours": "Visit the forest path and monument in daylight and follow any posted closures.",
+      "tickets": "The public woodland path and exterior monument are free to visit.",
+      "operator": "",
+      "highlights": "The woodland stretch takes you from the open Römerstraße into shade on the ridge. Use the hand on its sandstone base as the turnaround point.",
+      "extraQuestion": [
+        "Where do I start the short forest walk?",
+        "Start at the Jägerhaus bus stop, head east along Römerstraße and follow Kaisersträssle to the marker."
+      ],
+      "management": "The City of Esslingen and Swabian Alb Association document the boundary marker.",
+      "mapPoint": "Iron Hand monument"
+    },
+    "zh": {
+      "name": "舒尔瓦尔德山脊步道与铁手界标",
+      "intro": "从猎人屋进入森林，沿山脊道走到历史界标。",
+      "about": "铁手界标立于舒尔瓦尔德山脊道旁，纪念埃斯林根旧有的司法管辖范围。界标在 1651 年已有文字记载，今天所见的一版于 2011 年在历史地点重新立起。",
+      "tip": "抬起的手由青铜铸成。走到基座和解说牌旁，了解这处边界原来区分哪些辖区。",
+      "route": [
+        "从 Römerstraße 的猎人屋出发，向东进入舒尔瓦尔德森林。",
+        "沿 Kaisersträßle 或当地 HW3 标记走至解说牌和铁手界标。",
+        "看完沿同一条林道折回猎人屋和公交站。"
+      ],
+      "photo": "在步道边竖拍青铜手与砂岩基座，留出行人通道。",
+      "travel": "搭 108 路公交至 Jägerhaus，后续需步行。林中寻找山脊道旁的界标即可。",
+      "hours": "白天走访林道与界标，遇到现场封闭按标识绕行或折返。",
+      "tickets": "公共林道及界标外观免费。",
+      "operator": "",
+      "highlights": "从开阔的 Römerstraße 进入林荫山脊道，光线和视野会明显变化。看到砂岩基座上的青铜手，就到了原路折返的标志点。",
+      "extraQuestion": [
+        "短程林道从哪里开始？",
+        "从 Jägerhaus 公交站旁的 Römerstraße 向东出发，循 Kaisersträßle 步行到界标。"
+      ],
+      "management": "埃斯林根市与施瓦本山地协会提供界标资料。",
+      "mapPoint": "铁手界标"
+    }
+  },
+  {
+    "slug": "burg-schurwald-wanderung",
+    "group": 4,
+    "address": "Schönenberg",
+    "municipality": "Esslingen am Neckar",
+    "source": "https://www.esslingen-info.com/tour/der-esslinger-hoehenweg-5190c866be",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Katharinenlindenturm-04-Aussicht_S%C3%BCdost.jpg",
+    "photoCredit": "Wikimedia Commons · Katharinenlindenturm",
+    "indoor": false,
+    "managementSource": "https://www.esslingen-info.com/tour/der-esslinger-hoehenweg-5190c866be",
+    "mapName": "Esslinger Burg",
+    "routeGuide": true,
+    "additionalSource": "https://www.schwaben-kultur.de/pdfs/2013-04.pdf#page=35",
+    "de": {
+      "name": "Von der Esslinger Burg in den Schurwald",
+      "intro": "Eine Wanderung von der Altstadt über Katharinenlinde und Jägerhaus bis zur Eisernen Hand.",
+      "about": "Die Tour beginnt an der Esslinger Burg. Über den Marktplatz erreichst du die ausgeschilderte Teilstrecke des Esslinger Höhenwegs. Ab dem Jägerhaus ergänzt das Kaisersträßle die Route als eigener Waldabstecher.",
+      "tip": "Plane die Tour als zwei Etappen: Burg bis Jägerhaus mit Abstieg ins Obertal und erneutem Anstieg hinter Wäldenbronn, danach den Waldabstecher auf demselben Weg hin und zurück. Nimm Wasser mit und prüfe vor dem Start die Rückfahrt.",
+      "route": [
+        "Von der Burg zum Marktplatz absteigen. Der offiziellen Höhenweg-Beschilderung über Neckarhalde und Rüdern zur Katharinenlinde folgen, mit kurzem Abstecher zum Streuobstlehrgarten.",
+        "Über Obertal und Wäldenbronn absteigen. Anschließend über Wiflingshausen zum Segelflugplatz an der Römerstraße bergauf und auf dem Rücken weiter zum Jägerhaus gehen.",
+        "Bei ausreichender Zeit am Jägerhaus Richtung Osten ins Kaisersträßle einbiegen, zur Eisernen Hand gehen und auf demselben Weg zum Jägerhaus zurückkehren. Von dort mit dem Bus 108 zurückfahren."
+      ],
+      "photo": "Am Katharinenlindenturm vom Südostblick ein Panorama aufnehmen. Im Schurwald die Hand mit Sandsteinsockel und umgebendem Wald fotografieren.",
+      "travel": "Zum Start vom Bahnhof Esslingen zur Burg hinaufgehen oder den Bus zur Haltestelle Burg nehmen. Für die Rückfahrt am Jägerhaus die Verbindung im VVS prüfen.",
+      "hours": "Öffentliche Wege tagsüber begehen. Für den Turm und die Einkehr gelten eigene Zeiten.",
+      "tickets": "Die Wanderung auf öffentlichen Wegen ist kostenlos. Turm und Einkehr separat einplanen.",
+      "operator": "",
+      "highlights": "Zwischen Marktplatz und Katharinenlinde wechseln Fachwerk, Weinberge und Obstwiesen. Hinter Wäldenbronn wird das Profil steiler, während das Kaisersträßle am Ende im Wald verläuft.",
+      "extraQuestion": [
+        "Sind das die gesamten 28 Kilometer des Esslinger Höhenwegs?",
+        "Nein. Die Route nutzt seinen Nordabschnitt und ergänzt einen Burg-Zubringer sowie den Waldabstecher. Die vollständige Runde ist ein eigener Rundwanderweg."
+      ],
+      "management": "Visit Esslingen veröffentlicht den Höhenweg. der Schwäbische Albverein dokumentiert den Schurwald-Abstecher.",
+      "mapPoint": "Start an der Esslinger Burg",
+      "photoAlt": "Südostblick vom Katharinenlindenturm über das Neckartal"
+    },
+    "en": {
+      "name": "Esslingen Castle to the Schurwald",
+      "intro": "A walk from the castle through Katharinenlinde and Jägerhaus to the Iron Hand.",
+      "about": "Begin at Esslingen Castle and descend to Marktplatz to join the signed Höhenweg section. At Jägerhaus, Kaisersträssle adds a separate woodland extension.",
+      "tip": "Plan two stages: the castle to Jägerhaus, with a descent into Obertal and another climb after Wäldenbronn, then an out-and-back into the woods. Carry water and check the return bus before setting out.",
+      "route": [
+        "Descend from the castle to Marktplatz. Follow the signed Höhenweg via Neckarhalde and Rüdern to Katharinenlinde, and make the short orchard detour.",
+        "Descend through Obertal and Wäldenbronn. Climb via Wiflingshausen to the glider airfield on Römerstraße, then follow the ridge to Jägerhaus.",
+        "If time allows, turn east onto Kaisersträssle, walk to the Iron Hand and return the same way to Jägerhaus. Take bus 108 back from there."
+      ],
+      "photo": "At Katharinenlinde, use the southeast view for a panorama. In the Schurwald, frame the Iron Hand with its sandstone base and surrounding trees.",
+      "travel": "Walk uphill from Esslingen station or take a bus to the Burg stop to start. Use VVS to plan the return from Jägerhaus.",
+      "hours": "Walk the public paths in daylight. The tower and restaurant keep separate opening hours.",
+      "tickets": "The public walk is free. Budget separately for the tower and refreshments.",
+      "operator": "",
+      "highlights": "From Marktplatz to Katharinenlinde, timber-framed houses give way to vineyards and orchards. The trail steepens after Wäldenbronn and finishes in woodland on Kaisersträssle.",
+      "extraQuestion": [
+        "Is this the full 28-kilometre Esslinger Höhenweg?",
+        "No. It uses the northern section plus a castle approach and a woodland extension. The full circuit is a separate outing."
+      ],
+      "management": "Visit Esslingen publishes the Höhenweg route. the Swabian Alb Association documents the Schurwald extension.",
+      "mapPoint": "Start at Esslingen Castle",
+      "photoAlt": "Southeast view across the Neckar valley from Katharinenlinde Lookout Tower"
+    },
+    "zh": {
+      "name": "从埃斯林根堡徒步到舒尔瓦尔德",
+      "intro": "城堡出发，经观景塔、教学果园和猎人屋走到森林里的铁手界标。",
+      "about": "路线从埃斯林根堡起步，下到市集广场接有路标的 Höhenweg 北段。到猎人屋后，经 Kaisersträßle 另走一段林间往返支线。",
+      "tip": "把行程拆成两段。城堡至猎人屋要下到 Obertal，再由 Wäldenbronn 后方重新爬升。林间最后一段原路往返。带好水，出发前查回程公交。",
+      "route": [
+        "从埃斯林根堡下到市集广场。跟 Höhenweg 标志，经 Neckarhalde、吕德恩走到卡塔琳娜菩提树观景区，顺路下到教学果园。",
+        "经 Obertal 下至 Wäldenbronn，然后由 Wiflingshausen 上坡到 Römerstraße 的滑翔机场附近，沿山脊走到猎人屋。",
+        "时间够再从猎人屋向东走 Kaisersträßle，抵达铁手界标后原路折返，从猎人屋搭 108 路公交回城。"
+      ],
+      "photo": "在卡塔琳娜观景塔拍东南向河谷全景。到森林后可拍铁手、砂岩基座和周围树木。",
+      "travel": "从埃斯林根火车站步行上堡，或搭公交到 Burg 站起步。回程在 VVS 查 Jägerhaus 的公交。",
+      "hours": "白天走公共步道。登塔及客店各有开放时间。",
+      "tickets": "公共步道免费，登塔和餐饮另计。",
+      "operator": "",
+      "highlights": "从市集广场走向观景塔，会依次经过木筋老屋、葡萄园和果树草地。过了 Wäldenbronn 还要再爬坡，最后才进入 Kaisersträßle 的林荫路。",
+      "extraQuestion": [
+        "这是完整的约 28 公里 Höhenweg 环线吗？",
+        "这是从城堡接入的北段走法，另外串入林间支线。要走完整环线，应另作全天安排。"
+      ],
+      "management": "埃斯林根市旅游部门发布 Höhenweg 线路，施瓦本山地协会提供舒尔瓦尔德支线资料。",
+      "mapPoint": "埃斯林根堡起点",
+      "photoAlt": "从卡塔琳娜菩提树观景塔向东南望内卡河谷"
+    }
+  }
+]
