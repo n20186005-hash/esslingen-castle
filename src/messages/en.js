@@ -577,7 +577,7 @@ export default {
       "Finish at the Neckar promenade or over Swabian food in the old town"
     ],
     "mapTitle": "Getting There & Map",
-    "mapSubtitle": "Esslinger Burg, 73728 Esslingen am Neckar, Germany",
+    "mapSubtitle": "Marktplatz · 73728 Esslingen am Neckar",
     "backHome": "Back to Esslinger Burg",
     "faq": {
       "title": "Frequently Asked Questions about Esslingen",

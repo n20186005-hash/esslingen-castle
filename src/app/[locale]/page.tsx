@@ -16,8 +16,16 @@ import MapEmbed from '@/components/MapEmbed';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import HomeStructuredData from '@/components/HomeStructuredData';
+import { copy, isTopicLocale, nearbyPath } from '@/content/nearby';
 import Footer from '@/components/Footer';
 import { siteFacts } from '@/content/esslinger-burg';
+
+export const metadata = {
+  other: {
+    'geo.position': `${siteFacts.latitude};${siteFacts.longitude}`,
+    ICBM: `${siteFacts.latitude}, ${siteFacts.longitude}`,
+  },
+};
 
 export default async function HomePage({
   params,
@@ -36,6 +44,13 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        {isTopicLocale(locale) && (
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-8">
+            <a className="font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }} href={nearbyPath(locale)}>
+              {copy[locale].title}
+            </a>
+          </div>
+        )}
         <LocalTipsSection />
         <WeatherSection />
         <FacilitiesSection />

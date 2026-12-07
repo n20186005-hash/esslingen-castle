@@ -8,6 +8,10 @@ export async function loadMessages(locale: string) {
   return (await import(`@/messages/${locale}.js`)).default;
 }
 
+function topicRoute(namespace: string) {
+  return namespace === 'sehenswuerdigkeiten' ? 'esslingen-sehenswuerdigkeiten' : namespace;
+}
+
 const OG_LOCALE: Record<string, string> = {
   de: 'de_DE',
   en: 'en_US',
@@ -25,10 +29,11 @@ export function buildTopicMetadata({
 }): Metadata {
   const ns = messages[namespace];
   const baseUrl = `https://${SITE_DOMAIN}`;
+  const route = topicRoute(namespace);
   const urls: Record<string, string> = {
-    de: `${baseUrl}/de/${namespace}`,
-    en: `${baseUrl}/en/${namespace}`,
-    zh: `${baseUrl}/zh/${namespace}`,
+    de: `${baseUrl}/de/${route}`,
+    en: `${baseUrl}/en/${route}`,
+    zh: `${baseUrl}/zh/${route}`,
   };
   const selfUrl = urls[locale] ?? urls.de;
 
@@ -67,7 +72,7 @@ export function buildTopicJsonLd({
 }) {
   const ns = messages[namespace];
   const baseUrl = `https://${SITE_DOMAIN}`;
-  const pageUrl = `${baseUrl}/${locale}/${namespace}`;
+  const pageUrl = `${baseUrl}/${locale}/${topicRoute(namespace)}`;
 
   const faqLd = {
     '@context': 'https://schema.org',

@@ -577,7 +577,7 @@ export default {
       "在内卡河滨水步道或老城享用施瓦本风味美食收尾"
     ],
     "mapTitle": "交通与地图",
-    "mapSubtitle": "Esslinger Burg, 73728 Esslingen am Neckar, 德国",
+    "mapSubtitle": "Marktplatz · 73728 Esslingen am Neckar",
     "backHome": "返回埃斯林根堡",
     "faq": {
       "title": "关于埃斯林根的常见问题",

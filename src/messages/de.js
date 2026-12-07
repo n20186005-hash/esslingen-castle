@@ -577,7 +577,7 @@ export default {
       "Abschluss an der Neckarpromenade oder bei schwäbischem Essen in der Altstadt"
     ],
     "mapTitle": "Anreise & Karte",
-    "mapSubtitle": "Esslinger Burg, 73728 Esslingen am Neckar, Deutschland",
+    "mapSubtitle": "Marktplatz · 73728 Esslingen am Neckar",
     "backHome": "Zurück zur Esslinger Burg",
     "faq": {
       "title": "Häufige Fragen zu Esslingen",

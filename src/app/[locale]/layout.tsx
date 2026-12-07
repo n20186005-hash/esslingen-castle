@@ -78,8 +78,6 @@ export async function generateMetadata({
     other: {
       'geo.region': 'DE-BW',
       'geo.placename': `${siteFacts.city}, ${siteFacts.country}`,
-      'geo.position': `${siteFacts.latitude};${siteFacts.longitude}`,
-      ICBM: `${siteFacts.latitude}, ${siteFacts.longitude}`,
     },
   };
 }

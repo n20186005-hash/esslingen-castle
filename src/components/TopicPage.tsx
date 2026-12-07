@@ -1,4 +1,7 @@
 import { useTranslations } from 'next-intl';
+import TopicVisitInfo from '@/components/TopicVisitInfo';
+import Footer from '@/components/Footer';
+import { isTopicLocale, nearbyPath } from '@/content/nearby';
 import { siteFacts } from '@/content/esslinger-burg';
 
 type Attraction = { name: string; desc: string; tag: string };
@@ -17,6 +20,7 @@ export default function TopicPage({
   const homeHref = locale === 'zh' ? '/zh' : `/${locale}`;
   const homeLabel =
     locale === 'de' ? 'Esslinger Burg' : locale === 'en' ? 'Esslinger Burg' : '埃斯林根堡';
+  const castle = namespace !== 'sehenswuerdigkeiten';
   const image = heroImage ?? '/gallery/esslingen-castle (1).jpg';
 
   const attractions = t.raw('attractions') as Attraction[];
@@ -24,6 +28,7 @@ export default function TopicPage({
   const faqItems = t.raw('faq.items') as FaqItem[];
 
   return (
+    <>
     <main>
       {/* Hero */}
       <section className="relative min-h-[58vh] flex items-end pb-16 overflow-hidden">
@@ -59,6 +64,8 @@ export default function TopicPage({
           </p>
         </section>
 
+        {isTopicLocale(locale) && <TopicVisitInfo locale={locale} castle={castle} />}
+
         {/* Cards / attractions */}
         <section>
           <h2
@@ -87,7 +94,9 @@ export default function TopicPage({
                   className="font-display text-xl font-semibold mb-2"
                   style={{ color: 'var(--text-primary)' }}
                 >
-                  {a.name}
+                  {namespace === 'sehenswuerdigkeiten' && (i === 1 || i === 2) ? (
+                    <a className="underline" href={nearbyPath(locale, i === 1 ? 'marktplatz' : 'stadtkirche-st-dionys')}>{a.name}</a>
+                  ) : a.name}
                 </h3>
                 <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                   {a.desc}
@@ -142,7 +151,7 @@ export default function TopicPage({
           >
             <iframe
               title={t('mapTitle')}
-              src={siteFacts.mapsEmbedSrc}
+              src={castle ? siteFacts.mapsEmbedSrc : 'https://maps.google.com/maps?q=Marktplatz%2C%20Esslingen%20am%20Neckar&output=embed'}
               className="w-full"
               style={{ height: '420px', border: 0 }}
               loading="lazy"
@@ -187,5 +196,7 @@ export default function TopicPage({
         </div>
       </div>
     </main>
+    <Footer />
+    </>
   );
 }

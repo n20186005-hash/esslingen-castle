@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { places } from '@/content/nearby';
 import { SITE_DOMAIN } from '@/content/esslinger-burg';
 
 export const dynamic = 'force-static';
@@ -14,6 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/esslinger-burg-geschichte',
     '/esslingen-mit-kindern',
     '/esslingen-castle-guide',
+    '/nearby',
+    ...places.map(({ slug }) => `/nearby/${slug}`),
   ];
 
   const sitemap: MetadataRoute.Sitemap = [];
@@ -22,7 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const route of routes) {
       sitemap.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date(),
         changeFrequency: route === '' ? 'weekly' : 'monthly',
         priority: route === '' ? 1 : 0.5,
       });
