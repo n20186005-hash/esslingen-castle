@@ -10,6 +10,12 @@ const labels: Record<string, string> = {
   de: 'Deutsch',
 };
 
+const switchLabels: Record<string, string> = {
+  zh: '切换语言',
+  en: 'Switch language',
+  de: 'Sprache wechseln',
+};
+
 export default function LanguageToggle() {
   const locale = useLocale();
   const [open, setOpen] = useState(false);
@@ -46,7 +52,7 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label="Switch language"
+        aria-label={switchLabels[locale]}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -67,6 +73,7 @@ export default function LanguageToggle() {
           {routing.locales.map((loc) => (
             <button
               key={loc}
+              lang={loc}
               onClick={() => switchLocale(loc)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors"
               style={{
