@@ -5,12 +5,24 @@ import { topicLocales, type TopicLocale } from '@/lib/topic';
 type NearbyCopy = (typeof data)[number]['de'] & {
   travel?: string;
   stay?: string;
+  management?: string;
+  highlights?: string;
+  extraQuestion?: string[];
 };
 
 export type NearbyPlace = Omit<(typeof data)[number], TopicLocale> &
-  Record<TopicLocale, NearbyCopy> & { municipality?: string };
+  Record<TopicLocale, NearbyCopy> & {
+    municipality?: string;
+    managementSource?: string;
+    gallery?: { file: string; source: string; caption: Record<TopicLocale, string> }[];
+  };
 
 export const places: NearbyPlace[] = [...data, ...expansion];
+
+export const nearbyHighlights = [
+  'postmichelbrunnen', 'schwoerhaus', 'schaeferwehr',
+  'neckarfreibad', 'hundertwasserhaus-plochingen', 'grabkapelle-wuerttemberg',
+].flatMap((slug) => places.filter((place) => place.slug === slug));
 
 export const municipalityOf = (place: NearbyPlace) => place.municipality ?? 'Esslingen am Neckar';
 
@@ -27,6 +39,10 @@ export const mapLink = (place: NearbyPlace) =>
 
 export const copy = {
   de: {
+    nearbyHeading: 'Ausflugsziele in der Nähe', aboutPlace: (name: string) => `Über ${name}`,
+    managedBy: (operator: string) => `Zuständig für diesen Besuchsort: ${operator}.`,
+    highlights: 'Geschichte, Architektur und Details', mapAction: 'Auf Google Maps öffnen',
+    managementInfo: 'Quelle und Ansprechpartner', nextQuestion: 'Wie geht der Spaziergang nach dem Besuch weiter?',
     title: 'Sehenswürdigkeiten rund um die Esslinger Burg', intro: 'Altstadt, Klosterhöfe und Neckar: Wähle ein Ziel für deinen Rundgang durch Esslingen.',
     groups: ['Altstadt und Stadttore', 'Museen und historische Höfe', 'Parks und Neckar', 'Ausflüge nach Plochingen und Stuttgart'],
     home: 'Esslinger Burg', back: 'Alle Sehenswürdigkeiten in der Nähe', map: 'Karte öffnen', tips: 'Besuchstipps', about: 'Geschichte und Besonderheiten', info: 'Auf einen Blick', address: 'Adresse', hours: 'Öffnungszeiten', tickets: 'Eintritt', operator: 'Betreiber', directions: 'Anreise', route: 'Rundgang', photo: 'Fotostandpunkt', stay: 'Übernachten', reviews: 'Besucherbewertungen auf Google Maps ansehen', source: 'Informationen zur Sehenswürdigkeit', faq: 'Häufige Fragen', related: 'In der Nähe weitergehen',
@@ -38,6 +54,10 @@ export const copy = {
     questions: ['Wo liegt das Ziel?', 'Kann ich spontan vorbeikommen?', 'Was kostet der Besuch?', 'Wie komme ich ohne Auto hin?', 'Wo lohnt sich ein Foto?'],
   },
   en: {
+    nearbyHeading: 'Explore nearby', aboutPlace: (name: string) => `About ${name}`,
+    managedBy: (operator: string) => `This site is looked after by ${operator}.`,
+    highlights: 'History, architecture and details to look for', mapAction: 'Open in Google Maps',
+    managementInfo: 'Source and contact information', nextQuestion: 'Where can I continue walking after this stop?',
     title: 'Places to visit near Esslingen Castle', intro: 'Explore Esslingen one stop at a time, from the old town and former monastic estates to the Neckar riverbank.',
     groups: ['Old town and town gates', 'Museums and historic estates', 'Parks and the Neckar', 'Trips to Plochingen and Stuttgart'],
     home: 'Esslingen Castle', back: 'All nearby sights', map: 'Open map', tips: 'Visiting tips', about: 'History and highlights', info: 'At a glance', address: 'Address', hours: 'Opening times', tickets: 'Admission', operator: 'Operator', directions: 'Getting there', route: 'Walking route', photo: 'Photo spot', stay: 'Where to stay', reviews: 'Read visitor reviews on Google Maps', source: 'Visitor information for this sight', faq: 'Frequently asked questions', related: 'Continue exploring nearby',
@@ -49,6 +69,10 @@ export const copy = {
     questions: ['Where is the sight?', 'Can I visit without planning ahead?', 'How much does it cost?', 'Can I get there without a car?', 'Where should I take a photo?'],
   },
   zh: {
+    nearbyHeading: '周边游览', aboutPlace: (name: string) => `关于${name}`,
+    managedBy: (operator: string) => `这里由${operator}负责管理或运营。`,
+    highlights: '历史、建筑与观察重点', mapAction: '在 Google 地图打开',
+    managementInfo: '管理与参观资讯', nextQuestion: '看完后，步行可以怎么接着走？',
     title: '埃斯林根堡周边景点', intro: '从老城街巷、修道院旧院走到内卡河畔，挑选想停留的地点，安排自己的埃斯林根路线。',
     groups: ['老城与城门', '博物馆与历史院落', '公园与内卡河', '普洛兴根与斯图加特短途游'],
     home: '埃斯林根堡', back: '查看全部周边景点', map: '打开地图', tips: '游览建议', about: '历史与看点', info: '基础信息', address: '地址', hours: '开放时间', tickets: '门票', operator: '管理主体', directions: '交通方式', route: '游览路线', photo: '拍照机位', stay: '住宿建议', reviews: '在 Google 地图查看游客评分和评价', source: '景点参观资讯', faq: '常见问题', related: '继续游览附近景点',

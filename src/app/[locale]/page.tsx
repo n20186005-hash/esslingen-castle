@@ -16,7 +16,7 @@ import MapEmbed from '@/components/MapEmbed';
 import FaqSection from '@/components/FaqSection';
 import SourcesSection from '@/components/SourcesSection';
 import HomeStructuredData from '@/components/HomeStructuredData';
-import { copy, isTopicLocale, nearbyPath } from '@/content/nearby';
+import { copy, isTopicLocale, nearbyHighlights, nearbyPath } from '@/content/nearby';
 import Footer from '@/components/Footer';
 import { siteFacts } from '@/content/esslinger-burg';
 
@@ -45,11 +45,23 @@ export default async function HomePage({
         <Hero />
         <Intro />
         {isTopicLocale(locale) && (
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 mb-8">
-            <a className="font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }} href={nearbyPath(locale)}>
+          <section aria-labelledby="nearby-home-title" className="max-w-6xl mx-auto px-4 sm:px-6 mb-8 space-y-4">
+            <h2 id="nearby-home-title" className="font-display text-2xl sm:text-3xl font-semibold">{copy[locale].nearbyHeading}</h2>
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {nearbyHighlights.map((place) => (
+                <li key={place.slug}>
+                  <a className="block h-full rounded-xl border p-4 hover:underline" href={nearbyPath(locale, place.slug)}
+                    style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+                    <span className="block font-semibold">{place[locale].name}</span>
+                    <span className="block text-sm mt-1">{place[locale].intro}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a className="inline-block font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }} href={nearbyPath(locale)}>
               {copy[locale].title}
             </a>
-          </div>
+          </section>
         )}
         <LocalTipsSection />
         <WeatherSection />
