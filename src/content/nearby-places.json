@@ -19,7 +19,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Welche Seite zuerst?",
+        "Starte bei der Uhr am Rathausplatz. Geh dann um das Haus zur Fachwerkseite, damit du beide Bauphasen aus der Nähe vergleichen kannst."
+      ],
+      "highlights": "Beobachte am Rathausplatz die Teilung der Renaissancefront in horizontale Zonen. Hinter dem Haus dominiert dagegen das Raster aus Ständern, Streben und Gefachen."
     },
     "en": {
       "name": "Old Town Hall",
@@ -33,7 +38,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Which side should I see first?",
+        "Start at the clock on Rathausplatz, then circle the building to compare the two phases of construction up close."
+      ],
+      "highlights": "On Rathausplatz, look at how the Renaissance front is divided into horizontal bands. Around the back, the frame is defined by posts, braces and infill panels."
     },
     "zh": {
       "name": "旧市政厅",
@@ -47,8 +57,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "先看哪一面更合适？",
+        "先在市政厅广场看钟盘，再绕到木筋山墙一侧，近距离比较不同建造阶段。"
+      ],
+      "highlights": "在市政厅广场观察文艺复兴正立面的横向分层，绕到另一侧再看立柱、斜撑与填充墙组成的木筋网格。"
+    },
+    "nextStop": "neues-rathaus"
   },
   {
     "slug": "hafenmarkt-fachwerk",
@@ -70,7 +86,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo lassen sich die Häuser gut unterscheiden?",
+        "Beginne auf Höhe der Nr. 4 und gehe bis Nr. 10. Die Balken an den Hausgrenzen helfen beim Lesen der Fassadenfolge."
+      ],
+      "highlights": "An der Reihe lässt sich ablesen, wie die Häuser trotz enger Parzellen jeweils einen eigenen Giebel ausbilden. Schau vor allem auf Balkenrichtung und Dachkante."
     },
     "en": {
       "name": "Hafenmarkt Half-Timbered Row",
@@ -84,7 +105,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where can I distinguish the individual houses?",
+        "Start opposite number 4 and walk towards number 10. Look for timber lines where one facade meets the next."
+      ],
+      "highlights": "The row shows how adjoining houses on narrow plots each maintain their own gable. Focus on the direction of the beams and the roof edges."
     },
     "zh": {
       "name": "哈芬市场木筋房屋群",
@@ -98,8 +124,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "在哪儿能分清不同的房屋？",
+        "从 4 号对面走到 10 号，留意房屋交界处的木梁，把连成一排的立面逐栋辨认。"
+      ],
+      "highlights": "这排房屋用地狭窄、彼此紧邻，但各自仍有独立山墙。重点对照木梁走向和屋顶边线。"
+    },
+    "nextStop": "bebenhaeuser-pfleghof"
   },
   {
     "slug": "alte-zimmerei",
@@ -121,7 +153,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Was lohnt sich bei einem kurzen Halt?",
+        "Suche die sichtbaren Holzverbindungen am Straßenbau. Mit etwas Abstand wird klar, welche Balken zum Giebel und welche zur unteren Front gehören."
+      ],
+      "highlights": "Das schwere Erdgeschoss und der leichtere Holzbau darüber ergeben einen deutlichen Materialwechsel. Im Gassenblick wirkt er stärker als auf einer Frontaufnahme."
     },
     "en": {
       "name": "Old Carpenter’s Workshop",
@@ -135,7 +172,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What should I look at on a short stop?",
+        "Look for the visible joints from the street. Step back to distinguish the gable timbers from the lower facade."
+      ],
+      "highlights": "The heavy ground floor and lighter timberwork above give a clear contrast in materials. The change is easier to see from along the lane than in a straight-on photograph."
     },
     "zh": {
       "name": "老木工坊",
@@ -149,8 +191,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "时间短，最值得看哪里？",
+        "从街上找木梁接合处，再退几步区分山墙上的木梁和立面下部的结构。"
+      ],
+      "highlights": "厚重的石质底层与上方轻巧的木构有明显材质变化，从狭巷斜看比正面照片更容易辨认。"
+    },
+    "nextStop": "marktplatz"
   },
   {
     "slug": "beutau",
@@ -172,7 +220,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wie verkürze ich den Rundgang am Hang?",
+        "Bleib in der Unteren Beutau und wende nach dem Schreiber-Museum. Für die steileren Gassen nimm dir einen eigenen Abstecher vor."
+      ],
+      "highlights": "Die Gasse steigt zu den Weinbergen an. Am Übergang vom flachen Stadtzentrum zum Hang liegen enge Straßen, Klosterhof und Rebhänge unmittelbar hintereinander."
     },
     "en": {
       "name": "Beutau Winegrowers’ Quarter",
@@ -186,7 +239,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "How can I shorten the walk on the hill?",
+        "Stay in Untere Beutau and turn back after the Schreiber Museum. Save the steeper lanes for a separate detour."
+      ],
+      "highlights": "The lane rises towards the vineyards. In a short stretch the old town gives way to narrow uphill streets, a former monastic court and vines."
     },
     "zh": {
       "name": "博伊陶葡萄种植者旧街区",
@@ -200,8 +258,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "怎样缩短坡地散步？",
+        "沿 Untere Beutau 到施赖伯博物馆一带即可折返。坡度更大的巷道可以另留时间。"
+      ],
+      "highlights": "由平坦老城往葡萄园上行时，窄街、旧修道院院落与种葡萄的坡地依次相接。"
+    },
+    "nextStop": "schreiber-museum"
   },
   {
     "slug": "marktplatz",
@@ -223,7 +287,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo findet der Wochenmarkt während des Umbaus statt?",
+        "Die Stadt führt den Wochenmarkt mittwochs und samstags von 7 bis 12:30 Uhr in der Bahnhofstraße. Der Weihnachtsmarkt hat einen separaten Veranstaltungsplan."
+      ],
+      "highlights": "St. Dionys, St. Paul und das Kielmeyerhaus bilden unterschiedliche Platzkanten. Von einem offenen Abschnitt aus lassen sich Sakralbau, Fachwerk und die heutige Veranstaltungsfläche zusammen lesen."
     },
     "en": {
       "name": "Market Square",
@@ -237,7 +306,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where is the weekly market during construction?",
+        "The city lists the weekly market on Bahnhofstraße on Wednesdays and Saturdays, 7 am–12:30 pm. The Christmas market follows its own event schedule."
+      ],
+      "highlights": "St Dionys, St Paul and Kielmeyer House form different edges of the square. An open vantage point brings church architecture, timber framing and today’s event space into one view."
     },
     "zh": {
       "name": "埃斯林根市集广场",
@@ -251,8 +325,15 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "广场整修期间，周市在哪里举行？",
+        "按市政府公告，周市移至 Bahnhofstraße，每周三、周六 7:00–12:30。圣诞市集另有活动安排。"
+      ],
+      "highlights": "从广场空旷的一侧看，圣狄奥尼修斯教堂、圣保罗大教堂和基尔迈尔木筋屋围出不同的边界，今天的活动场地位于中间。"
+    },
+    "additionalSource": "https://www.esslingen.de/marktplatz",
+    "nextStop": "kielmeyerhaus"
   },
   {
     "slug": "neues-rathaus",
@@ -274,7 +355,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Kann ich Alt und Neu auf einem Foto vergleichen?",
+        "Nimm vom öffentlichen Platz erst die barocke Fensterachse und dann die andere Platzseite in den Blick. Für beide Häuser lohnt sich ein Standortwechsel."
+      ],
+      "highlights": "Die Fensterachsen und der Balkon wirken auf den Platz hin. Die ehemalige Durchfahrt erinnert daran, dass das Gebäude als Palais angelegt wurde."
     },
     "en": {
       "name": "New Town Hall",
@@ -288,7 +374,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Can I compare old and new in one stop?",
+        "From the public square, look along the Baroque window line first, then turn to the opposite side. Change position to frame each building."
+      ],
+      "highlights": "The window alignment and balcony face the square. The former carriage passage reflects the building’s original layout as a palace."
     },
     "zh": {
       "name": "新市政厅",
@@ -302,8 +393,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "如何顺路比较新旧市政厅？",
+        "在公共广场先看新市政厅成排的巴洛克式窗户，再转向对面看旧市政厅。换一个站位更容易拍完整外观。"
+      ],
+      "highlights": "窗列与阳台正对广场，旧马车通道则保留了建筑最初作为贵族府邸时的布局。"
+    },
+    "nextStop": "altes-rathaus"
   },
   {
     "slug": "stadtkirche-st-dionys",
@@ -325,7 +422,12 @@
       ],
       "operator": "Evangelische Gesamtkirchengemeinde Esslingen",
       "hours": "Täglich 9–18 Uhr laut ADAC Maps.",
-      "tickets": ""
+      "tickets": "Kostenloser Kirchenbesuch. Führungen oder Konzerte haben eigene Bedingungen.",
+      "extraQuestion": [
+        "Wie unterscheide ich Kirche und Ausgrabungsmuseum?",
+        "Die Stadtkirche ist der oberirdische Kirchenbau. Die archäologische Führung beginnt am separaten Zugang links vom Hauptportal."
+      ],
+      "highlights": "Der Blick vom Marktplatz zeigt zuerst beide Türme und ihren Steg. Im Chor wechselt der Maßstab zu den Glasfenstern und den Gewölben."
     },
     "en": {
       "name": "St Dionys Town Church",
@@ -339,7 +441,12 @@
       ],
       "operator": "Protestant parish of Esslingen",
       "hours": "Daily 9 am–6 pm, as listed by ADAC Maps.",
-      "tickets": ""
+      "tickets": "Free church visit. Tours and concerts have separate terms.",
+      "extraQuestion": [
+        "How do I distinguish the church from the excavation museum?",
+        "The church is above ground. The archaeological tour uses the separate entrance to the left of the main portal."
+      ],
+      "highlights": "From Marktplatz, the two towers and connecting bridge dominate. In the choir the focus shifts to the stained glass and vaulting."
     },
     "zh": {
       "name": "圣狄奥尼修斯市民教堂",
@@ -353,8 +460,14 @@
       ],
       "operator": "埃斯林根新教教区",
       "hours": "ADAC Maps 所列时段为每日 9:00–18:00。",
-      "tickets": ""
-    }
+      "tickets": "教堂日常参观免费，导览及音乐会按各活动规定。",
+      "extraQuestion": [
+        "城市教堂和出土遗址博物馆怎样区分？",
+        "城市教堂是地面建筑。地下考古导览使用主门左侧的独立入口。"
+      ],
+      "highlights": "从市集广场首先看到双塔和连接桥，入内到了唱诗席，观察重点转为彩色玻璃和拱顶。"
+    },
+    "nextStop": "ausgrabungsmuseum-st-dionys"
   },
   {
     "slug": "frauenkirche",
@@ -375,8 +488,13 @@
         "Vom Fuß des Weinberghangs den Turm mit etwas Abstand aufnehmen."
       ],
       "operator": "Evangelische Gesamtkirchengemeinde Esslingen",
-      "hours": "",
-      "tickets": ""
+      "hours": "Täglich 9–18 Uhr.",
+      "tickets": "Kostenloser Kirchenbesuch. Führungen oder Konzerte haben eigene Bedingungen.",
+      "extraQuestion": [
+        "Was sehe ich bei einem Außenbesuch?",
+        "Geh entlang der Unteren Beutau bis zum Chor und betrachte Maßwerk und Strebepfeiler aus dem öffentlichen Raum."
+      ],
+      "highlights": "An der Südseite erzählen die beiden Portale vom Marienleben und vom Weltgericht. Innen lohnt der Blick zu den Glasbildern im Chor."
     },
     "en": {
       "name": "Church of Our Lady",
@@ -389,8 +507,13 @@
         "Stand at the base of the vineyard slope for room to frame the tower."
       ],
       "operator": "Protestant parish of Esslingen",
-      "hours": "",
-      "tickets": ""
+      "hours": "Daily 9 am–6 pm.",
+      "tickets": "Free church visit. Tours and concerts have separate terms.",
+      "extraQuestion": [
+        "What can I see on an exterior visit?",
+        "Follow Untere Beutau towards the choir and look at the tracery and buttresses from the public street."
+      ],
+      "highlights": "Two south portals depict scenes from the life of Mary and the Last Judgment. Inside, look at the stained glass in the choir."
     },
     "zh": {
       "name": "圣母教堂",
@@ -403,9 +526,16 @@
         "退到葡萄园坡脚，留出距离拍摄西塔。"
       ],
       "operator": "埃斯林根新教教区",
-      "hours": "",
-      "tickets": ""
-    }
+      "hours": "每日 9:00–18:00。",
+      "tickets": "教堂日常参观免费，导览及音乐会按各活动规定。",
+      "extraQuestion": [
+        "只看外观时有哪些看点？",
+        "沿 Untere Beutau 走到唱诗席一侧，从公共街面观察窗饰和扶壁。"
+      ],
+      "highlights": "南侧两座门廊分别呈现圣母生平与最后审判的场景。入内后可看唱诗席的彩色玻璃。"
+    },
+    "additionalSource": "https://www.erlebnisregion-stuttgart.de/a-ev-frauenkirche-esslingen",
+    "nextStop": "muenster-st-paul"
   },
   {
     "slug": "muenster-st-paul",
@@ -427,7 +557,12 @@
       ],
       "operator": "Katholische Kirchengemeinde St. Paul",
       "hours": "Täglich 8–20 Uhr laut Kirchengemeinde.",
-      "tickets": ""
+      "tickets": "Kostenloser Kirchenbesuch. Führungen oder Konzerte haben eigene Bedingungen.",
+      "extraQuestion": [
+        "Welche Details sehe ich vom Platz?",
+        "Tritt auf dem öffentlichen Platz zurück und folge mit den Augen den Strebepfeilern bis zum Chor. So kommt die Länge des Baus gut zur Geltung."
+      ],
+      "highlights": "Die langgestreckte Form und die ruhige Dachlinie lassen den früheren Klosterbau auf dem belebten Platz leicht erkennen."
     },
     "en": {
       "name": "St Paul’s Minster",
@@ -441,7 +576,12 @@
       ],
       "operator": "Catholic parish of St Paul",
       "hours": "Daily 8 am–8 pm according to the parish.",
-      "tickets": ""
+      "tickets": "Free church visit. Tours and concerts have separate terms.",
+      "extraQuestion": [
+        "What can I see from the square?",
+        "Step back on the public square and follow the buttresses towards the choir. The length of the building becomes clearer from there."
+      ],
+      "highlights": "The long body and restrained roofline make the former monastic church easy to pick out on the busy square."
     },
     "zh": {
       "name": "圣保罗大教堂",
@@ -455,8 +595,14 @@
       ],
       "operator": "圣保罗天主教堂区",
       "hours": "堂区公布的开放时间为每日 8:00–20:00。",
-      "tickets": ""
-    }
+      "tickets": "教堂日常参观免费，导览及音乐会按各活动规定。",
+      "extraQuestion": [
+        "从广场能看清哪些细节？",
+        "在公共广场退几步，沿扶壁朝唱诗席方向看，建筑的整体长度和节奏更清楚。"
+      ],
+      "highlights": "狭长的建筑体量和克制的屋顶线条，让旧修道院教堂在热闹的广场上辨识度很高。"
+    },
+    "nextStop": "frauenkirche"
   },
   {
     "slug": "wolfstor",
@@ -478,7 +624,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Welche Seite ist am besten für ein Foto?",
+        "Wechsle auf dem Gehweg zwischen Stadt- und Außenseite. Stelle dich dabei nicht in die Durchfahrt."
+      ],
+      "highlights": "Vom Torbogen aus wirkt der Bau wie ein Rahmen über der alten Verkehrsachse. Achte auf den Wechsel zwischen Wehrbau und späteren Häuserfronten."
     },
     "en": {
       "name": "Wolf Gate",
@@ -492,7 +643,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Which side works best for a photograph?",
+        "Compare the town side with the outer side from the pavement. Keep clear of the passage through the gate."
+      ],
+      "highlights": "The gate arch frames the old street axis. Look at the transition from the defensive structure to the later frontages alongside it."
     },
     "zh": {
       "name": "狼门",
@@ -506,8 +662,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "哪一面更适合拍城门？",
+        "沿人行道在城内侧和外侧换角度，拍照时给门洞通行留出空间。"
+      ],
+      "highlights": "门洞像一道横跨旧交通轴线的框景。过门时可观察防御工事与两侧后来形成的街面如何相接。"
+    },
+    "nextStop": "postmichelbrunnen"
   },
   {
     "slug": "schelztorturm",
@@ -529,7 +691,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Woran erkenne ich den Turm von der Straße?",
+        "Richte den Blick auf den Turmabschluss und die Figur weit oben. Auf dem Gehweg gibt es mehr Abstand für die ganze Silhouette."
+      ],
+      "highlights": "Der Turm hält im Straßenbild die Erinnerung an die alte Befestigung wach. Sein gemauerter Schaft ergibt mit der hoch sichtbaren Künstlerfigur einen ungewöhnlichen Kontrast."
     },
     "en": {
       "name": "Schelztor Tower",
@@ -543,7 +710,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What distinguishes the tower from street level?",
+        "Look up towards the top and the figure high above the street. Step back on the pavement for the full outline."
+      ],
+      "highlights": "The tower preserves the line of the old defences in the streetscape. Its masonry shaft contrasts with the figure visible high above."
     },
     "zh": {
       "name": "舍尔茨门塔",
@@ -557,8 +729,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "从街上先看什么最容易辨认这座塔？",
+        "先抬头找塔顶和高处的人物，再在人行道退后几步看完整轮廓。"
+      ],
+      "highlights": "石砌塔身让人读到旧城防的痕迹，高处的人物艺术装置则给塔楼增加了一个现代看点。"
+    },
+    "nextStop": "innere-bruecke"
   },
   {
     "slug": "pliensauturm",
@@ -580,7 +758,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wie passt der Turm in eine Neckarrunde?",
+        "Beginne am Färbertörlesweg, sieh den Turm aus der Nähe an und folge danach dem öffentlichen Weg zur Neckarquerung."
+      ],
+      "highlights": "Am Turm lassen sich Steinbearbeitung und schmale Öffnungen gut auf Augenhöhe vergleichen, bevor sich der Blick zur Neckarquerung öffnet."
     },
     "en": {
       "name": "Pliensau Tower",
@@ -594,7 +777,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "How do I fit the tower into a river walk?",
+        "Start at Färbertörlesweg, see the tower up close and then follow the public way towards the Neckar crossing."
+      ],
+      "highlights": "See the masonry and narrow openings on the tower before continuing to the broader views at the Neckar crossing."
     },
     "zh": {
       "name": "普林绍塔",
@@ -608,8 +796,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "怎么把城塔串进内卡河散步？",
+        "从 Färbertörlesweg 起步，近看城塔后沿公共通道走向内卡河的过河点。"
+      ],
+      "highlights": "去内卡河过河点之前，可先近看塔墙的石块处理和狭窄开口，再转向开阔的河面。"
+    },
+    "nextStop": "grosser-faehrmann"
   },
   {
     "slug": "neckarhaldentor",
@@ -631,7 +825,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Was ändert sich hinter dem Tor?",
+        "Der Weg steigt weiter zum Weinberghang. Für einen kurzen Besuch ist das Tor ein guter Wendepunkt, bevor die Runde steiler wird."
+      ],
+      "highlights": "Der Torbogen rahmt beim Abstieg die Stadt, beim Aufstieg dagegen den Rebhügel. Beide Ansichten erklären die Lage zwischen Befestigung und Wirtschaftsland."
     },
     "en": {
       "name": "Neckarhalden Gate",
@@ -645,7 +844,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What changes beyond the gate?",
+        "The path continues uphill into the vineyards. For a short outing, turn back at the gate before the steeper stretch."
+      ],
+      "highlights": "The arch frames the town downhill and the vineyard slopes uphill. The two views explain its position between defences and cultivated land."
     },
     "zh": {
       "name": "内卡坡城门",
@@ -659,8 +863,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "过城门后路况有什么变化？",
+        "路还会继续向葡萄园坡地攀升。想短游可在城门附近折返，省下随后更陡的一段。"
+      ],
+      "highlights": "下坡时透过门洞能看见城区，上坡则对着葡萄园。两边视角正好解释城门为何设在防线与农业坡地之间。"
+    },
+    "nextStop": "beutau"
   },
   {
     "slug": "innere-bruecke",
@@ -682,7 +892,12 @@
       ],
       "operator": "Stadt Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo sehe ich die Brückenbögen?",
+        "Geh von der Brückenstraße hinunter zur Maille. Vom Park aus erkennst du die Bögen unterhalb der Häuser."
+      ],
+      "highlights": "Die Brücke ist auf Straßenniveau kaum als Wasserquerung zu erkennen. Vom Park sieht man, wie Brückenbogen, Kapelle und Häuser zur gleichen Achse gehören."
     },
     "en": {
       "name": "Inner Bridge",
@@ -696,7 +911,12 @@
       ],
       "operator": "City of Esslingen am Neckar",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where can I see the arches?",
+        "Go down from the bridge to Maille. The park gives you a view of the arches below the buildings."
+      ],
+      "highlights": "At street level, the bridge almost blends into the street. The park view reveals how the arches, chapel and houses share the same axis."
     },
     "zh": {
       "name": "老城内桥",
@@ -710,8 +930,14 @@
       ],
       "operator": "内卡河畔埃斯林根市政府",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "在哪里能看见桥拱？",
+        "由桥面街道下到 Maille 公园，从低处能看见上方建筑下的一排桥拱。"
+      ],
+      "highlights": "走在桥面时容易把它当作普通街道。从公园低处回望，才看得清桥拱、礼拜堂和房屋如何共处一条轴线上。"
+    },
+    "nextStop": "maille"
   },
   {
     "slug": "klein-venedig",
@@ -733,7 +959,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Welcher Zugang eignet sich für einen kurzen Fotohalt?",
+        "Nimm den Kesselwasen als Ziel und geh nur bis zu einem freien Blick vom öffentlichen Ufer. Private Höfe bleiben Wohnraum."
+      ],
+      "highlights": "Vergleiche die Rückseiten der Häuser mit ihren Straßenfronten. Am Kanal sind vor allem Uferkante, Fensterabstände und Spiegelungen interessant."
     },
     "en": {
       "name": "Little Venice",
@@ -747,7 +978,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Which approach works for a quick photo stop?",
+        "Head for Kesselwasen and find a clear view along the public bank. Leave private courtyards clear for residents."
+      ],
+      "highlights": "Compare the backs of the houses with their street fronts. Along the canal, focus on the bank edge, window spacing and reflections."
     },
     "zh": {
       "name": "小威尼斯运河区",
@@ -761,8 +997,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "只想短暂停留拍照，从哪条路进？",
+        "以 Kesselwasen 为目的地，沿公共岸道找开阔视角，住户院落按现场界线通行。"
+      ],
+      "highlights": "把临水后墙和临街立面对照看。河边值得观察的是岸线、窗户间距，以及水面反射出来的层次。"
+    },
+    "nextStop": "innere-bruecke"
   },
   {
     "slug": "nikolauskapelle",
@@ -784,7 +1026,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wofür sollte ich an der Kapelle Zeit lassen?",
+        "Plane einen ruhigen Halt an der Fassade ein. Als Gedenkort wirkt der kleine Bau aus der Nähe, während die Innere Brücke den städtischen Rahmen zeigt."
+      ],
+      "highlights": "Der kleine Brückenbau wirkt von der Straße zurückhaltend. Die Lage mitten im Durchgang macht den heutigen Gedenkort als kurze, bewusste Unterbrechung des Rundgangs erlebbar."
     },
     "en": {
       "name": "St Nicholas Chapel",
@@ -798,7 +1045,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What deserves time at the chapel?",
+        "Pause quietly at the facade. The small memorial rewards a close look, while the Inner Bridge provides its urban context."
+      ],
+      "highlights": "The little chapel is discreet from the street. Its location on a busy crossing makes the memorial a quiet pause in the city walk."
     },
     "zh": {
       "name": "圣尼古拉斯纪念小堂",
@@ -812,8 +1064,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "在小礼拜堂应该留时间看什么？",
+        "在立面前安静停一会儿，近看这处纪念空间，再退到内桥公共步道看建筑与桥面街道的关系。"
+      ],
+      "highlights": "这座桥上小建筑外观低调。它位于往来频繁的通道上，正适合在城市散步中安静停留片刻。"
+    },
+    "nextStop": "klein-venedig"
   },
   {
     "slug": "stadtmuseum-gelbes-haus",
@@ -835,7 +1093,12 @@
       ],
       "operator": "Städtische Museen Esslingen",
       "hours": "Di–Do 9–17 Uhr, Sa/So und Feiertage 13–17 Uhr. Feiertagsausnahmen siehe Museumsseite.",
-      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei."
+      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei.",
+      "extraQuestion": [
+        "Wo liegt der stufenlose Zugang zum Hof?",
+        "Nutze den Hofzugang in der Heugasse. Der Weg über den Hof und die Wege im Altbau haben unterschiedliche Anforderungen."
+      ],
+      "highlights": "Die kräftige Farbe des Hauses macht es am Hafenmarkt leicht erkennbar. Im Museum knüpft die Stadtgeschichte an die Straßen und Plätze an, die du draußen besuchst."
     },
     "en": {
       "name": "City Museum in the Yellow House",
@@ -849,7 +1112,12 @@
       ],
       "operator": "Esslingen Municipal Museums",
       "hours": "Tue–Thu 9 am–5 pm, Sat/Sun and public holidays 1–5 pm. See the museum for holiday exceptions.",
-      "tickets": "€4 standard, €2 reduced, free for under-18s."
+      "tickets": "€4 standard, €2 reduced, free for under-18s.",
+      "extraQuestion": [
+        "Where is the step-free courtyard approach?",
+        "Use the courtyard entrance on Heugasse. The courtyard approach and circulation inside the historic building have different requirements."
+      ],
+      "highlights": "The bright exterior makes the museum easy to identify on Hafenmarkt. The city history inside connects with the streets and squares you see outside."
     },
     "zh": {
       "name": "黄屋城市博物馆",
@@ -863,8 +1131,14 @@
       ],
       "operator": "埃斯林根市立博物馆",
       "hours": "周二至周四 9:00–17:00，周六、周日及节假日 13:00–17:00。个别节假日见馆方公告。",
-      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。"
-    }
+      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。",
+      "extraQuestion": [
+        "不走台阶怎样到庭院？",
+        "从 Heugasse 一侧的庭院入口进入。进入庭院与在历史建筑内部通行是两段不同的路线。"
+      ],
+      "highlights": "鲜亮外墙让它在港口市集广场容易辨认。室内的城市史展览，可以和馆外刚走过的广场、街巷对照着看。"
+    },
+    "nextStop": "bebenhaeuser-pfleghof"
   },
   {
     "slug": "schreiber-museum",
@@ -886,7 +1160,12 @@
       ],
       "operator": "Städtische Museen Esslingen",
       "hours": "Bis 29. April 2027 Di–Do 10–17 Uhr, Sa/So und Feiertage 13–17 Uhr. Danach und an besonderen Feiertagen siehe Museumsseite.",
-      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei."
+      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei.",
+      "extraQuestion": [
+        "Was eignet sich besonders mit Kindern?",
+        "Plane Zeit für die Papiermodelle und die Wurzelhöhle ein. Die kleinen Details der Modelle lassen sich besser in Ruhe ansehen."
+      ],
+      "highlights": "Klappseiten und Papierbögen zeigen, wie gedruckte Bilder in dreidimensionale Spielsachen verwandelt wurden. Suche nach Faltungen und Verbindungsstellen."
     },
     "en": {
       "name": "J. F. Schreiber Museum",
@@ -900,7 +1179,12 @@
       ],
       "operator": "Esslingen Municipal Museums",
       "hours": "Through 29 April 2027, Tue–Thu 10 am–5 pm, Sat/Sun and public holidays 1–5 pm. See the museum for later dates and holiday exceptions.",
-      "tickets": "€4 standard, €2 reduced, free for under-18s."
+      "tickets": "€4 standard, €2 reduced, free for under-18s.",
+      "extraQuestion": [
+        "What works well with children?",
+        "Allow time for the paper models and the root cave. The tiny details are easier to see when you slow down."
+      ],
+      "highlights": "Pop-up pages and printed sheets show how flat pictures became three-dimensional toys. Look for the folds and joining points."
     },
     "zh": {
       "name": "J. F. 施赖伯博物馆",
@@ -914,8 +1198,14 @@
       ],
       "operator": "埃斯林根市立博物馆",
       "hours": "至 2027 年 4 月 29 日，周二至周四 10:00–17:00，周六、周日及节假日 13:00–17:00。之后的安排及个别节假日见馆方公告。",
-      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。"
-    }
+      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。",
+      "extraQuestion": [
+        "带孩子先看什么？",
+        "先给纸模型和树根洞留时间。模型上的小细节适合放慢速度观察。"
+      ],
+      "highlights": "立体书和纸模型展示平面印刷图案如何变成立体玩具。细看折线和连接位置，比只看成品更有意思。"
+    },
+    "nextStop": "beutau"
   },
   {
     "slug": "ausgrabungsmuseum-st-dionys",
@@ -937,7 +1227,12 @@
       ],
       "operator": "Städtische Museen Esslingen",
       "hours": "Geführte Besichtigung gewöhnlich Do und So um 15 Uhr. Ausfalltermine siehe Museumsseite.",
-      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei."
+      "tickets": "4 € regulär, 2 € ermäßigt, unter 18 Jahren frei.",
+      "extraQuestion": [
+        "Kann ich den Untergrund auf eigene Faust besuchen?",
+        "Der Zugang erfolgt mit einer Führung. Der Treffpunkt liegt links vom Hauptportal, der unterirdische Abschnitt führt über Treppen."
+      ],
+      "highlights": "Die Führung verbindet sichtbare Fundamentreste mit den verschiedenen Bauphasen über ihnen. Der Wechsel vom Kirchenraum zum Untergrund zeigt, wie dicht diese Schichten übereinanderliegen."
     },
     "en": {
       "name": "St Dionys Archaeology Museum",
@@ -951,7 +1246,12 @@
       ],
       "operator": "Esslingen Municipal Museums",
       "hours": "Guided visits typically Thu and Sun at 3 pm. Check the museum’s list of exceptions.",
-      "tickets": "€4 standard, €2 reduced, free for under-18s."
+      "tickets": "€4 standard, €2 reduced, free for under-18s.",
+      "extraQuestion": [
+        "Can I explore the excavations independently?",
+        "Access is by guided tour. Meet to the left of the main portal and expect stairs in the underground section."
+      ],
+      "highlights": "The tour connects visible foundations with the building phases above. Walking from church level underground shows how closely these historic layers are stacked."
     },
     "zh": {
       "name": "圣狄奥尼修斯地下考古博物馆",
@@ -965,8 +1265,14 @@
       ],
       "operator": "埃斯林根市立博物馆",
       "hours": "通常周四和周日 15:00 随导览参观，停开场次见馆方公告。",
-      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。"
-    }
+      "tickets": "全票 4 欧元，优惠票 2 欧元，未满 18 岁免费。",
+      "extraQuestion": [
+        "可以自行进入地下遗址吗？",
+        "地下遗址随导览进入。集合点在主门左侧，下到遗址需要走台阶。"
+      ],
+      "highlights": "导览把能看到的早期地基与上方历次营建联系起来。由地面下到遗址，能直观看出不同时期的遗存离得多近。"
+    },
+    "nextStop": "stadtkirche-st-dionys"
   },
   {
     "slug": "villa-merkel",
@@ -988,7 +1294,12 @@
       ],
       "operator": "Galerie der Stadt Esslingen am Neckar",
       "hours": "Während der Umbaupause bis zum Ausstellungsbeginn am 12. Dezember 2026 geschlossen. Reguläre Besuchszeiten stehen auf der Galerieseite.",
-      "tickets": "7 € regulär, 4 € ermäßigt laut Besucherinformation."
+      "tickets": "7 € regulär, 4 € ermäßigt laut Besucherinformation.",
+      "extraQuestion": [
+        "Was lohnt sich zwischen zwei Ausstellungen?",
+        "Der öffentliche Merkelpark bietet den Außenblick auf die Villa. Für die Innenräume plane den Besuch nach dem Ausstellungskalender."
+      ],
+      "highlights": "Vom Park aus lässt sich die Symmetrie der Villa gut lesen. Im Inneren lenkt der Lichthof den Blick in die Höhe, während die ehemaligen Wohnräume für Ausstellungen genutzt werden."
     },
     "en": {
       "name": "Villa Merkel Gallery",
@@ -1002,7 +1313,12 @@
       ],
       "operator": "City of Esslingen Municipal Gallery",
       "hours": "Closed for installation until the exhibition begins on 12 December 2026. See the gallery site for normal visiting hours.",
-      "tickets": "€7 standard and €4 reduced, per the gallery’s visitor information."
+      "tickets": "€7 standard and €4 reduced, per the gallery’s visitor information.",
+      "extraQuestion": [
+        "What can I visit between exhibitions?",
+        "Merkelpark gives you a public view of the villa exterior. Plan the interior around the exhibition calendar."
+      ],
+      "highlights": "The park gives a clear view of the villa’s symmetry. Indoors, the covered courtyard draws the eye upwards while the former residential rooms house exhibitions."
     },
     "zh": {
       "name": "默克尔别墅艺术馆",
@@ -1016,8 +1332,14 @@
       ],
       "operator": "埃斯林根市立艺术馆",
       "hours": "布展期间闭馆，新展自 2026 年 12 月 12 日开放。常规开放时段见艺术馆官网。",
-      "tickets": "按馆方访客公告，全票 7 欧元，优惠票 4 欧元。"
-    }
+      "tickets": "按馆方访客公告，全票 7 欧元，优惠票 4 欧元。",
+      "extraQuestion": [
+        "两期展览之间可以看什么？",
+        "可以从公共的梅克尔公园看别墅外观。想看室内展览，按展期安排到访时间。"
+      ],
+      "highlights": "从公园看最容易辨认别墅的对称布局。进馆后中庭把视线往上引，过去的住宅房间则成为展室。"
+    },
+    "nextStop": "merkelpark"
   },
   {
     "slug": "fuerstenfelder-pfleghof",
@@ -1039,7 +1361,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Was unterscheidet die beiden sichtbaren Portale?",
+        "Vergleiche ihre Position in der Straßenfront. Nimm in der engen Strohstraße einen schrägen Blickwinkel und halte die Zugänge frei."
+      ],
+      "highlights": "Die steinernen Kartuschen über den Portalen tragen die Geschichte des Klosterhofs bis in die heutige Straßenfront. Vergleiche sie aus zwei schrägen Blickwinkeln."
     },
     "en": {
       "name": "Fürstenfeld Monastic Estate",
@@ -1053,7 +1380,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What should I compare at the two visible portals?",
+        "Compare where they sit along the street frontage. Take an angled view on narrow Strohstraße and keep the entrances clear."
+      ],
+      "highlights": "The stone cartouches above the portals bring the monastic court’s story into today’s street. Compare them from two oblique views."
     },
     "zh": {
       "name": "菲尔斯滕费尔德修道院旧院",
@@ -1067,8 +1399,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "两个可见门洞可以比较什么？",
+        "比较门洞在沿街立面中的位置。Strohstraße 较窄，可从侧面取景，给门户留出通行空间。"
+      ],
+      "highlights": "门洞上方的石质饰框，把修道院旧院的历史留在今天的街面上。可分别从左右斜看各处雕饰。"
+    },
+    "nextStop": "konstanzer-pfleghof"
   },
   {
     "slug": "kaisheimer-pfleghof",
@@ -1090,7 +1428,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo finde ich das zweite Stück Baugeschichte?",
+        "Sieh zuerst das Hauptportal an der Burgsteige, dann das Relief an der ehemaligen Kelter auf der anderen Straßenseite."
+      ],
+      "highlights": "Hof und ehemalige Kelter stehen sich am Beginn der Burgsteige gegenüber. Ihr Abstand macht sichtbar, wie Verwaltung und Weinverarbeitung im Viertel zusammenlagen."
     },
     "en": {
       "name": "Kaisheim Monastic Estate",
@@ -1104,7 +1447,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where is the second architectural clue?",
+        "Look at the main portal on Burgsteige first, then find the relief on the former wine press building across the street."
+      ],
+      "highlights": "The court and former press building face each other near the foot of Burgsteige. Their positions show how administration and wine production once shared the neighbourhood."
     },
     "zh": {
       "name": "凯斯海姆修道院旧院",
@@ -1118,8 +1466,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "还可以顺路看哪处历史细节？",
+        "先看 Burgsteige 的主门，再到公共道路对侧找旧榨酒房上的浮雕。"
+      ],
+      "highlights": "旧院与旧榨酒房在 Burgsteige 起坡处隔街相对。站在公共街边看两边，能理解当年的管理与酿酒作业怎样并置。"
+    },
+    "nextStop": "altes-rathaus"
   },
   {
     "slug": "konstanzer-pfleghof",
@@ -1141,7 +1495,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Was sehe ich von der Webergasse aus?",
+        "Geh ein Stück an der Fassade entlang und achte auf den zurückgesetzten Baukörper. So lässt sich die Tiefe des alten Hofensembles ablesen."
+      ],
+      "highlights": "Blumen- und Bandornamente an der Straßenfassade sind leichter aus der Nähe zu lesen. Danach zeigt ein Schritt zurück, wie die schmückende Front und der Hofkörper zusammenwirken."
     },
     "en": {
       "name": "Constance Cathedral Estate",
@@ -1155,7 +1514,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "What can I see from Webergasse?",
+        "Walk along the facade and look for the structure set back behind it. That shows the depth of the former complex."
+      ],
+      "highlights": "Look closely for floral and ribbon ornaments on the street front. Step back to see how the decorated facade relates to the rest of the building."
     },
     "zh": {
       "name": "康斯坦茨主教座堂旧院",
@@ -1169,8 +1533,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "从 Webergasse 能看出什么？",
+        "沿街面走一小段，留意后退布置的建筑体量，能读出旧院落向街后延伸的空间。"
+      ],
+      "highlights": "近看可读出沿街立面的花饰与带状纹样。再后退几步，看这面装饰丰富的外墙如何和后方体量相接。"
+    },
+    "nextStop": "haus-mit-dem-wolf"
   },
   {
     "slug": "speyrer-pfleghof",
@@ -1191,8 +1561,13 @@
         "Auf dem öffentlichen Platz das Portal und die Fassade des alten Hofes fotografieren."
       ],
       "operator": "Kessler Sekt",
-      "hours": "",
-      "tickets": ""
+      "hours": "Kellerbesuch zu gebuchten Führungsterminen. Die Fassade ist vom Kessler-Platz aus sichtbar.",
+      "tickets": "Offene Tour 25 € pro Person inklusive Verkostung. Außenansicht kostenlos.",
+      "extraQuestion": [
+        "Muss ich den Keller vorher buchen?",
+        "Für den Gewölbekeller plane eine Führung über Kessler ein. Die Außenfront am Kessler-Platz kannst du ohne Führungsbuchung ansehen."
+      ],
+      "highlights": "Fachwerk und Gewölbekeller stehen hier für zwei Seiten derselben Baugeschichte. Vom Platz lässt sich die Außenfront sehen, die gebuchte Führung bringt den Blick unter das Straßenniveau."
     },
     "en": {
       "name": "Speyer Estate and Kessler Cellars",
@@ -1205,8 +1580,13 @@
         "Use the public square to photograph the historic estate’s portal and façade."
       ],
       "operator": "Kessler Sekt",
-      "hours": "",
-      "tickets": ""
+      "hours": "The cellar opens for booked tours. See the exterior from Kessler-Platz.",
+      "tickets": "Open tour €25 per person, including a tasting. The exterior is free to view.",
+      "extraQuestion": [
+        "Should I book the cellar ahead?",
+        "Book a guided visit with Kessler for the vaulted cellars. You can see the exterior from Kessler-Platz without a tour booking."
+      ],
+      "highlights": "Timber framing and vaulted cellars show two sides of the building’s history. The square provides the exterior view, and the booked tour goes below street level."
     },
     "zh": {
       "name": "施派尔旧院与凯斯勒酒窖",
@@ -1219,9 +1599,16 @@
         "站在公共广场拍旧院的门廊与立面。"
       ],
       "operator": "Kessler Sekt",
-      "hours": "",
-      "tickets": ""
-    }
+      "hours": "酒窖按预约导览场次开放。凯斯勒广场可看建筑外观。",
+      "tickets": "散客导览每人 25 欧元，含品鉴。公共街面看外观免费。",
+      "extraQuestion": [
+        "酒窖要预约吗？",
+        "想进入拱顶地窖，应通过凯斯勒预约导览。凯斯勒广场一侧的外立面可以直接参观。"
+      ],
+      "highlights": "木筋立面和拱顶地窖是同一建筑历史的两面。广场上先看外立面，参加预约导览再下到街面以下。"
+    },
+    "additionalSource": "https://www.kessler.de/de/besuchen/kellerfuehrungen",
+    "nextStop": "stadtkirche-st-dionys"
   },
   {
     "slug": "haus-mit-dem-wolf",
@@ -1243,7 +1630,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo sehe ich den Torbogen?",
+        "Geh erst zur Webergasse 18 und danach um die Ecke in die Wolfsgasse. Von dort zeigt sich der historische Bogen aus einem anderen Winkel."
+      ],
+      "highlights": "Suche die Tierfigur rechts des Portals und vergleiche ihre steinerne Konsole mit dem Fachwerk darüber."
     },
     "en": {
       "name": "House with the Wolf",
@@ -1257,7 +1649,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where can I see the archway?",
+        "Start at Webergasse 18, then turn into Wolfsgasse for a different angle on the historic arch."
+      ],
+      "highlights": "Find the animal figure to the right of the portal and compare its stone bracket with the timberwork overhead."
     },
     "zh": {
       "name": "狼雕像之家",
@@ -1271,8 +1668,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "在哪里可以看到拱门？",
+        "先找到 Webergasse 18 号，再转入 Wolfsgasse，从侧面寻找历史拱门。"
+      ],
+      "highlights": "先找门右侧的动物雕像，再顺着承托它的石质托座抬头看上方木筋结构。"
+    },
+    "nextStop": "konstanzer-pfleghof"
   },
   {
     "slug": "mauchartisches-haus",
@@ -1294,7 +1697,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wie kann ich die Fassaden am Hafenmarkt vergleichen?",
+        "Beginne bei Nr. 1 und geh danach zur älteren Reihe Nr. 4–10. Achte auf die Formen der Geschosse und die Linien der Holzbalken."
+      ],
+      "highlights": "Die bemalten Gefache und geschwungenen Linien im Giebel setzen das Haus von den Nachbargebäuden ab. Ein kurzer Blickwechsel zur älteren Zeile macht den Unterschied deutlich."
     },
     "en": {
       "name": "Mauchart House",
@@ -1308,7 +1716,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "How can I compare the Hafenmarkt facades?",
+        "Start at number 1, then go to the older row at numbers 4–10. Compare the storey shapes and the timber lines."
+      ],
+      "highlights": "Painted panels and curved gable lines distinguish this house from its neighbours. Compare it with the older row nearby to see the difference."
     },
     "zh": {
       "name": "毛哈尔特宅邸",
@@ -1322,8 +1735,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "怎样比较港口市集广场的木筋房屋？",
+        "先看 1 号，再到年代较早的 4 至 10 号一排，对照各楼层的轮廓和木梁走向。"
+      ],
+      "highlights": "山墙上的弧形纹样与彩绘填充墙让这栋房屋格外醒目。和附近更早一排木筋房屋交替看，差别更清楚。"
+    },
+    "nextStop": "hafenmarkt-fachwerk"
   },
   {
     "slug": "reichsstaedtisches-rathaus",
@@ -1345,7 +1764,12 @@
       ],
       "operator": "Amtsgericht Esslingen",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Kann ich durch den Haupteingang zur Besichtigung?",
+        "Der Eingang dient dem Amtsgericht. Für Architektur und Fotografie eignet sich der öffentliche Gehweg in der Ritterstraße."
+      ],
+      "highlights": "Der Blick von der Ritterstraße ergänzt die beiden Rathäuser am Rathausplatz. An drei Gebäuden lässt sich die Verteilung öffentlicher Aufgaben in der Altstadt verfolgen."
     },
     "en": {
       "name": "Imperial City Town Hall",
@@ -1359,7 +1783,12 @@
       ],
       "operator": "Esslingen Local Court",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Can I use the main door for sightseeing?",
+        "The entrance serves the district court. View and photograph the architecture from the public pavement on Ritterstraße."
+      ],
+      "highlights": "The view from Ritterstraße complements the two town halls on Rathausplatz. Together the three buildings show how civic functions were spread across the old town."
     },
     "zh": {
       "name": "帝国自由城市旧议事厅",
@@ -1373,8 +1802,14 @@
       ],
       "operator": "埃斯林根地方法院",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "可以从正门进去参观吗？",
+        "正门供地方法院办公使用。观赏建筑或拍照，在 Ritterstraße 的公共人行道停留即可。"
+      ],
+      "highlights": "在 Ritterstraße 看到的建筑可和市政厅广场的新旧市政厅一起看，三处串起来能理解老城公共职能分布在不同地点。"
+    },
+    "nextStop": "postmichelbrunnen"
   },
   {
     "slug": "villa-blocher-bart",
@@ -1396,7 +1831,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wie nehme ich die Villa aus der Nähe in den Blick?",
+        "Nutze auf der Martinstraße den Gehweg auf der gegenüberliegenden Seite. So siehst du die Fassade mit Abstand, ohne das Wohngrundstück zu betreten."
+      ],
+      "highlights": "Der Wechsel von Portal, Erker und Loggia ist aus einer schrägen Straßenperspektive besonders gut zu erkennen. Darüber setzt das Jugendstilfachwerk einen eigenen Akzent."
     },
     "en": {
       "name": "Blocher-Bart Villa",
@@ -1410,7 +1850,12 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "How can I get a good look at the villa?",
+        "Use the opposite pavement on Martinstraße. It gives you a full view of the facade from outside the residential property."
+      ],
+      "highlights": "An oblique street view shows the transition from portal to bay window and loggia. Art Nouveau timberwork gives the upper part of the house a different character."
     },
     "zh": {
       "name": "布洛赫－巴特别墅",
@@ -1424,8 +1869,14 @@
       ],
       "operator": "",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "从哪里看别墅比较清楚？",
+        "站在 Martinstraße 对面人行道，有足够距离看完整外观，也能避开住宅用地。"
+      ],
+      "highlights": "从街道斜对面能看清门廊、凸窗和敞廊的变化，上层的新艺术风格木筋结构又形成另一重看点。"
+    },
+    "nextStop": "schelztorturm"
   },
   {
     "slug": "maille",
@@ -1447,7 +1898,12 @@
       ],
       "operator": "Grünflächenamt der Stadt Esslingen",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Welcher Zugang passt zur Brückenrunde?",
+        "Wechsle an der Inneren Brücke auf Parkniveau. Nimm den Uferweg und sieh bei der Rückkehr von unten zu den Brückenbögen."
+      ],
+      "highlights": "Der langgezogene Grünzug lässt den Wasserlauf auf beiden Seiten des Spaziergangs präsent bleiben. Die tiefere Lage öffnet einen anderen Blick auf die Innere Brücke."
     },
     "en": {
       "name": "Maille Park",
@@ -1461,7 +1917,12 @@
       ],
       "operator": "City of Esslingen Parks Department",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Which approach works on a bridge walk?",
+        "Drop to park level at the Inner Bridge. Follow the bank path and look back up at the arches when you return."
+      ],
+      "highlights": "The long strip of greenery keeps the waterways close on either side of the walk. Its lower level reveals a different view of the Inner Bridge."
     },
     "zh": {
       "name": "迈勒公园",
@@ -1475,8 +1936,14 @@
       ],
       "operator": "埃斯林根市绿地管理局",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "怎样从内桥顺路走进公园？",
+        "从内桥附近下到公园地面，沿岸道散步，回程时从低处仰看内桥桥拱。"
+      ],
+      "highlights": "狭长绿地让散步时两侧都能感受到水道。公园地势较低，提供了不同于内桥桥面的视角。"
+    },
+    "nextStop": "innere-bruecke"
   },
   {
     "slug": "merkelpark",
@@ -1498,7 +1965,12 @@
       ],
       "operator": "Grünflächenamt der Stadt Esslingen",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Kann ich Park und Galerie getrennt besuchen?",
+        "Ja. Der Parkrundgang läuft über die Pulverwiesen. Für den Besuch der Galerie plane zusätzlich die Zeiten der Villa Merkel ein."
+      ],
+      "highlights": "Die älteren Bäume setzen den Rahmen für den Blick auf die Villa. Wechsel vom offenen Weg zur Baumkante, um Fassade und Grünraum gemeinsam wahrzunehmen."
     },
     "en": {
       "name": "Merkel Park",
@@ -1512,7 +1984,12 @@
       ],
       "operator": "City of Esslingen Parks Department",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Can I visit the park and gallery separately?",
+        "Yes. Start the park walk at Pulverwiesen and check Villa Merkel’s separate hours if you plan to go inside."
+      ],
+      "highlights": "Mature trees frame the villa. Move from the open path towards the tree line to take in the architecture and greenery together."
     },
     "zh": {
       "name": "默克尔公园",
@@ -1526,8 +2003,14 @@
       ],
       "operator": "埃斯林根市绿地管理局",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "公园和美术馆可以分开游览吗？",
+        "可以。从 Pulverwiesen 开始逛公园。如果要进入梅克尔别墅看展，再单独安排美术馆开放时段。"
+      ],
+      "highlights": "成熟树木围出了观赏别墅的背景。从开阔步道走到树荫边缘，可以同时看建筑和园景。"
+    },
+    "nextStop": "villa-merkel"
   },
   {
     "slug": "schilleranlage",
@@ -1549,7 +2032,12 @@
       ],
       "operator": "Grünflächenamt der Stadt Esslingen",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Wo lässt sich der kleine Garten gut überblicken?",
+        "Folge dem öffentlichen Weg bis zum Teich. Geh am Rand weiter, bis Grün, Wasser und Parkweg gleichzeitig im Blick liegen."
+      ],
+      "highlights": "Vom Rundweg ändert sich der Blick auf die Nierenform des Teichs. Der Park erschließt sich besser im Gehen als von einem einzigen Standort."
     },
     "en": {
       "name": "Schiller Gardens",
@@ -1563,7 +2051,12 @@
       ],
       "operator": "City of Esslingen Parks Department",
       "hours": "",
-      "tickets": ""
+      "tickets": "",
+      "extraQuestion": [
+        "Where can I get an overview of the small garden?",
+        "Follow the public path to the pond, then continue along the edge until you can see greenery, water and path together."
+      ],
+      "highlights": "The kidney-shaped pond changes appearance along the loop. The park makes more sense as you walk around it than from one fixed spot."
     },
     "zh": {
       "name": "席勒花园",
@@ -1577,8 +2070,14 @@
       ],
       "operator": "埃斯林根市绿地管理局",
       "hours": "",
-      "tickets": ""
-    }
+      "tickets": "",
+      "extraQuestion": [
+        "在哪里容易看到花园整体？",
+        "沿公共步道到池边，再循外围走一段，找能同时看到绿地、水面和园路的位置。"
+      ],
+      "highlights": "沿环道走时，肾形池塘的轮廓会随站位而变化。这片小园林适合走一圈，才能看清水面与园路的关系。"
+    },
+    "nextStop": "maille"
   },
   {
     "slug": "arboretum-serach",
@@ -1601,7 +2100,12 @@
       "operator": "Grünflächenamt der Stadt Esslingen",
       "hours": "",
       "tickets": "",
-      "travel": "Ab Esslingen (Neckar) in der VVS-Auskunft den Arboretumsweg in Serach als Ziel wählen. Der letzte Abschnitt führt zu Fuß zum Eingang."
+      "travel": "Ab Esslingen (Neckar) in der VVS-Auskunft den Arboretumsweg in Serach als Ziel wählen. Der letzte Abschnitt führt zu Fuß zum Eingang.",
+      "extraQuestion": [
+        "Worauf sollte ich bei der Anreise zu Fuß achten?",
+        "Der Zugang vom Schulzentrum Nord führt über eine Hangwiese. Folge der Beschilderung und rechne auf dem Rückweg erneut mit Hanglage."
+      ],
+      "highlights": "Vergleiche Kronen, Rinde und Blattformen, während du den beschilderten Weg gehst. So lässt sich die Sammlung auch außerhalb der Blütezeit lesen."
     },
     "en": {
       "name": "Serach Arboretum",
@@ -1616,7 +2120,12 @@
       "operator": "City of Esslingen Parks Department",
       "hours": "",
       "tickets": "",
-      "travel": "From Esslingen (Neckar) station, enter Arboretumsweg in Serach in the VVS planner and walk the final stretch to the entrance."
+      "travel": "From Esslingen (Neckar) station, enter Arboretumsweg in Serach in the VVS planner and walk the final stretch to the entrance.",
+      "extraQuestion": [
+        "What is the foot approach like?",
+        "From Schulzentrum Nord, the signed path crosses a hillside meadow. Allow for the slope on the return as well."
+      ],
+      "highlights": "Compare crowns, bark and leaves along the signed path. These details make the collection interesting outside flowering season as well."
     },
     "zh": {
       "name": "塞拉赫树木园",
@@ -1631,8 +2140,14 @@
       "operator": "埃斯林根市绿地管理局",
       "hours": "",
       "tickets": "",
-      "travel": "从 Esslingen (Neckar) 站出发，在 VVS 输入 Serach 的 Arboretumsweg，再步行走完到入口的最后一段。"
-    }
+      "travel": "从 Esslingen (Neckar) 站出发，在 VVS 输入 Serach 的 Arboretumsweg，再步行走完到入口的最后一段。",
+      "extraQuestion": [
+        "走入植物园时要留意什么？",
+        "从 Schulzentrum Nord 来的标示步道经过坡地草坪。折返时也要给上下坡留时间。"
+      ],
+      "highlights": "沿标示步道比较树冠、树皮与叶形。不在花季也有辨认不同树种的观察线索。"
+    },
+    "nextStop": "st-bernhardt-kirche"
   },
   {
     "slug": "tierpark-nymphaea",
@@ -1655,7 +2170,12 @@
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "Okt.–März Di–So 10–17 Uhr, montags geschlossen. Apr.–Sept. werktags 10–18 Uhr, Sa/So sowie in Schulferien und an Feiertagen 9–18 Uhr.",
       "tickets": "Erwachsene 4–5 €, 7–17 Jahre 2–2,50 €, bis 6 Jahre frei.",
-      "travel": "Mit der S1 bis Oberesslingen oder mit dem Bus bis Sirnauer Brücke. Von dort zu Fuß zum Eingang am Nymphaeaweg."
+      "travel": "Mit der S1 bis Oberesslingen oder mit dem Bus bis Sirnauer Brücke. Von dort zu Fuß zum Eingang am Nymphaeaweg.",
+      "extraQuestion": [
+        "Wie komme ich bei vollen Parkplätzen hin?",
+        "Nutze die S1 bis Oberesslingen oder den Bus zur Sirnauer Brücke. Von dort führt der Fußweg zum Eingang im Nymphaeaweg."
+      ],
+      "highlights": "Der ausgeschilderte Weg erlaubt Zwischenstopps an den Gehegen. Nutze die Beschriftung, um zwischen ganzjährig sichtbaren Tieren und saisonalen Beobachtungen zu unterscheiden."
     },
     "en": {
       "name": "Nymphaea Animal Park",
@@ -1670,7 +2190,12 @@
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "Oct–Mar Tue–Sun 10 am–5 pm, closed Mondays. Apr–Sep weekdays 10 am–6 pm, weekends, public holidays and school holidays 9 am–6 pm.",
       "tickets": "Adults €4–5, ages 7–17 €2–2.50, ages 0–6 free.",
-      "travel": "Take the S1 to Oberesslingen or the bus to Sirnauer Brücke, then walk to the entrance on Nymphaeaweg."
+      "travel": "Take the S1 to Oberesslingen or the bus to Sirnauer Brücke, then walk to the entrance on Nymphaeaweg.",
+      "extraQuestion": [
+        "How can I reach the park if parking is full?",
+        "Take the S1 to Oberesslingen or a bus to Sirnauer Brücke, then walk to the entrance on Nymphaeaweg."
+      ],
+      "highlights": "The signed route gives you space to stop at enclosures. Use the signs to understand which sightings are seasonal."
     },
     "zh": {
       "name": "宁芙动物园",
@@ -1685,7 +2210,13 @@
       "operator": "Aquarien- und Terrarienverein Nymphaea Esslingen e. V.",
       "hours": "10 月至次年 3 月周二至周日 10:00–17:00，周一闭园。4 至 9 月工作日 10:00–18:00，周末、节假日和学校假期 9:00–18:00。",
       "tickets": "成人 4 至 5 欧元，7 至 17 岁 2 至 2.50 欧元，6 岁及以下免费。",
-      "travel": "搭 S1 到 Oberesslingen，或乘公交到 Sirnauer Brücke，再步行至 Nymphaeaweg 的动物园入口。"
-    }
+      "travel": "搭 S1 到 Oberesslingen，或乘公交到 Sirnauer Brücke，再步行至 Nymphaeaweg 的动物园入口。",
+      "extraQuestion": [
+        "入口停车满了怎么去动物园？",
+        "乘 S1 到 Oberesslingen，或乘公交至 Sirnauer Brücke，再步行到 Nymphaeaweg 的入口。"
+      ],
+      "highlights": "沿标示路线可在各个围栏前停留。结合现场介绍牌看动物，分辨哪些动物活动随季节变化。"
+    },
+    "nextStop": "sirnauer-brunnen"
   }
 ]

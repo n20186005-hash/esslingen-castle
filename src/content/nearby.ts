@@ -3,7 +3,16 @@ import expansion from './nearby-expansion.json';
 import schurwald from './nearby-schurwald.json';
 import { topicLocales, type TopicLocale } from '@/lib/topic';
 
-type NearbyCopy = (typeof data)[number]['de'] & {
+type NearbyCopy = {
+  name: string;
+  intro: string;
+  about: string;
+  tip: string;
+  photo: string;
+  route: string[];
+  operator: string;
+  hours: string;
+  tickets: string;
   travel?: string;
   stay?: string;
   management?: string;
@@ -13,13 +22,20 @@ type NearbyCopy = (typeof data)[number]['de'] & {
   photoAlt?: string;
 };
 
-export type NearbyPlace = Omit<(typeof data)[number], TopicLocale> &
-  Record<TopicLocale, NearbyCopy> & {
+export type NearbyPlace = Record<TopicLocale, NearbyCopy> & {
+    slug: string;
+    group: number;
+    address: string;
+    indoor: boolean;
+    source: string;
+    photoSource: string;
+    photoCredit: string;
     municipality?: string;
     managementSource?: string;
     additionalSource?: string;
     mapName?: string;
     routeGuide?: boolean;
+    nextStop?: string;
     gallery?: { file: string; source: string; caption: Record<TopicLocale, string> }[];
   };
 
@@ -47,6 +63,8 @@ export const mapLink = (place: NearbyPlace) =>
 
 export const copy = {
   de: {
+    features: "Geschichte, Architektur und was sich vor Ort entdecken lässt", visitorNotes: "Hinweise vor dem Besuch", pairQuestion: "Welches Ziel liegt auf derselben Runde?", furtherSource: "Weitere Besuchsinformationen",
+    visitNotes: ["Bleib auf dem öffentlichen Gehweg und halte Türen und Einfahrten frei.", "Gehe bei laufendem Gottesdienst leise vor oder warte mit der Besichtigung bis danach.", "Prüfe die Einlasszeit und plane bei Führungen einen kurzen Vorlauf ein.", "Halte dich an die ausgeschilderten Wege. An Ufern und Wehren bleib hinter den Absperrungen.", "Plane die Rückfahrt vor dem Start und halte dich an die Wegmarkierungen."],
     nearbyHeading: 'Ausflugsziele in der Nähe', aboutPlace: (name: string) => `Über ${name}`,
     managedBy: (operator: string) => `Zuständig für diesen Besuchsort: ${operator}.`,
     highlights: 'Geschichte, Architektur und Details', mapAction: 'Auf Google Maps öffnen',
@@ -62,6 +80,8 @@ export const copy = {
     questions: ['Wo liegt das Ziel?', 'Kann ich spontan vorbeikommen?', 'Was kostet der Besuch?', 'Wie komme ich ohne Auto hin?', 'Wo lohnt sich ein Foto?'],
   },
   en: {
+    features: "Highlights and what to look for", visitorNotes: "Before you go", pairQuestion: "What can I pair with this visit?", furtherSource: "More visitor information",
+    visitNotes: ["Stay on the public pavement and keep entrances and driveways clear.", "If a service is underway, keep quiet or wait until it finishes to look around.", "Check the admission time and allow a short buffer before a guided visit.", "Use marked public paths and stay behind barriers along banks and weirs.", "Plan the return before setting out and follow the waymarks."],
     nearbyHeading: 'Explore nearby', aboutPlace: (name: string) => `About ${name}`,
     managedBy: (operator: string) => `This site is looked after by ${operator}.`,
     highlights: 'History, architecture and details to look for', mapAction: 'Open in Google Maps',
@@ -77,6 +97,8 @@ export const copy = {
     questions: ['Where is the sight?', 'Can I visit without planning ahead?', 'How much does it cost?', 'Can I get there without a car?', 'Where should I take a photo?'],
   },
   zh: {
+    features: "发现魅力与现场看点", visitorNotes: "游览须知", pairQuestion: "可以和哪一处景点一起游览？", furtherSource: "更多参观资讯",
+    visitNotes: ["沿公共人行道参观，给门口、车道和住户出入口留出空间。", "遇到礼拜时保持安静，可等仪式结束后再进堂参观。", "先查当天入场时段，参加定时导览时提前到集合点。", "沿标示的公共步道走，在河岸和水堰按护栏及现场标识通行。", "出发前查返程，行走时按步道标记和现场公告选择路线。"],
     nearbyHeading: '周边游览', aboutPlace: (name: string) => `关于${name}`,
     managedBy: (operator: string) => `这里由${operator}负责管理或运营。`,
     highlights: '历史、建筑与观察重点', mapAction: '在 Google 地图打开',

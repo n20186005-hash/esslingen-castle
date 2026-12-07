@@ -49,6 +49,11 @@ export default async function NearbyDetail({ params }: Props) {
     .filter((item) => item.group === place.group)
     .sort((a, b) => Number(municipalityOf(b) === municipality) - Number(municipalityOf(a) === municipality))
     .slice(0, place.group === 4 ? 4 : 3);
+  const nextStop = places.find((item) => item.slug === place.nextStop);
+  const pairedStop = nextStop || related[0];
+  const worship = /kirche|kirchengemeinde/i.test(place.de.operator);
+  const visitNote = t.visitNotes[place.group === 4 ? 4 : place.group === 2 && !place.indoor ? 3 :
+    worship ? 1 : place.indoor ? 2 : 0];
   const url = siteFacts.baseUrl + nearbyPath(locale, slug);
   const schema = {
     '@context': 'https://schema.org',
@@ -90,6 +95,9 @@ export default async function NearbyDetail({ params }: Props) {
           {management && <a className="underline text-sm" href={place.managementSource || place.source}>{t.managementInfo}</a>}
         </aside>
         <Section title={t.tips}><p>{p.tip}</p></Section>
+        {p.highlights ? <Section title={t.features}><p>{p.highlights}</p></Section> : (
+          <Section title={t.features}><p>{p.extraQuestion?.[1] || p.about}</p></Section>
+        )}
         <Section title={t.info}>
           <dl className="grid sm:grid-cols-3 gap-4 rounded-2xl border p-5" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
             {[[t.address, address], [t.area, municipality], [t.hours, hours], [t.tickets, tickets],
@@ -98,14 +106,22 @@ export default async function NearbyDetail({ params }: Props) {
             ))}
           </dl>
           <a className="underline" href={place.source}>{t.source}</a>
-          {place.additionalSource && <a className="block underline" href={place.additionalSource}>{t.trailSource}</a>}
+          {place.additionalSource && <a className="block underline" href={place.additionalSource}>{place.routeGuide ? t.trailSource : t.furtherSource}</a>}
         </Section>
+        <Section title={t.hours}><p>{hours}</p></Section>
+        <Section title={t.tickets}><p>{tickets}</p></Section>
         <Section title={t.directions}>
           <p>{travel}</p>
+          <a className="block underline" href={map}>{t.mapAction} · {mapPoint}</a>
           <a className="underline" href="https://www.vvs.de/fahrplanauskunft">{t.planner}</a>
         </Section>
-        {p.highlights && <Section title={t.highlights}><p>{p.highlights}</p></Section>}
-        <Section title={t.route}><ol className="list-decimal pl-6 space-y-2">{p.route.map((step) => <li key={step}>{step}</li>)}</ol></Section>
+        <Section title={t.route}>
+          <ol className="list-decimal pl-6 space-y-2">
+            {p.route.map((step) => <li key={step}>{step}</li>)}
+            {nextStop && <li><a className="underline" href={nearbyPath(locale, nextStop.slug)}>{nextStop[locale].name}</a></li>}
+          </ol>
+        </Section>
+        <Section title={t.visitorNotes}><p>{visitNote}</p></Section>
         <Section title={t.photo}>
           <p>{p.photo}</p>
           <a className="text-sm underline" href={place.photoSource}>{place.photoCredit}</a>
@@ -124,8 +140,13 @@ export default async function NearbyDetail({ params }: Props) {
           {p.extraQuestion && (
             <>
               <details><summary className="font-semibold cursor-pointer">{p.extraQuestion[0]}</summary><p className="mt-2">{p.extraQuestion[1]}</p></details>
-              <details><summary className="font-semibold cursor-pointer">{t.nextQuestion}</summary><p className="mt-2">{p.route[p.route.length - 1]}</p></details>
+              {p.route.length > 2 && <details><summary className="font-semibold cursor-pointer">{t.nextQuestion}</summary><p className="mt-2">{p.route[p.route.length - 1]}</p></details>}
             </>
+          )}
+          {pairedStop && !place.routeGuide && (
+            <details><summary className="font-semibold cursor-pointer">{t.pairQuestion}</summary>
+              <p className="mt-2"><a className="underline" href={nearbyPath(locale, pairedStop.slug)}>{pairedStop[locale].name}</a> · {pairedStop[locale].intro}</p>
+            </details>
           )}
         </Section>
         {!place.routeGuide && <Section title={t.reviewsTitle}>
