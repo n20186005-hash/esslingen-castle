@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname, routing, type Locale } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -12,8 +12,6 @@ const labels: Record<string, string> = {
 
 export default function LanguageToggle() {
   const locale = useLocale();
-  const router = useRouter();
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -31,7 +29,12 @@ export default function LanguageToggle() {
     setOpen(false);
     if (next === locale) return;
     // Force a hard navigation to avoid Next.js App Router cache issues with i18n
-    window.location.href = `/${next}${pathname === '/' ? '' : pathname}`;
+    const { pathname, search, hash } = window.location;
+    const currentPrefix = `/${locale}`;
+    const suffix = pathname === currentPrefix || pathname.startsWith(`${currentPrefix}/`)
+      ? pathname.slice(currentPrefix.length)
+      : pathname;
+    window.location.href = `/${next}${suffix === '/' ? '' : suffix}${search}${hash}`;
   }
 
   return (
